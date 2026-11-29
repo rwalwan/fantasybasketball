@@ -1161,6 +1161,8 @@ export class Valuer {
   // x 3 seeds, the real engine playing each week): ranking adds by value above this line agreed with the engine's own
   // results better than plain lock-in value (rank correlation 0.52/0.59/0.80 -> 0.61/0.71/0.85; clearly separated
   // pairs ordered right 105 of 118 -> 113 of 118); lines from 0.8x to 1.2x the median starter's average did about the same.
+  // Real games (tools/waiver_backtest.mjs, 2021-25, 340 league-weeks): top add +20.0 pts/week vs +19.1 plain (CI of the
+  // gap -1.8 to -0.1), no tested model clearly better; the two agree 92% of the time (SYSTEM.md section 8).
   lockLine(players) {
     const b = players.map(p => this.b.baseline(p)).filter(x => x > 0).sort((a, c) => c - a);
     return b.length >= this.slots.length ? Math.round(b[this.slots.length - 1] * 10) / 10 : 0;

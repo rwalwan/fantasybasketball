@@ -99,6 +99,8 @@ gh run view <run-id> --log | grep -i "availability\|news\|error"        # what t
   the same quantiles. Use it to test a decision rule before shipping it.
 - `node tools/rotate_study.mjs [weeks] [seed] [plan_debug.json]` is the template for a paired A/B on the same weeks.
   Report a mean difference with a 95% interval and more than one seed. Don't ship a rule change on a single number.
+- `tools/waiver_backtest.mjs` (data from `research/waiver_backtest_data.py`, summary `tools/waiver_backtest_report.py`)
+  scores waiver-valuation models on real 2021-25 games with the engine playing the real weeks (Nov 29).
 - `research/*.py` refits the fitted constants in `app/data/*.json` from 2021-24 box scores (`research/data/*.parquet`).
   Those are the factory numbers; the nightly trainer (`app/train.py`) keeps learned versions current on its own. To
   add a learned model, subclass `Model` in `app/train_models.py` (data, fit, loss, limits, step) and test it like
