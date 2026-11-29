@@ -12,7 +12,9 @@ const run = (priors, status = {}) => {
   const players = Object.fromEntries(Object.keys(priors).map((p, i) => [p, [p, "ABCDE"[i % 5].repeat(3), ["SF"], status[p] || null]]));
   const book = new Book({ scoring: {}, players, priors, gamelog: {}, weights: { rotowire: 1, model: 0, ctx: 0 } });
   const mine = { players: Object.keys(priors), reserve: ["R"] };
-  const rp = ["SF", "SF", "BN", "BN", "IR", "IR"];
+  // a full roster (one bench spot per active player beyond the starters): with an open spot, activating needs no drop
+  // (Nov 29, test_nov29_ir_release.mjs)
+  const rp = ["SF", "SF", ...Array(Object.keys(priors).length - 3).fill("BN"), "IR", "IR"];
   const wp = new WeekPlan({ Q: QS, book, schedule: sched, week: 3, today: "2026-11-02", now: new Date("2026-11-02T18:00:00Z"),
     rosterPositions: rp, roster: mine, matchup: { starters: ["A", "B"], players_points: {} }, rosters: [mine], tips: {}, elig: () => true, locks: {} });
   const valuer = new Valuer({ book, schedule: sched, Q: QS, rosterPositions: rp, week: 3, today: "2026-11-02" });
@@ -22,7 +24,7 @@ const run = (priors, status = {}) => {
 let ir = run({ A: 45, B: 30, C: 15, R: 38 });
 console.log("healthy 38 on IR:", ir.activate[0].call, "drop", ir.activate[0].best.dropName, ir.activate[0].best.gain);
 assert.equal(ir.activate[0].call, "activate"); assert.equal(ir.activate[0].best.dropName, "C");
-assert.ok(ir.activate[0].options.length === 3, "every active player is a candidate");
+assert.ok(ir.activate[0].options.length === 4, "every active player is a candidate, and so is releasing him");
 // R is worse than everyone: release him
 ir = run({ A: 45, B: 30, C: 25, R: 8 });
 console.log("healthy 8 on IR:", ir.activate[0].call, ir.activate[0].best.gain);

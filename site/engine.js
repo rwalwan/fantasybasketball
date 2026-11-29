@@ -32,14 +32,16 @@ export function expectedMax(Q, mu, floor) {
 }
 // W[j] = value of arriving at game j unlocked; lock after game j iff score >= W[j+1].
 // Each game may carry its own spread curve (g.Q: the player's volatility tier); Q is the fallback.
-export function contValues(Q, games) { return contStats(Q, games).W; }
+export function contValues(Q, games, line = null) { return contStats(Q, games, line).W; }
 // Same recursion plus the second moment of the score you end up with, so the spread of a slot's outcome
 // comes from the actual stopping rule rather than a flat guess:
 //   M2[j] = q * (E[X^2; X >= W[j+1]] + P(X < W[j+1]) * M2[j+1]) + (1-q) * M2[j+1];  sd = sqrt(M2 - W^2)
-export function contStats(Q, games) {
-  const n = games.length, W = new Array(n + 1).fill(0), M2 = new Array(n + 1).fill(0);
+// line (optional, Nov 29): what the slot gets anyway if he never beats it (the waiver lock line, Valuer below), so the
+// last game is kept only if it beats the line too. Without it the slot ends with his last game.
+export function contStats(Q, games, line = null) {
+  const n = games.length, W = new Array(n + 1).fill(line ?? 0), M2 = new Array(n + 1).fill((line ?? 0) ** 2);
   for (let j = n - 1; j >= 0; j--) {
-    const g = games[j], qs = g.Q || Q, last = j === n - 1, floor = last ? -Infinity : W[j + 1];
+    const g = games[j], qs = g.Q || Q, last = j === n - 1, floor = last && line == null ? -Infinity : W[j + 1];
     let e = 0, e2 = 0;
     for (const r of qs) { const x = g.mu * r; if (x >= floor) { e += x; e2 += x * x; } else { e += W[j + 1]; e2 += M2[j + 1]; } }
     e /= qs.length; e2 /= qs.length;
@@ -1035,14 +1037,16 @@ export class WeekPlan {
   // team"): a locked slot stays locked whoever holds the player now; opts.from = the date the trade goes through (null =
   // now): players coming in count only games from then on, opts.outgoing = players leaving, who count only games
   // before then. A starter leaving with a score in hand can be locked first and then traded, so his slot keeps it.
-  weekTotal(players, { from = null, outgoing = [] } = {}) {
+  // opts.reserve = who is on IR in this roster (default: as Sleeper has it now). Nov 29: an IR player being activated
+  // must count, or every "bring him back" option read as only what the dropped player took away this week.
+  weekTotal(players, { from = null, outgoing = [], reserve: onIR = null } = {}) {
     const starters = this.matchup.starters || [], have = new Set(players), mine = new Set(this.roster.players || []);
     const out = new Set(outgoing.filter(p => !have.has(p)));
     this._ls ||= {}; this._W ||= {};
     const ls = p => (this._ls[p] ||= this.lockState(p));
     const fixed = new Set(starters.filter(p => p && p !== "0" && (ls(p).st === "locked" || ((have.has(p) || out.has(p)) && ls(p).st === "live"))));
     const open = this.slots.map((s, i) => ({ s, i, p: starters[i] })).filter(x => !fixed.has(x.p));
-    const reserve = new Set(this.roster.reserve || []);
+    const reserve = new Set(onIR || this.roster.reserve || []);
     const pool = players.filter(p => !fixed.has(p) && !reserve.has(p)).concat([...out].filter(p => !fixed.has(p) && !reserve.has(p)));
     const kind = p => (out.has(p) ? "out" : from && !mine.has(p) ? "in" : "all");
     const W = p => {
@@ -1126,8 +1130,14 @@ export class Valuer {
   }
   // discounted sum over remaining weeks of the player's lock-in value; .perWeek for display
   // per-week lock-in value (undiscounted) for each remaining week: [w0, w1, ...]
-  weekly(p) {
-    if (this.memo.has(p)) return this.memo.get(p);
+  // L (Nov 29, waivers and IR): the lock line. Only the part of his week above L counts: E[max(what the slot keeps, L)] - L.
+  // Ryan: "I would value waiver adds with higher boom value per game than ones that are consistent for many games at
+  // like amounts that I don't want to lock." On a deep roster a slot almost always has a game near L from someone, so a
+  // steady 28 adds little and a 28 who sometimes scores 55 adds a lot (tools/waiver_study.mjs). L = 0: plain lock-in value.
+  // k: his projections scaled by k (lineSE below)
+  weekly(p, L = 0, k = 1) {
+    const key = L || k !== 1 ? `${p}|${L}|${k}` : p;
+    if (this.memo.has(key)) return this.memo.get(key);
     const t = this.b.team(p), base = this.b.baseline(p), Qp = volQ(tierQ(this.QT, base, this.Q), this.b.vol?.[p]);
     const all = Object.keys(this.tg[t] || {}).sort(), ahead = all.filter(d => d >= this.today);
     const out = this.weeks.map(({ days }) => {
@@ -1135,17 +1145,35 @@ export class Valuer {
         const prev = new Date(d + "T12:00:00Z"); prev.setUTCDate(prev.getUTCDate() - 1);
         const q = this.b.playProb(p, null, all.includes(prev.toISOString().slice(0, 10)), d, ahead.indexOf(d));
         // usage: teammates out in the next 4 weeks; upside bucket: absences' effect on the mean and the range
-        return { mu: base * this.b.usageF(p, d) * this.b.situM(p, d), q, Q: this.b.situQ(p, d, Qp) };
+        return { mu: k * base * this.b.usageF(p, d) * this.b.situM(p, d), q, Q: this.b.situQ(p, d, Qp) };
       });
-      return games.length ? contValues(this.Q, games)[0] : 0;
+      return games.length ? (L ? contValues(this.Q, games, L)[0] - L : contValues(this.Q, games)[0]) : 0;
     });
-    this.memo.set(p, out);
+    this.memo.set(key, out);
     return out;
   }
-  ros(p) { return this.weekly(p).reduce((a, v, i) => a + this.weeks[i].disc * v, 0); }
+  ros(p, L = 0) { return this.weekly(p, L).reduce((a, v, i) => a + this.weeks[i].disc * v, 0); }
   // value of the far weeks only (aggregated), used after the near weeks are solved one by one
-  far(p) { return this.weekly(p).reduce((a, v, i) => a + (i >= NEAR ? this.weeks[i].disc * v : 0), 0); }
-  perWeek(p) { return this.ros(p) / this.discSum; }
+  far(p, L = 0) { return this.weekly(p, L).reduce((a, v, i) => a + (i >= NEAR ? this.weeks[i].disc * v : 0), 0); }
+  perWeek(p, L = 0) { return this.ros(p, L) / this.discSum; }
+  // The lock line for a roster (Nov 29): the per-game average of its Nth-best player, N = the number of starting slots.
+  // A game below it is rarely the one a slot ends up keeping. tools/waiver_study.mjs (Ryan's roster, 300 simulated weeks
+  // x 3 seeds, the real engine playing each week): ranking adds by value above this line agreed with the engine's own
+  // results better than plain lock-in value (rank correlation 0.52/0.59/0.80 -> 0.61/0.71/0.85; clearly separated
+  // pairs ordered right 105 of 118 -> 113 of 118); lines from 0.8x to 1.2x the median starter's average did about the same.
+  lockLine(players) {
+    const b = players.map(p => this.b.baseline(p)).filter(x => x > 0).sort((a, c) => c - a);
+    return b.length >= this.slots.length ? Math.round(b[this.slots.length - 1] * 10) / 10 : 0;
+  }
+  // projection uncertainty in the same units as value above the line: how much his per-week value above L moves if his
+  // average is off by its standard error se (FP/G). With L = 0 that is about se itself; above a line it is smaller for a
+  // player whose games rarely clear it, so the "gain above what we don't know" test (selectAdds) stays like for like.
+  lineSE(p, L, se) {
+    const base = this.b.baseline(p);
+    if (!L || !base || !se) return se || 0;
+    const v = k => this.weekly(p, L, k).reduce((a, x, i) => a + this.weeks[i].disc * x, 0) / this.discSum;
+    return v(1 + se / base) - v(1);
+  }
   topFA() { return (this._fa ||= [...this.fa].sort((a, b) => this.ros(b) - this.ros(a))); }
   // replacement level: what any manager can pick up today (5th-best free agent's per-week value)
   repl() { const f = this.topFA(); return this._repl ??= (f.length ? this.perWeek(f[Math.min(4, f.length - 1)]) : 0); }
@@ -1156,11 +1184,11 @@ export class Valuer {
   // withFA: the team may also use the best free agents (anyone below waiver level is replaceable for free).
   // Trades MUST be judged this way: otherwise receiving two replacement-level bodies looks like a gain for a team
   // with weak starters, when it could fill those holes from waivers without giving anything up.
-  team(players, withFA = false) { return this.lineup(players, withFA).value; }
+  team(players, withFA = false, L = 0) { return this.lineup(players, withFA, L).value; }
   // Best lineups: each of the next NEAR weeks is solved on its own (so short injuries, light schedules and depth
   // show up as real needs: a team missing a starter for two weeks values a replacement more), the rest of the
   // season as one block. Returns value per week plus the season-long slot assignment (for "fit" notes).
-  lineup(players, withFA = false) {
+  lineup(players, withFA = false, L = 0) {
     let ps = [...new Set(players)];
     const have = new Set(ps), fas = this.topFA().filter(p => !have.has(p));
     if (withFA) ps = ps.concat(fas.slice(0, 8));
@@ -1172,12 +1200,12 @@ export class Valuer {
       return { total, by };
     };
     let total = 0;
-    for (let i = 0; i < Math.min(NEAR, this.weeks.length); i++) total += this.weeks[i].disc * solve(p => this.weekly(p)[i]).total;
-    const farSol = solve(p => this.far(p));
+    for (let i = 0; i < Math.min(NEAR, this.weeks.length); i++) total += this.weeks[i].disc * solve(p => this.weekly(p, L)[i]).total;
+    const farSol = solve(p => this.far(p, L));
     total += farSol.total;
     const used = new Set(Object.values(farSol.by));
     // bench: injury cover and same-day relief are worth something, a little
-    const bench = ps.filter(p => !used.has(p)).map(p => this.ros(p)).sort((a, b) => b - a).slice(0, 3).reduce((a, b) => a + b, 0);
+    const bench = ps.filter(p => !used.has(p)).map(p => this.ros(p, L)).sort((a, b) => b - a).slice(0, 3).reduce((a, b) => a + b, 0);
     return { value: (total + 0.1 * bench) / this.discSum, slots: this.slots.map((s, r) => ({ slot: s, pid: farSol.by[r] || null })) };
   }
   // what a trade changes in a team's regular lineup: [{slot, out, in}], for "why it helps them" notes
@@ -1193,27 +1221,41 @@ export class Valuer {
 const swapIn = (roster, out, inn) => roster.filter(p => !out.includes(p)).concat(inn);
 
 // IR (Sleeper allows only players listed Out/IR/Suspended there; a healthy player left on IR blocks adds and trades).
-// For each IR player who is healthy again: every way to bring him back - drop each active player in turn, valued like
-// a waiver move (this week's expected locked points + rest-of-season value) - against simply releasing him.
+// For each IR player who is healthy again: every way to bring him back - drop each active player in turn (or nobody,
+// with an open roster spot), valued like a waiver move (this week's expected locked points + rest-of-season value) -
+// against simply releasing him, which is one of the options (Nov 29, Ryan: "also consider dropping that player himself
+// if no one else is less valuable than him"; test_nov29_ir_release.mjs). If he is the least valuable of everyone who
+// could go, activating him for X is the same move as adding him for X, so it has to pass the waiver test
+// (selectAdds: 2+ points this week without losing value after, or a per-week gain above the projections' noise).
 // Also: an active player who is Out while an IR spot is open can go to IR for free (a roster spot opens up).
 export function irMoves(wp, valuer, mine, rosterPositions, protect = new Set()) {
   const reserve = mine.reserve || [], active = (mine.players || []).filter(p => !reserve.includes(p));
   const status = p => wp.b.status(p), name = p => wp.b.name(p), r1 = v => Math.round(v * 10) / 10;
   const out = { activate: [], toIR: [] };
-  const baseWeek = wp.weekTotal(active), baseRos = valuer.team(active);
+  // rest of season above the lock line, like a waiver add (activating him for X is adding him for X)
+  const L = valuer.lockLine(active), baseWeek = wp.weekTotal(active), baseRos = valuer.team(active, false, L);
   for (const r of reserve) {
     if (OUT.has(status(r))) continue;                                   // still IR-eligible: nothing to do
-    const opts = active.map(d => {
-      const roster = swapIn(active, [d], [r]);
-      const week = wp.weekTotal(roster) - baseWeek, perWeek = valuer.team(roster) - baseRos;
-      return { drop: d, dropName: name(d), gain: r1(week + perWeek * valuer.discSum), weekGain: r1(week), rosGain: r1(perWeek),
-               noise: r1(Math.hypot(projSE(wp, r), projSE(wp, d))), protected: protect.has(d), value: r1(valuer.perWeek(d)) };
+    const onIR = reserve.filter(x => x !== r), own = r1(valuer.perWeek(r));
+    const opt = d => {
+      const roster = d ? swapIn(active, [d], [r]) : [...active, r];
+      const week = wp.weekTotal(roster, { reserve: onIR }) - baseWeek, perWeek = valuer.team(roster, false, L) - baseRos;
+      return { drop: d, dropName: d ? name(d) : null, gain: r1(week + perWeek * valuer.discSum), weekGain: r1(week), rosGain: r1(perWeek),
+               noise: r1(Math.hypot(valuer.lineSE(r, L, projSE(wp, r)), d ? valuer.lineSE(d, L, projSE(wp, d)) : 0)), protected: !!d && protect.has(d), value: d ? r1(valuer.perWeek(d)) : 0 };
+    };
+    // an open roster spot: he comes back without anyone leaving
+    const opts = (active.length < valuer.size ? [opt(null)] : []).concat(active.map(opt));
+    opts.push({ drop: r, dropName: name(r), release: true, gain: 0, weekGain: 0, rosGain: 0, noise: 0, protected: false, value: own });
     // ties (players outside the best lineup change nothing): drop the one worth least on his own
-    }).sort((a, b) => (Math.abs(b.gain - a.gain) > 0.05 ? b.gain - a.gain : a.value - b.value));
-    const best = opts.find(o => !o.protected) || null;
-    // releasing him instead = gain 0 (the active roster doesn't change)
-    out.activate.push({ pid: r, name: name(r), status: status(r) || "healthy", perWeek: r1(valuer.perWeek(r)),
-      call: best && best.gain > 0 ? "activate" : "release", best, options: opts });
+    opts.sort((a, b) => (Math.abs(b.gain - a.gain) > 0.05 ? b.gain - a.gain : a.value - b.value));
+    const free = opts.filter(o => !o.protected && !o.release && o.drop);
+    const least = free.every(o => o.value >= own);                      // nobody who could go is worth less than him
+    const edge = o => !o.drop || (o.weekGain >= 2 && o.rosGain >= 0) || o.rosGain >= o.noise;
+    const self = opts.find(o => o.release);
+    let best = opts.find(o => !o.protected && (o.release || o.gain > 0)) || self;
+    if (!best.release && least && !edge(best)) best = self;
+    out.activate.push({ pid: r, name: name(r), status: status(r) || "healthy", perWeek: own,
+      call: best.release ? "release" : "activate", best, options: opts });
   }
   const irSpots = rosterPositions.filter(s => s === "IR").length - reserve.length;
   if (irSpots > 0) for (const p of active) if (OUT.has(status(p)) && !protect.has(p))
@@ -1335,19 +1377,22 @@ export const projSE = (wp, p) => spreadOf(wp.qOf(p)) * wp.b.baseline(p) / Math.s
 
 // For each free agent, the drop that gains the most: this week's expected locked total (the real plan: open
 // slots, today's games, locks already made) plus rest-of-season value. Protected = players the plan uses.
+// Rest of season is valued above the roster's lock line (Nov 29, Valuer.weekly / lockLine): a pickup is worth the games
+// of his that would beat what the slot gets anyway, so boom games count and steady sub-line games don't.
 export function waiverMoves(wp, valuer, mine, candidates, protect, limit = 8) {
-  const baseWeek = wp.weekTotal(mine.players), baseRos = valuer.team(mine.players), out = [];
+  const reserve = new Set(mine.reserve || []), L = valuer.lockLine((mine.players || []).filter(p => !reserve.has(p)));
+  const baseWeek = wp.weekTotal(mine.players), baseRos = valuer.team(mine.players, false, L), out = [];
   for (const fa of candidates) {
     let best = null;
     for (const d of mine.players) {
       if (protect.has(d)) continue;
       const roster = swapIn(mine.players, [d], [fa.pid]);
-      const week = wp.weekTotal(roster) - baseWeek, perWeek = valuer.team(roster) - baseRos;
+      const week = wp.weekTotal(roster) - baseWeek, perWeek = valuer.team(roster, false, L) - baseRos;
       const gain = week + perWeek * valuer.discSum;
       if (!best || gain > best.gain) best = { drop: d, gain, week, perWeek };
     }
-    if (best && best.gain > 0.3) out.push({ ...fa, drop: best.drop, dropName: wp.b.name(best.drop),
-      noise: Math.round(Math.hypot(projSE(wp, fa.pid), projSE(wp, best.drop)) * 10) / 10,
+    if (best && best.gain > 0.3) out.push({ ...fa, drop: best.drop, dropName: wp.b.name(best.drop), line: L,
+      noise: Math.round(Math.hypot(valuer.lineSE(fa.pid, L, projSE(wp, fa.pid)), valuer.lineSE(best.drop, L, projSE(wp, best.drop))) * 10) / 10,
       gain: Math.round(best.gain * 10) / 10, weekGain: Math.round(best.week * 10) / 10, rosGain: Math.round(best.perWeek * 10) / 10,
       bid: Math.min(40, Math.max(1, Math.round(best.perWeek * 3 + Math.max(0, best.week) * 0.5 + Math.min(fa.trend || 0, 20000) / 5000))) });
   }

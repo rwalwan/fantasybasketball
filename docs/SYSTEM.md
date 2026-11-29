@@ -236,8 +236,19 @@ plan or trade checks, because it costs about 85 ms per plan versus 6 ms.
   value across the league's rosters (`tradeCtx` in `moves.mjs`, default 500). A deal is offered only if it adds wins for Ryan, doesn't cost the partner
   wins by the same model, and gives the partner back at least ~90% of the market value he gives up. Shapes from 1-for-1
   to 3-for-2, with caps so ideas don't repeat the same players.
-- **Waiver adds**: best free agent adds with the best drop, bid suggestions when the league uses FAAB.
-- **IR**: activate or release a returning player; move an Out player to IR to free a spot.
+- **Waiver adds**: best free agent adds with the best drop, bid suggestions when the league uses FAAB. Gain = this
+  week's expected locked points (the real plan, `wp.weekTotal`) + rest of season. **Since Nov 29 the rest of season is
+  valued above the roster's lock line** L = the per-game average of the roster's Nth-best active player (N = starting
+  slots; `Valuer.lockLine`): each week counts only E[max(what the slot keeps, L)] − L (`Valuer.weekly(p, L)`,
+  `contStats(Q, games, line)`). Ryan: value boom games over steady games at amounts he wouldn't lock. The "real edge"
+  test (`selectAdds`) compares the per-week gain with the projections' uncertainty in the same units (`Valuer.lineSE`).
+  Trades and the displayed per-week values still use plain lock-in value. Test: `test_nov29_boom_adds.mjs`.
+- **IR**: for a healthy player still on IR, every way to bring him back (each active player dropped in turn, or nobody
+  when a roster spot is open) against **releasing him, which is one of the listed options** (Nov 29). If he is the least
+  valuable of everyone who could go, activation must pass the same real-edge test as a waiver add, else the call is
+  release. His games this week count in the activation options (`weekTotal(..., {reserve})`; before Nov 29 he was still
+  treated as on IR, so each option's "this week" was only what the dropped player took away). Rest of season above the
+  lock line, like adds. Move an Out player to IR to free a spot. Tests: `test_ir.mjs`, `test_nov29_ir_release.mjs`.
 
 ### 4.7 Phone alerts (`app/alerts.py`, ntfy)
 Sent once each (deduplicated in `data/state/alerts.json`):
@@ -314,7 +325,7 @@ Every-run loops:
 
 | File | Holds |
 |---|---|
-| `plan_debug.json` | This week's plan from `moves.mjs`: `slots`, `actions`, `rotation`, `outlook`, `bar_debug`, `week_schedule`, `today_options`, **`starters_debug`** and **`opp_debug`** (per slot: lock state, every Sleeper copy of the slot score, manual mark, lineup record; start here for lock bugs), raw rosters/matchups, trade debug |
+| `plan_debug.json` | This week's plan from `moves.mjs`: `slots`, `actions`, `rotation`, `outlook`, `ir`, `waiver_debug` (every scored add before the real-edge filter, with the lock line and plain vs above-line value), `bar_debug`, `week_schedule`, `today_options`, **`starters_debug`** and **`opp_debug`** (per slot: lock state, every Sleeper copy of the slot score, manual mark, lineup record; start here for lock bugs), raw rosters/matchups, trade debug |
 | `lineups_<season>_w<week>.json`, `opp_lineups_*` | Lineup record per `"date|pid"`: `{slot, i, seen, frozen, benched}` (Ryan's and the opponent's, the job's merged with the Worker's) |
 | `lock_source_check.json` | Every run: the public `matchup_legs_raw` lock record compared with the logged-in one, this week and last, all teams (`tools/locksrc.mjs`; Nov 27) |
 | `legs_probe.json` | Left over from the Nov 26 search for Sleeper's eligibility field; nothing reads it |
@@ -391,6 +402,7 @@ Each of these can be re-checked. If new evidence overturns one, change it and up
 | Rotate lockable scores into the tightest slot | Nov 26: +1.4 to +1.75 pts/week, 95% CIs above 0 on three seeds (900 simulated weeks); cost measured that day at ~85 ms vs ~6 ms per plan | `node tools/rotate_study.mjs` |
 | Lineups sampled four times a minute from `matchup_legs_raw`, both teams, plus a one-tap "won't lock" answer | Nov 26: once-a-minute REST samples missed Spencer's bench trip, 15-minute samples missed Edey's; Sleeper publishes no eligibility field (section 1, rule 3) | `test_nov26_bench_trip.mjs`; Spencer/Edey in `plan_debug.json` |
 | Learned numbers go live only through the nightly gate (held-out days, 95% interval, limits, capped step, 7-day watch with automatic revert) | Nov 27: on Nov 13-25 first-sight records, the play-rate refit beat the live rates by 0.14 log loss per game (95% interval 0.05-0.23, 624 held-out games); Out a day ahead had been 0% while 42% played | `test_nov27_learning.py`; the Insights tab log; `learned.json` on the `learning` branch |
+| Waiver adds (and IR activations) valued above the roster's lock line, not by plain lock-in value | Nov 29: `tools/waiver_study.mjs` on Ryan's roster, 18 synthetic forwards (average 24/28/32 x spread 0.6/1/1.5 x 3 or 4 games), each added for the weakest player, 300 weeks the real engine plays x 3 seeds. Steady candidates were worth less than nothing to the engine (average 32, spread 0.6, 4 games: -2.0 pts/week, CI -3.5 to -0.5); boom ones the most (32, spread 1.5, 3 games: +3.7, CI 1.8 to 5.6). Rank correlation with those results 0.52 / 0.59 / 0.80 plain vs 0.61 / 0.71 / 0.85 above the line; clearly separated pairs ordered right 105 vs 113 of 118. Lines from 29 to 44 did about the same | `node tools/waiver_study.mjs 300 <seed> plan_debug.json value_debug.json`; `plan_debug.json` `waiver_debug` |
 | Only tested code runs in the 15-min job (not the Worker) | a broken commit once ran in the 15-min job (review 2, 7b) | `tools/tested_code.sh`, `test_r2_7_tested_code.py` |
 
 ## 9. Known limits and open questions

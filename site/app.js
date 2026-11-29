@@ -180,7 +180,7 @@ function render() {
   const mline = ol?.opp ? `<div class="pos" style="margin-bottom:6px" title="Projected final: locked games + live games' remaining projection + the expected value of every open slot. Range = 80% likely band. Win chance = probability your final beats theirs.">Projected final: you <b>${r1(ol.mean)}</b> <span class="pos">(${band(ol.mean, ol.sd)})</span> vs ${esc(base.users[oppOwner] || "opponent")} <b>${r1(ol.opp.mean)}</b> <span class="pos">(${band(ol.opp.mean, Math.sqrt(ol.opp.var))})</span> · win chance <b>${pct(ol.winProb)}</b></div>` : "";
   $("now").innerHTML = mline + (nextBy ? `<b>Next deadline:</b> <span class="when">${until(nextBy)}</span> (${esc(tipTime(nextBy))})` : "<b>No deadlines pending.</b>") +
     `<ul>${acts.filter(a => a.kind !== "pass").map(a => { const [w, ...rest] = a.text.split(" "); return `<li><b>${esc(w)}</b> ${esc(rest.join(" "))} <span class="pos">· ${esc(when(a))}</span></li>`; }).join("")}` +
-    c.ir.activate.map(x => `<li><b>IR</b> ${esc(x.name)} is ${esc(x.status)}: ${x.call === "activate" ? `activate him, drop ${esc(x.best.dropName)}` : "release him"} <span class="pos">· Sleeper blocks adds until he's off IR · Moves tab</span></li>`).join("") +
+    c.ir.activate.map(x => `<li><b>IR</b> ${esc(x.name)} is ${esc(x.status)}: ${x.call === "activate" ? (x.best.drop ? `activate him, drop ${esc(x.best.dropName)}` : "activate him (open roster spot)") : "release him"} <span class="pos">· Sleeper blocks adds until he's off IR · Moves tab</span></li>`).join("") +
     c.ir.toIR.map(x => `<li><b>IR</b> move ${esc(x.name)} (${esc(x.status)}) to IR <span class="pos">· frees a roster spot</span></li>`).join("") +
     (passes.length ? `<li><b>Pass</b> ${passes.map(a => esc(a.text.replace(/^Don't lock /, ""))).join(", ")} <span class="pos">· waiting is worth more</span></li>` : "") +
     (topAdd ? `<li><b>Waiver</b> add ${esc(topAdd.name)}, drop ${esc(topAdd.dropName)}${usesFaab(base.league.settings, live.rosters) ? ` — bid $${topAdd.bid}` : ""} <span class="pos">· Moves tab</span></li>` : "") + `</ul>`;
@@ -243,7 +243,7 @@ function render() {
         return `<td class="c up${td}" title="vs ${esc(x.opp)}${x.tip ? " · " + esc(tipTime(x.tip)) : ""}">${Math.round(x.mu)}</td>`; }).join("") + `<td class="n">${r.left}</td></tr>`).join("");
 
   const w = c.waivers;
-  $("waivers").innerHTML = `<tr><th>Player</th><th>Team</th><th>Pos</th><th>FP/G</th><th>Games left</th><th title="Expected locked points gained this week with the best drop">This week</th><th title="Lock-in points per week after this one">Per week after</th><th>Drop</th><th>Last 3</th><th>Adds 24h</th><th>Experts</th><th>Bid</th></tr>` +
+  $("waivers").innerHTML = `<tr><th>Player</th><th>Team</th><th>Pos</th><th>FP/G</th><th>Games left</th><th title="Expected locked points gained this week with the best drop">This week</th><th title="Lock-in points per week after this one, counting only games above your lock line (your 10th-best player's average): boom games count, steady games you wouldn't lock don't">Per week after</th><th>Drop</th><th>Last 3</th><th>Adds 24h</th><th>Experts</th><th>Bid</th></tr>` +
     w.list.map(x => `<tr><td>${esc(x.name)}${x.status ? `<span class="st">${esc(x.status)}</span>` : ""}</td><td>${esc(x.team)}</td><td class="pos">${esc(x.pos)}</td><td class="n">${r1(x.fpg)}</td><td class="n">${x.left}</td><td class="n">${x.drop ? (x.weekGain >= 0 ? "+" : "") + r1(x.weekGain) : "–"}</td><td class="n">${x.drop ? (x.rosGain >= 0 ? "+" : "") + r1(x.rosGain) : "–"}</td><td class="pos">${x.drop ? esc(x.drop) : "no gain"}</td><td class="n">${x.recent.map(r1).join(" / ") || "–"}</td><td class="n">${x.trend.toLocaleString()}</td><td class="n">${consCell(x.pid)}</td><td class="n">${x.bid && usesFaab(base.league.settings, live.rosters) ? "$" + x.bid : "–"}</td></tr>`).join("");
 
   try { renderMatchup(c, oppOwner); } catch (e) { console.error("matchup view:", e); $("h2h").innerHTML = `<div class="box"><div class="row"><span class="pos">Matchup view failed: ${esc(e.message)}</span></div></div>`; }
@@ -399,10 +399,19 @@ function renderTrades(c) {
 function renderIR(ir) {
   const sg = v => (v >= 0 ? "+" : "") + r1(v);
   const card = x => {
-    const b = x.best, rows = x.options.slice(0, 6).map(o => `<tr><td>${esc(o.dropName)} <span class="pos">${r1(o.value)}/wk</span>${o.protected ? ' <span class="pos">(score banked this week)</span>' : ""}</td><td class="n">${sg(o.weekGain)}</td><td class="n">${sg(o.rosGain)}</td><td class="n"><b>${sg(o.gain)}</b></td></tr>`).join("");
+    // Nov 29: releasing him is one of the rows (Ryan: consider dropping the returning player himself), always shown
+    const b = x.best, self = x.options.find(o => o.release);
+    const shown = x.options.slice(0, 6); if (self && !shown.includes(self)) shown.push(self);
+    const who = o => o.release ? `${esc(o.dropName)} himself <span class="pos">(release him) ${r1(o.value)}/wk</span>`
+      : o.drop ? `${esc(o.dropName)} <span class="pos">${r1(o.value)}/wk</span>${o.protected ? ' <span class="pos">(score banked this week)</span>' : ""}`
+      : `Nobody <span class="pos">(open roster spot)</span>`;
+    const rows = shown.map(o => `<tr${o === b ? ' class="good"' : ""}><td>${who(o)}</td><td class="n">${sg(o.weekGain)}</td><td class="n">${sg(o.rosGain)}</td><td class="n"><b>${sg(o.gain)}</b></td></tr>`).join("");
+    const top = x.options.find(o => !o.release && !o.protected);
     const verdict = x.call === "activate"
-      ? `Activate him and drop <b>${esc(b.dropName)}</b>: ${sg(b.gain)} points over the rest of the season (${sg(b.weekGain)} this week, ${sg(b.rosGain)}/week after).${Math.abs(b.rosGain) < b.noise ? ` The per-week gain is inside the projections' uncertainty (±${r1(b.noise)}), so it's close.` : ""}`
-      : `Release him: no drop beats keeping your current roster.`;
+      ? `Activate him and ${b.drop ? `drop <b>${esc(b.dropName)}</b>` : "use your open roster spot"}: ${sg(b.gain)} points over the rest of the season (${sg(b.weekGain)} this week, ${sg(b.rosGain)}/week after).${Math.abs(b.rosGain) < b.noise ? ` The per-week gain is inside the projections' uncertainty (±${r1(b.noise)}), so it's close.` : ""}`
+      : top && top.gain > 0
+        ? `Release him: he's worth less per week (${r1(x.perWeek)}) than anyone you could drop, and the best swap (for ${esc(top.dropName)}, ${sg(top.gain)}) isn't a clear gain.`
+        : `Release him: no drop beats keeping your current roster.`;
     return `<div class="slot lock"><div class="top"><span><span class="nm">${esc(x.name)}</span> <span class="pos">on IR, now ${esc(x.status)} · ${r1(x.perWeek)}/week</span></span><span class="tag">${x.call === "activate" ? "activate" : "release"}</span></div>` +
       `<p>${verdict} Sleeper blocks adds and trades while he sits on IR healthy.</p>` +
       `<div class="wrap"><table><tr><th>Drop</th><th>This week</th><th>Per week after</th><th>Season total</th></tr>${rows}</table></div></div>`;
@@ -414,7 +423,7 @@ function renderMoves() {
   const m = live.moves || { adds: [], trades: [] };
   $("movesmeta").textContent = m.generated ? `Suggestions updated ${new Date(m.generated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}; refreshed every 15 minutes.` : "";
   $("adds").innerHTML = (m.adds || []).length ? m.adds.map(x => `<div class="slot lock"><div class="top"><span><span class="nm">Add ${esc(x.name)}</span> <span class="pos">${esc(x.team)} ${esc(x.pos)}</span></span><span class="tag">${usesFaab(base.league.settings, live.rosters) ? `bid $${x.bid}` : "waiver claim"}</span></div>` +
-      `<p>Drop <b>${esc(x.dropName)}</b>. ${x.weekGain != null ? `+${r1(x.weekGain)} locked pts this week, ${x.rosGain >= 0 ? "+" : ""}${r1(x.rosGain)}/week after` : `Team +${r1(x.gain)}`} · ${r1(x.fpg)} FP/G · ${x.left} games left this week${x.experts ? ` · ${Math.round(x.experts.bull_share * 100)}% of experts say add` : ""}${x.trend ? ` · ${x.trend.toLocaleString()} adds in 24h` : ""}</p>` +
+      `<p>Drop <b>${esc(x.dropName)}</b>. ${x.weekGain != null ? `+${r1(x.weekGain)} locked pts this week, ${x.rosGain >= 0 ? "+" : ""}${r1(x.rosGain)}/week after${x.line ? ` (games above ${r1(x.line)}, your lock line)` : ""}` : `Team +${r1(x.gain)}`} · ${r1(x.fpg)} FP/G · ${x.left} games left this week${x.experts ? ` · ${Math.round(x.experts.bull_share * 100)}% of experts say add` : ""}${x.trend ? ` · ${x.trend.toLocaleString()} adds in 24h` : ""}</p>` +
       ((x.uncertain || []).length ? `<p class="bad">Value uncertain: ${x.uncertain.map(esc).join(", ")} ${x.uncertain.length > 1 ? "are" : "is"} out long-term with no reported return timeline.</p>` : "") + (x.reason ? `<p><i>${esc(x.reason)}</i></p>` : "") + `</div>`).join("")
     : `<div class="box"><div class="row"><span class="pos">No add/drop improves your team right now.</span></div></div>`;
   $("trades2").innerHTML = (m.trades || []).length ? m.trades.map((x, i) => `<div class="slot start"><div class="top"><span class="nm">${esc(x.partner)}</span><span class="tag">${x.winsMe != null ? `${wins(x.winsMe)} wins you / ${wins(x.winsThem)} them` : `+${r1(x.dm)} you / +${r1(x.dt)} them`}</span></div>` +

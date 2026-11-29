@@ -83,7 +83,8 @@ const protect = new Set([...(mine.reserve || []),
 const claims = (() => { try { return st("claims"); } catch { return { consensus: {} }; } })();
 const fa = wp.waivers(trending, 40).list;
 const valuer = new Valuer({ book, schedule, Q: st("quantiles"), rosterPositions: league.roster_positions, week, today, settings: league.settings, freeAgents: fa.map(x => x.pid) });
-const adds = selectAdds(waiverMoves(wp, valuer, mine, fa, protect, 12), claims.consensus || {});
+const allAdds = waiverMoves(wp, valuer, mine, fa, protect, 12);
+const adds = selectAdds(allAdds, claims.consensus || {});
 // trades: every team's week too (this week's win chance is part of a trade's value: a player whose slot is locked or
 // who has no games left is worth nothing more this week; one with games left is). Each team's plan and outlook from
 // the same model as the win-chance log; ours and our opponent's are the real ones above.
@@ -144,7 +145,7 @@ fs.writeFileSync(stateFile("reasons.json"), JSON.stringify(cache));
 const out = {
   generated: new Date().toISOString(), week,
   adds: adds.map(m => ({ pid: m.pid, name: m.name, team: m.team, pos: m.pos, fpg: m.fpg, left: m.left, trend: m.trend,
-    drop: m.drop, dropName: m.dropName, gain: m.gain, weekGain: m.weekGain, rosGain: m.rosGain, bid: m.bid, experts: m.experts ? { bull_share: m.experts.bull_share, n: m.experts.n } : null,
+    drop: m.drop, dropName: m.dropName, gain: m.gain, weekGain: m.weekGain, rosGain: m.rosGain, line: m.line, bid: m.bid, experts: m.experts ? { bull_share: m.experts.bull_share, n: m.experts.n } : null,
     uncertain: [m.pid, m.drop].filter(p => book.avail?.players?.[p]?.uncertain).map(p => book.name(p)),
     reason: cache[`add|${m.pid}|${m.drop}|${today}`] || null })),
   trades: trades.map(t => ({ partner: t.partner, roster_id: t.roster_id, give: t.give, get: t.get, giveNames: t.giveNames, getNames: t.getNames,
@@ -167,6 +168,10 @@ fs.writeFileSync("site/static/plan.json", JSON.stringify({ week, generated: out.
 // full plan snapshot on the state branch, for debugging what the engine saw
 fs.writeFileSync(stateFile("plan_debug.json"), JSON.stringify({ at: new Date().toISOString(), today, week, expectedTotal: plan.expectedTotal,
   slots: plan.slots, actions: plan.actions, rotation: plan.rotation, idle: plan.idle, outlook: plan.outlook, adds: out.adds, trades: out.trades,
+  // Nov 29: every scored add before the "real edge" filter, valued above the lock line (line), with each player's
+  // plain lock-in value per week for comparison
+  waiver_debug: allAdds.map(m => ({ name: m.name, fpg: m.fpg, drop: m.dropName, gain: m.gain, weekGain: m.weekGain, rosGain: m.rosGain, noise: m.noise, line: m.line,
+    plain: Math.round(valuer.perWeek(m.pid) * 10) / 10, above: Math.round(valuer.perWeek(m.pid, m.line) * 10) / 10 })),
   bar_debug: wp.barDebug, week_schedule: wp.lastSchedule, today_options: wp.lastToday,
   ir: irMoves(wp, valuer, mine, league.roster_positions, new Set(plan.slots.filter(s => ["locked", "keep", "live"].includes(s.action)).map(s => s.pid))),
   starters_debug: (my.starters || []).map(p => ({ pid: p, name: book.name(p), sleeper: my.players_points?.[p] ?? null, slot: wp.slotPoints(p) ?? null, copies: wp.slotCandidates(p), manualLock: locks[p] ?? null,
