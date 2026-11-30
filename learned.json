@@ -184,61 +184,61 @@
    ]
   },
   {
-   "at": "2026-11-29T18:50+00:00",
+   "at": "2026-11-30T23:37+00:00",
    "model": "baseline",
    "title": "Season-start projection (how fast this season's games outweigh last season's)",
    "event": "kept current",
-   "why": "a refit was not clearly better on 1334 player checkpoints it never saw (the 2026-27 season, 324 players): average prediction error down 0.012 (95% interval -0.015 to +0.041)",
-   "n": 1334,
-   "days": 324,
-   "gain": 0.01247,
+   "why": "a refit was not clearly better on 1379 player checkpoints it never saw (the 2026-27 season, 327 players): average prediction error down 0.008 (95% interval -0.018 to +0.034)",
+   "n": 1379,
+   "days": 327,
+   "gain": 0.00821,
    "ci": [
-    -0.01466,
-    0.0408
+    -0.01801,
+    0.03446
    ]
   },
   {
-   "at": "2026-11-29T18:50+00:00",
+   "at": "2026-11-30T23:37+00:00",
    "model": "spread",
    "title": "Boom-or-bust spread per player (how much of a player's own spread is real)",
    "event": "kept current",
    "why": "a refit on 3458 player checkpoints came out at the current numbers"
   },
   {
-   "at": "2026-11-29T18:50+00:00",
+   "at": "2026-11-30T23:37+00:00",
    "model": "wins_per_point",
    "title": "Wins per point (how much a weekly point is worth in trades), from other leagues' final scores",
    "event": "kept current",
-   "why": "a refit was not clearly better on 668 matchups it never saw (the newest 2 weeks, 60 leagues): average prediction error up 0.003 (95% interval 0.001 to 0.005)",
-   "n": 668,
+   "why": "a refit was not clearly better on 334 matchups it never saw (the newest 1 weeks, 60 leagues): average prediction error up 0.001 (95% interval -0.000 to +0.001)",
+   "n": 334,
    "days": 60,
-   "gain": -0.00328,
+   "gain": -0.00058,
    "ci": [
-    -0.0055,
-    -0.00099
+    -0.00131,
+    0.00021
    ]
   },
   {
-   "at": "2026-11-29T18:50+00:00",
+   "at": "2026-11-30T23:37+00:00",
    "model": "win_chance",
    "title": "Win chance calibration (are the projected ranges too wide or too narrow?)",
    "event": "skipped",
    "why": "not enough graded data yet (48 rows to fit, 18 to test over 3 days)"
   },
   {
-   "at": "2026-11-29T18:50+00:00",
+   "at": "2026-11-30T23:37+00:00",
    "model": "upside",
    "title": "Upside when teammates are out (how much higher games run when minutes open up)",
    "event": "kept current",
-   "why": "a refit was not clearly better on 2035 games it never saw (last 13 days): average prediction error up 0.015 (95% interval 0.009 to 0.020)",
-   "n": 2035,
+   "why": "a refit was not clearly better on 2050 games it never saw (last 13 days): average prediction error up 0.012 (95% interval 0.007 to 0.017)",
+   "n": 2050,
    "days": 13,
-   "gain": -0.01471,
+   "gain": -0.01168,
    "ci": [
-    -0.02003,
-    -0.00949
+    -0.01668,
+    -0.00713
    ]
   }
  ],
- "updated": "2026-11-29T18:50+00:00"
+ "updated": "2026-11-30T23:37+00:00"
 }
