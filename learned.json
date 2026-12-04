@@ -110,9 +110,9 @@
     }
    },
    "since": "2026-11-27",
-   "status": "watching",
+   "status": "kept",
    "title": "Play chances for players listed Out, GTD/DTD, Probable or Doubtful",
-   "watch_until": "2026-12-04"
+   "watch_until": null
   },
   "return_rate": {
    "params": {
@@ -184,28 +184,36 @@
    ]
   },
   {
-   "at": "2026-12-03T12:50+00:00",
+   "at": "2026-12-04T19:23+00:00",
+   "model": "play_first",
+   "title": "Play chances for players listed Out, GTD/DTD, Probable or Doubtful",
+   "event": "kept after watch",
+   "why": "graded on 524 games since 2026-11-27: not worse than the version it replaced (average prediction error down 0.218 (95% interval 0.141 to 0.304))",
+   "n": 524
+  },
+  {
+   "at": "2026-12-04T19:23+00:00",
    "model": "baseline",
    "title": "Season-start projection (how fast this season's games outweigh last season's)",
    "event": "kept current",
-   "why": "a refit was not clearly better on 1453 player checkpoints it never saw (the 2026-27 season, 331 players): average prediction error down 0.010 (95% interval -0.016 to +0.037)",
-   "n": 1453,
+   "why": "a refit was not clearly better on 1462 player checkpoints it never saw (the 2026-27 season, 331 players): average prediction error down 0.011 (95% interval -0.015 to +0.038)",
+   "n": 1462,
    "days": 331,
-   "gain": 0.01024,
+   "gain": 0.01143,
    "ci": [
-    -0.01583,
-    0.03655
+    -0.01511,
+    0.0381
    ]
   },
   {
-   "at": "2026-12-03T12:50+00:00",
+   "at": "2026-12-04T19:23+00:00",
    "model": "spread",
    "title": "Boom-or-bust spread per player (how much of a player's own spread is real)",
    "event": "kept current",
    "why": "a refit on 3458 player checkpoints came out at the current numbers"
   },
   {
-   "at": "2026-12-03T12:50+00:00",
+   "at": "2026-12-04T19:23+00:00",
    "model": "wins_per_point",
    "title": "Wins per point (how much a weekly point is worth in trades), from other leagues' final scores",
    "event": "kept current",
@@ -219,26 +227,26 @@
    ]
   },
   {
-   "at": "2026-12-03T12:50+00:00",
+   "at": "2026-12-04T19:23+00:00",
    "model": "win_chance",
    "title": "Win chance calibration (are the projected ranges too wide or too narrow?)",
    "event": "skipped",
    "why": "not enough graded data yet (60 rows to fit, 24 to test over 4 days)"
   },
   {
-   "at": "2026-12-03T12:50+00:00",
+   "at": "2026-12-04T19:23+00:00",
    "model": "upside",
    "title": "Upside when teammates are out (how much higher games run when minutes open up)",
    "event": "kept current",
-   "why": "a refit was not clearly better on 2035 games it never saw (last 13 days): average prediction error up 0.004 (95% interval 0.001 to 0.008)",
-   "n": 2035,
+   "why": "a refit was not clearly better on 2012 games it never saw (last 13 days): average prediction error up 0.004 (95% interval 0.000 to 0.009)",
+   "n": 2012,
    "days": 13,
-   "gain": -0.00416,
+   "gain": -0.00449,
    "ci": [
-    -0.00761,
-    -0.00084
+    -0.00872,
+    -0.00019
    ]
   }
  ],
- "updated": "2026-12-03T12:50+00:00"
+ "updated": "2026-12-04T19:23+00:00"
 }
