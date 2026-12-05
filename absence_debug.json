@@ -1,0 +1,210 @@
+{
+ "player_games": 5244,
+ "this_week_top": [
+  {
+   "name": "Bones Hyland",
+   "date": "2026-12-06",
+   "factor": 1.24,
+   "why": [
+    "LaMelo Ball may sit: +2 min (+4 min when he sits, 4 games this season)"
+   ]
+  },
+  {
+   "name": "Kris Murray",
+   "date": "2026-12-05",
+   "factor": 1.229,
+   "why": [
+    "Cameron Boozer out: +3 min (+4 min when he sits, 7 games this season)",
+    "Jerami Grant out: +3 min (+4 min when he sits, 8 games this season)"
+   ]
+  },
+  {
+   "name": "Joan Beringer",
+   "date": "2026-12-06",
+   "factor": 1.217,
+   "why": [
+    "Rudy Gobert may sit: +2 min (+5 min when he sits, 2 games this season)"
+   ]
+  },
+  {
+   "name": "Olivier-Maxence Prosper",
+   "date": "2026-12-05",
+   "factor": 1.208,
+   "why": [
+    "Jerami Grant out: +2 min (+3 min when he sits, 7 games this season)"
+   ]
+  },
+  {
+   "name": "Taylor Hendricks",
+   "date": "2026-12-05",
+   "factor": 1.151,
+   "why": [
+    "Jerami Grant out: +2 min (+3 min when he sits, 8 games this season)",
+    "Cameron Boozer out: +2 min (+3 min when he sits, 7 games this season)"
+   ]
+  },
+  {
+   "name": "Luke Kennard",
+   "date": "2026-12-06",
+   "factor": 1.147,
+   "why": [
+    "Jalen Green out: +3 min (+3 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Cam Spencer",
+   "date": "2026-12-05",
+   "factor": 1.107,
+   "why": [
+    "Cameron Boozer out: +2 min (+3 min when he sits, 7 games this season)"
+   ]
+  },
+  {
+   "name": "Jahmai Mashack",
+   "date": "2026-12-05",
+   "factor": 1.094,
+   "why": [
+    "Cameron Boozer out: +2 min (+3 min when he sits, 5 games this season)"
+   ]
+  },
+  {
+   "name": "Scotty Pippen Jr.",
+   "date": "2026-12-05",
+   "factor": 1.092,
+   "why": [
+    "Cameron Boozer out: +3 min (+3 min when he sits, 0 games this season)",
+    "Javon Small back: -2 min"
+   ]
+  },
+  {
+   "name": "Khaman Maluach",
+   "date": "2026-12-06",
+   "factor": 1.082,
+   "why": [
+    "Jalen Green out: +2 min (+2 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Anfernee Simons",
+   "date": "2026-12-04",
+   "factor": 1.081,
+   "why": [
+    "Jaylen Brown out: +2 min (+3 min when he sits, 7 games this season)",
+    "Dean Wade out: +2 min (+2 min when he sits, 8 games this season)"
+   ]
+  },
+  {
+   "name": "Kentavious Caldwell-Pope",
+   "date": "2026-12-04",
+   "factor": 1.07,
+   "why": [
+    "Jaylen Brown out: +2 min (+3 min when he sits, 7 games this season)",
+    "Dean Wade out: +2 min (+3 min when he sits, 8 games this season)"
+   ]
+  },
+  {
+   "name": "Jordan Goodwin",
+   "date": "2026-12-06",
+   "factor": 1.059,
+   "why": [
+    "Jalen Green out: +2 min (+2 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Ausar Thompson",
+   "date": "2026-12-05",
+   "factor": 1.059,
+   "why": [
+    "Cade Cunningham out: +2 min (+3 min when he sits, 6 games this season)"
+   ]
+  },
+  {
+   "name": "Daniss Jenkins",
+   "date": "2026-12-05",
+   "factor": 1.056,
+   "why": [
+    "Cade Cunningham out: +2 min (+3 min when he sits, 6 games this season)"
+   ]
+  },
+  {
+   "name": "Miles Bridges",
+   "date": "2026-12-06",
+   "factor": 1.055,
+   "why": [
+    "Jalen Green out: +2 min (+2 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Dillon Brooks",
+   "date": "2026-12-06",
+   "factor": 1.053,
+   "why": [
+    "Jalen Green out: +2 min (+2 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Ronald Holland II",
+   "date": "2026-12-05",
+   "factor": 1.047,
+   "why": [
+    "Cade Cunningham out: +2 min (+2 min when he sits, 5 games this season)"
+   ]
+  },
+  {
+   "name": "Dean Wade",
+   "date": "2026-12-04",
+   "factor": 1.037,
+   "why": [
+    "Jaylen Brown out: +3 min (+3 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Brice Sensabaugh",
+   "date": "2026-12-06",
+   "factor": 1.037,
+   "why": [
+    "Svi Mykhailiuk may sit: +2 min (+4 min when he sits, 3 games this season)"
+   ]
+  },
+  {
+   "name": "Collin Gillespie",
+   "date": "2026-12-06",
+   "factor": 1.029,
+   "why": [
+    "Jalen Green out: +2 min (+2 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Kingston Flemings",
+   "date": "2026-12-04",
+   "factor": 1.028,
+   "why": [
+    "CJ McCollum out: +2 min (+3 min when he sits, 5 games this season)"
+   ]
+  },
+  {
+   "name": "Jock Landale",
+   "date": "2026-12-04",
+   "factor": 1.019,
+   "why": [
+    "CJ McCollum out: +2 min (+2 min when he sits, 0 games this season)"
+   ]
+  },
+  {
+   "name": "Jaylen Brown",
+   "date": "2026-12-04",
+   "factor": 1.017,
+   "why": [
+    "Dean Wade out: +2 min (+3 min when he sits, 2 games this season)"
+   ]
+  },
+  {
+   "name": "GG Jackson",
+   "date": "2026-12-05",
+   "factor": 1.014,
+   "why": [
+    "Cameron Boozer out: +2 min (+2 min when he sits, 0 games this season)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "listed": 99,
+ "worker_items": 7,
+ "current": 21,
+ "raised": [
+  {
+   "pid": "2267",
+   "name": "Cade Cunningham",
+   "team": "DET",
+   "from": "DTD",
+   "to": "Out",
+   "comment": "Cunningham (knee) won't play Saturday against the Celtics.",
+   "at": "2026-12-04T22:19Z"
+  }
+ ],
+ "worker_changes": []
+}

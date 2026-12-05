@@ -1,0 +1,252 @@
+{
+ "models": {
+  "play_first": {
+   "params": {
+    "ahead": {
+     "Out": {
+      "0": 0.25,
+      "1": 0.25,
+      "2-3": 0.211,
+      "4+": 0.083
+     },
+     "Questionable": {
+      "0": 0.642,
+      "1": 0.602,
+      "2-3": 0.587,
+      "4+": 0.356
+     },
+     "Probable": {
+      "0": 0.866,
+      "1": 0.866,
+      "2-3": 0.866,
+      "4+": 0.866
+     },
+     "Doubtful": {
+      "0": 0.042,
+      "1": 0.042,
+      "2-3": 0.042,
+      "4+": 0.042
+     }
+    },
+    "gameday": {
+     "Out": {
+      "0": 0.041,
+      "1": 0.016,
+      "2-3": 0.018,
+      "4+": 0.007
+     },
+     "Questionable": {
+      "0": 0.843,
+      "1": 0.796,
+      "2-3": 0.804,
+      "4+": 0.587
+     },
+     "Probable": {
+      "0": 0.866,
+      "1": 0.866,
+      "2-3": 0.866,
+      "4+": 0.866
+     },
+     "Doubtful": {
+      "0": 0.042,
+      "1": 0.042,
+      "2-3": 0.042,
+      "4+": 0.042
+     }
+    }
+   },
+   "previous": {
+    "ahead": {
+     "Out": {
+      "0": 0.0,
+      "1": 0.0,
+      "2-3": 0.0,
+      "4+": 0.0
+     },
+     "Questionable": {
+      "0": 0.577,
+      "1": 0.577,
+      "2-3": 0.577,
+      "4+": 0.577
+     },
+     "Probable": {
+      "0": 0.866,
+      "1": 0.866,
+      "2-3": 0.866,
+      "4+": 0.866
+     },
+     "Doubtful": {
+      "0": 0.042,
+      "1": 0.042,
+      "2-3": 0.042,
+      "4+": 0.042
+     }
+    },
+    "gameday": {
+     "Out": {
+      "0": 0.0,
+      "1": 0.0,
+      "2-3": 0.0,
+      "4+": 0.0
+     },
+     "Questionable": {
+      "0": 0.718,
+      "1": 0.718,
+      "2-3": 0.718,
+      "4+": 0.718
+     },
+     "Probable": {
+      "0": 0.866,
+      "1": 0.866,
+      "2-3": 0.866,
+      "4+": 0.866
+     },
+     "Doubtful": {
+      "0": 0.042,
+      "1": 0.042,
+      "2-3": 0.042,
+      "4+": 0.042
+     }
+    }
+   },
+   "since": "2026-11-27",
+   "status": "kept",
+   "title": "Play chances for players listed Out, GTD/DTD, Probable or Doubtful",
+   "watch_until": null
+  },
+  "return_rate": {
+   "params": {
+    "1": 0.42,
+    "2": 0.369,
+    "3": 0.187,
+    "4": 0.181,
+    "5": 0.213,
+    "6": 0.142,
+    "7": 0.186,
+    "8": 0.228,
+    "9-12": 0.133,
+    "13-20": 0.032,
+    "21+": 0.118
+   },
+   "previous": {
+    "1": 0.503,
+    "2": 0.302,
+    "3": 0.252,
+    "4": 0.25,
+    "5": 0.226,
+    "6": 0.18,
+    "7": 0.157,
+    "8": 0.218,
+    "9-12": 0.117,
+    "13-20": 0.118,
+    "21+": 0.118
+   },
+   "since": "2026-11-29",
+   "status": "watching",
+   "title": "Return rates after missed games (how soon an injured player comes back)",
+   "watch_until": "2026-12-06"
+  }
+ },
+ "log": [
+  {
+   "at": "2026-11-27T05:32+00:00",
+   "model": "play_first",
+   "title": "Play chances for players listed Out, GTD/DTD, Probable or Doubtful",
+   "event": "promoted",
+   "why": "better on 624 games it never saw (last 12 days): prediction error down 0.140 per game (95% interval 0.049 to 0.228). Changed: Out after 0 missed games a day or more ahead: 0% to 25%; Out after 1 missed games a day or more ahead: 0% to 25%; Out after 2-3 missed games a day or more ahead: 0% to 21%; Out after 4+ missed games a day or more ahead: 0% to 8%; GTD/DTD after 0 missed games a day or more ahead: 58% to 64%; GTD/DTD after 4+ missed games a day or more ahead: 58% to 36%; and 4 more.",
+   "n": 624,
+   "days": 12,
+   "gain": 0.14024,
+   "ci": [
+    0.04929,
+    0.2282
+   ]
+  },
+  {
+   "at": "2026-11-28T18:23+00:00",
+   "model": "return_rate",
+   "title": "Return rates after missed games (how soon an injured player comes back)",
+   "event": "skipped",
+   "why": "not enough graded data yet (124 rows to fit, 153 to test over 7 days)"
+  },
+  {
+   "at": "2026-11-29T18:50+00:00",
+   "model": "return_rate",
+   "title": "Return rates after missed games (how soon an injured player comes back)",
+   "event": "promoted",
+   "why": "better on 141 games it never saw (last 7 days): average prediction error down 0.032 (95% interval 0.016 to 0.045). Changed: after 1 missed: 50% to 42%; after 2 missed: 30% to 37%; after 3 missed: 25% to 19%; after 4 missed: 25% to 18%; after 6 missed: 18% to 14%; after 13-20 missed: 12% to 3%.",
+   "n": 141,
+   "days": 7,
+   "gain": 0.03246,
+   "ci": [
+    0.01566,
+    0.0447
+   ]
+  },
+  {
+   "at": "2026-12-04T19:23+00:00",
+   "model": "play_first",
+   "title": "Play chances for players listed Out, GTD/DTD, Probable or Doubtful",
+   "event": "kept after watch",
+   "why": "graded on 524 games since 2026-11-27: not worse than the version it replaced (average prediction error down 0.218 (95% interval 0.141 to 0.304))",
+   "n": 524
+  },
+  {
+   "at": "2026-12-04T19:23+00:00",
+   "model": "baseline",
+   "title": "Season-start projection (how fast this season's games outweigh last season's)",
+   "event": "kept current",
+   "why": "a refit was not clearly better on 1462 player checkpoints it never saw (the 2026-27 season, 331 players): average prediction error down 0.011 (95% interval -0.015 to +0.038)",
+   "n": 1462,
+   "days": 331,
+   "gain": 0.01143,
+   "ci": [
+    -0.01511,
+    0.0381
+   ]
+  },
+  {
+   "at": "2026-12-04T19:23+00:00",
+   "model": "spread",
+   "title": "Boom-or-bust spread per player (how much of a player's own spread is real)",
+   "event": "kept current",
+   "why": "a refit on 3458 player checkpoints came out at the current numbers"
+  },
+  {
+   "at": "2026-12-04T19:23+00:00",
+   "model": "wins_per_point",
+   "title": "Wins per point (how much a weekly point is worth in trades), from other leagues' final scores",
+   "event": "kept current",
+   "why": "a refit was not clearly better on 668 matchups it never saw (the newest 2 weeks, 60 leagues): average prediction error up 0.001 (95% interval 0.000 to 0.001)",
+   "n": 668,
+   "days": 60,
+   "gain": -0.00074,
+   "ci": [
+    -0.00133,
+    -0.00012
+   ]
+  },
+  {
+   "at": "2026-12-04T19:23+00:00",
+   "model": "win_chance",
+   "title": "Win chance calibration (are the projected ranges too wide or too narrow?)",
+   "event": "skipped",
+   "why": "not enough graded data yet (60 rows to fit, 24 to test over 4 days)"
+  },
+  {
+   "at": "2026-12-04T19:23+00:00",
+   "model": "upside",
+   "title": "Upside when teammates are out (how much higher games run when minutes open up)",
+   "event": "kept current",
+   "why": "a refit was not clearly better on 2012 games it never saw (last 13 days): average prediction error up 0.004 (95% interval 0.000 to 0.009)",
+   "n": 2012,
+   "days": 13,
+   "gain": -0.00449,
+   "ci": [
+    -0.00872,
+    -0.00019
+   ]
+  }
+ ],
+ "updated": "2026-12-04T19:23+00:00"
+}
