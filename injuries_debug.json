@@ -1,0 +1,35 @@
+{
+ "listed": 93,
+ "worker_items": 3,
+ "current": 16,
+ "raised": [
+  {
+   "pid": "2179",
+   "name": "LaMelo Ball",
+   "team": "MIN",
+   "from": "DTD",
+   "to": "Out",
+   "comment": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
+   "at": "2026-12-05T22:10Z"
+  },
+  {
+   "pid": "1534",
+   "name": "Jordan Clarkson",
+   "team": "NYK",
+   "from": "DTD",
+   "to": "Out",
+   "comment": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
+   "at": "2026-12-05T22:13Z"
+  },
+  {
+   "pid": "1265",
+   "name": "Jrue Holiday",
+   "team": "POR",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
+   "at": "2026-12-05T21:00Z"
+  }
+ ],
+ "worker_changes": []
+}
