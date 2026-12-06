@@ -4,6 +4,60 @@
    "params": {
     "ahead": {
      "Out": {
+      "0": 0.391,
+      "1": 0.303,
+      "2-3": 0.272,
+      "4+": 0.077
+     },
+     "Questionable": {
+      "0": 0.667,
+      "1": 0.63,
+      "2-3": 0.704,
+      "4+": 0.301
+     },
+     "Probable": {
+      "0": 0.866,
+      "1": 0.866,
+      "2-3": 0.866,
+      "4+": 0.866
+     },
+     "Doubtful": {
+      "0": 0.042,
+      "1": 0.042,
+      "2-3": 0.042,
+      "4+": 0.042
+     }
+    },
+    "gameday": {
+     "Out": {
+      "0": 0.04,
+      "1": 0.013,
+      "2-3": 0.013,
+      "4+": 0.005
+     },
+     "Questionable": {
+      "0": 0.853,
+      "1": 0.8,
+      "2-3": 0.833,
+      "4+": 0.541
+     },
+     "Probable": {
+      "0": 0.866,
+      "1": 0.866,
+      "2-3": 0.866,
+      "4+": 0.866
+     },
+     "Doubtful": {
+      "0": 0.042,
+      "1": 0.042,
+      "2-3": 0.042,
+      "4+": 0.042
+     }
+    }
+   },
+   "previous": {
+    "ahead": {
+     "Out": {
       "0": 0.25,
       "1": 0.25,
       "2-3": 0.211,
@@ -55,64 +109,10 @@
      }
     }
    },
-   "previous": {
-    "ahead": {
-     "Out": {
-      "0": 0.0,
-      "1": 0.0,
-      "2-3": 0.0,
-      "4+": 0.0
-     },
-     "Questionable": {
-      "0": 0.577,
-      "1": 0.577,
-      "2-3": 0.577,
-      "4+": 0.577
-     },
-     "Probable": {
-      "0": 0.866,
-      "1": 0.866,
-      "2-3": 0.866,
-      "4+": 0.866
-     },
-     "Doubtful": {
-      "0": 0.042,
-      "1": 0.042,
-      "2-3": 0.042,
-      "4+": 0.042
-     }
-    },
-    "gameday": {
-     "Out": {
-      "0": 0.0,
-      "1": 0.0,
-      "2-3": 0.0,
-      "4+": 0.0
-     },
-     "Questionable": {
-      "0": 0.718,
-      "1": 0.718,
-      "2-3": 0.718,
-      "4+": 0.718
-     },
-     "Probable": {
-      "0": 0.866,
-      "1": 0.866,
-      "2-3": 0.866,
-      "4+": 0.866
-     },
-     "Doubtful": {
-      "0": 0.042,
-      "1": 0.042,
-      "2-3": 0.042,
-      "4+": 0.042
-     }
-    }
-   },
-   "since": "2026-11-27",
-   "status": "kept",
+   "since": "2026-12-06",
+   "status": "watching",
    "title": "Play chances for players listed Out, GTD/DTD, Probable or Doubtful",
-   "watch_until": null
+   "watch_until": "2026-12-13"
   },
   "return_rate": {
    "params": {
@@ -142,9 +142,9 @@
     "21+": 0.118
    },
    "since": "2026-11-29",
-   "status": "watching",
+   "status": "kept",
    "title": "Return rates after missed games (how soon an injured player comes back)",
-   "watch_until": "2026-12-06"
+   "watch_until": null
   }
  },
  "log": [
@@ -206,28 +206,50 @@
    ]
   },
   {
-   "at": "2026-12-05T18:53+00:00",
-   "model": "baseline",
-   "title": "Season-start projection (how fast this season's games outweigh last season's)",
-   "event": "kept current",
-   "why": "a refit was not clearly better on 1465 player checkpoints it never saw (the 2026-27 season, 331 players): average prediction error down 0.011 (95% interval -0.015 to +0.038)",
-   "n": 1465,
-   "days": 331,
-   "gain": 0.01132,
+   "at": "2026-12-06T18:50+00:00",
+   "model": "play_first",
+   "title": "Play chances for players listed Out, GTD/DTD, Probable or Doubtful",
+   "event": "promoted",
+   "why": "better on 726 games it never saw (last 13 days): average prediction error down 0.004 (95% interval 0.000 to 0.008). Changed: Out after 0 missed games a day or more ahead: 25% to 39%; Out after 1 missed games a day or more ahead: 25% to 30%; Out after 2-3 missed games a day or more ahead: 21% to 27%; GTD/DTD after 2-3 missed games a day or more ahead: 59% to 70%; GTD/DTD after 4+ missed games a day or more ahead: 36% to 30%.",
+   "n": 726,
+   "days": 13,
+   "gain": 0.00356,
    "ci": [
-    -0.01462,
-    0.03784
+    9e-05,
+    0.00837
    ]
   },
   {
-   "at": "2026-12-05T18:53+00:00",
+   "at": "2026-12-06T18:50+00:00",
+   "model": "return_rate",
+   "title": "Return rates after missed games (how soon an injured player comes back)",
+   "event": "kept after watch",
+   "why": "graded on 158 games since 2026-11-29: not worse than the version it replaced (average prediction error down 0.033 (95% interval 0.004 to 0.066))",
+   "n": 158
+  },
+  {
+   "at": "2026-12-06T18:50+00:00",
+   "model": "baseline",
+   "title": "Season-start projection (how fast this season's games outweigh last season's)",
+   "event": "kept current",
+   "why": "a refit was not clearly better on 1470 player checkpoints it never saw (the 2026-27 season, 331 players): average prediction error down 0.007 (95% interval -0.019 to +0.035)",
+   "n": 1470,
+   "days": 331,
+   "gain": 0.00739,
+   "ci": [
+    -0.0195,
+    0.03491
+   ]
+  },
+  {
+   "at": "2026-12-06T18:50+00:00",
    "model": "spread",
    "title": "Boom-or-bust spread per player (how much of a player's own spread is real)",
    "event": "kept current",
    "why": "a refit on 3458 player checkpoints came out at the current numbers"
   },
   {
-   "at": "2026-12-05T18:53+00:00",
+   "at": "2026-12-06T18:50+00:00",
    "model": "wins_per_point",
    "title": "Wins per point (how much a weekly point is worth in trades), from other leagues' final scores",
    "event": "kept current",
@@ -241,26 +263,26 @@
    ]
   },
   {
-   "at": "2026-12-05T18:53+00:00",
+   "at": "2026-12-06T18:50+00:00",
    "model": "win_chance",
    "title": "Win chance calibration (are the projected ranges too wide or too narrow?)",
    "event": "skipped",
-   "why": "not enough graded data yet (60 rows to fit, 24 to test over 4 days)"
+   "why": "not enough graded data yet (66 rows to fit, 18 to test over 3 days)"
   },
   {
-   "at": "2026-12-05T18:53+00:00",
+   "at": "2026-12-06T18:50+00:00",
    "model": "upside",
    "title": "Upside when teammates are out (how much higher games run when minutes open up)",
    "event": "kept current",
-   "why": "a refit was not clearly better on 1870 games it never saw (last 13 days): average prediction error up 0.003 (95% interval -0.001 to +0.007)",
-   "n": 1870,
+   "why": "a refit was not clearly better on 1796 games it never saw (last 13 days): average prediction error up 0.003 (95% interval 0.000 to 0.007)",
+   "n": 1796,
    "days": 13,
-   "gain": -0.00305,
+   "gain": -0.00342,
    "ci": [
-    -0.00719,
-    0.00056
+    -0.00693,
+    -0.00026
    ]
   }
  ],
- "updated": "2026-12-05T18:53+00:00"
+ "updated": "2026-12-06T18:50+00:00"
 }
