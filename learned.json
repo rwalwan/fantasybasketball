@@ -268,14 +268,14 @@
    ]
   },
   {
-   "at": "2026-12-10T01:04+00:00",
+   "at": "2026-12-11T03:46+00:00",
    "model": "return_rate",
    "title": "Return rates after missed games (how soon an injured player comes back)",
    "event": "kept current",
    "why": "the fitted numbers broke a safety limit: return rate after 13-20 missed = 0.016"
   },
   {
-   "at": "2026-12-10T01:04+00:00",
+   "at": "2026-12-11T03:46+00:00",
    "model": "baseline",
    "title": "Season-start projection (how fast this season's games outweigh last season's)",
    "event": "kept current",
@@ -289,26 +289,26 @@
    ]
   },
   {
-   "at": "2026-12-10T01:04+00:00",
+   "at": "2026-12-11T03:46+00:00",
    "model": "spread",
    "title": "Boom-or-bust spread per player (how much of a player's own spread is real)",
    "event": "kept current",
    "why": "a refit on 3458 player checkpoints came out at the current numbers"
   },
   {
-   "at": "2026-12-10T01:04+00:00",
+   "at": "2026-12-11T03:46+00:00",
    "model": "win_chance",
    "title": "Win chance calibration (are the projected ranges too wide or too narrow?)",
    "event": "skipped",
    "why": "not enough graded data yet (78 rows to fit, 24 to test over 4 days)"
   },
   {
-   "at": "2026-12-10T01:04+00:00",
+   "at": "2026-12-11T03:46+00:00",
    "model": "upside",
    "title": "Upside when teammates are out (how much higher games run when minutes open up)",
    "event": "kept current",
    "why": "the fitted numbers broke a safety limit: bucket 0 multiplier 0.438"
   }
  ],
- "updated": "2026-12-10T01:04+00:00"
+ "updated": "2026-12-11T03:46+00:00"
 }
