@@ -1,0 +1,53 @@
+{
+ "listed": 90,
+ "worker_items": 6,
+ "current": 13,
+ "raised": [
+  {
+   "pid": "1799",
+   "name": "Kyle Kuzma",
+   "team": "MIL",
+   "from": null,
+   "to": "Out",
+   "comment": "Kuzma (adductor) is out for Saturday's game at Memphis.",
+   "at": "2026-12-11T21:36Z"
+  },
+  {
+   "pid": "2256",
+   "name": "Miles McBride",
+   "team": "NYK",
+   "from": null,
+   "to": "Out",
+   "comment": "McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
+   "at": "2026-12-11T21:58Z"
+  },
+  {
+   "pid": "1534",
+   "name": "Jordan Clarkson",
+   "team": "NYK",
+   "from": "DTD",
+   "to": "Out",
+   "comment": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
+   "at": "2026-12-11T21:56Z"
+  },
+  {
+   "pid": "2008",
+   "name": "Dean Wade",
+   "team": "PHI",
+   "from": "DTD",
+   "to": "Out",
+   "comment": "Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports.",
+   "at": "2026-12-11T22:13Z"
+  },
+  {
+   "pid": "1711",
+   "name": "Jaylen Brown",
+   "team": "PHI",
+   "from": "DTD",
+   "to": "Out",
+   "comment": "Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports.",
+   "at": "2026-12-11T22:06Z"
+  }
+ ],
+ "worker_changes": []
+}

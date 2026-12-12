@@ -1,0 +1,138 @@
+{
+ "leagues": 73,
+ "weeks": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "decision_points": 34081,
+ "starter_weeks": 26790,
+ "unchecked_starter_weeks": 18437,
+ "player_weeks": 1133,
+ "method": "lineup-checked weeks only; DNPs count as 0; production bar (RotoWire x scale, tiers, b2b); CI by NBA player-week",
+ "tier_units": "we back FP/G",
+ "eligible_points": 34081,
+ "lock_rate_eligible": [
+  {
+   "score_vs_bar": "0.00-0.70",
+   "lo": 0,
+   "hi": 0.7,
+   "n": 6219,
+   "lock_rate": 0.034
+  },
+  {
+   "score_vs_bar": "0.70-0.85",
+   "lo": 0.7,
+   "hi": 0.85,
+   "n": 4242,
+   "lock_rate": 0.067
+  },
+  {
+   "score_vs_bar": "0.85-1.00",
+   "lo": 0.85,
+   "hi": 1.0,
+   "n": 6052,
+   "lock_rate": 0.182
+  },
+  {
+   "score_vs_bar": "1.00-1.15",
+   "lo": 1.0,
+   "hi": 1.15,
+   "n": 5857,
+   "lock_rate": 0.413
+  },
+  {
+   "score_vs_bar": "1.15-1.30",
+   "lo": 1.15,
+   "hi": 1.3,
+   "n": 4757,
+   "lock_rate": 0.584
+  },
+  {
+   "score_vs_bar": "1.30-1.50",
+   "lo": 1.3,
+   "hi": 1.5,
+   "n": 3794,
+   "lock_rate": 0.68
+  },
+  {
+   "score_vs_bar": "1.50+",
+   "lo": 1.5,
+   "hi": 99,
+   "n": 3160,
+   "lock_rate": 0.692
+  }
+ ],
+ "opponent_model_ready": true,
+ "engine_minus_manager": {
+  "mean_pct_of_proj": -3.36,
+  "ci95": [
+   -6.5,
+   -0.47
+  ],
+  "share_engine_better": 0.269,
+  "share_same": 0.558
+ },
+ "bar_scale": [
+  {
+   "scale": 0.85,
+   "mean_pct_of_proj": 109.92,
+   "vs_current": 0.72
+  },
+  {
+   "scale": 0.9,
+   "mean_pct_of_proj": 109.96,
+   "vs_current": 0.76,
+   "ci95_vs_current": [
+    -0.18,
+    1.71
+   ]
+  },
+  {
+   "scale": 0.95,
+   "mean_pct_of_proj": 109.84,
+   "vs_current": 0.64
+  },
+  {
+   "scale": 1.0,
+   "mean_pct_of_proj": 109.2,
+   "vs_current": 0.0
+  },
+  {
+   "scale": 1.05,
+   "mean_pct_of_proj": 107.9,
+   "vs_current": -1.3
+  },
+  {
+   "scale": 1.1,
+   "mean_pct_of_proj": 106.07,
+   "vs_current": -3.13
+  },
+  {
+   "scale": 1.15,
+   "mean_pct_of_proj": 103.95,
+   "vs_current": -5.25
+  }
+ ],
+ "best_scale": {
+  "scale": 0.9,
+  "mean_pct_of_proj": 109.96,
+  "vs_current": 0.76,
+  "ci95_vs_current": [
+   -0.18,
+   1.71
+  ]
+ },
+ "at": "2026-12-11",
+ "candidates": 60,
+ "snapshot_rows": 668,
+ "verified": {
+  "checked": 73,
+  "lock_in": 73,
+  "not_lock_in": 0
+ }
+}
