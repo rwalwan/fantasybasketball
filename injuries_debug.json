@@ -1,0 +1,17 @@
+{
+ "listed": 90,
+ "worker_items": 0,
+ "current": 10,
+ "raised": [
+  {
+   "pid": "1444",
+   "name": "Damian Lillard",
+   "team": "POR",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Lillard (calf) is doubtful for Saturday's game against the Hawks.",
+   "at": "2026-12-12T01:16Z"
+  }
+ ],
+ "worker_changes": []
+}
