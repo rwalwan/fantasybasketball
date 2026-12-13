@@ -110,9 +110,9 @@
     }
    },
    "since": "2026-12-06",
-   "status": "watching",
+   "status": "kept",
    "title": "Play chances for players listed Out, GTD/DTD, Probable or Doubtful",
-   "watch_until": "2026-12-13"
+   "watch_until": null
   },
   "return_rate": {
    "params": {
@@ -268,47 +268,55 @@
    ]
   },
   {
-   "at": "2026-12-12T03:39+00:00",
+   "at": "2026-12-13T02:13+00:00",
+   "model": "play_first",
+   "title": "Play chances for players listed Out, GTD/DTD, Probable or Doubtful",
+   "event": "kept after watch",
+   "why": "graded on 235 games since 2026-12-06: not worse than the version it replaced (average prediction error down 0.008 (95% interval -0.007 to +0.024))",
+   "n": 235
+  },
+  {
+   "at": "2026-12-13T02:13+00:00",
    "model": "return_rate",
    "title": "Return rates after missed games (how soon an injured player comes back)",
    "event": "kept current",
-   "why": "the fitted numbers broke a safety limit: return rate after 13-20 missed = 0.015"
+   "why": "the fitted numbers broke a safety limit: return rate after 13-20 missed = 0.014"
   },
   {
-   "at": "2026-12-12T03:39+00:00",
+   "at": "2026-12-13T02:13+00:00",
    "model": "baseline",
    "title": "Season-start projection (how fast this season's games outweigh last season's)",
    "event": "kept current",
-   "why": "a refit was not clearly better on 1529 player checkpoints it never saw (the 2026-27 season, 342 players): average prediction error down 0.011 (95% interval -0.015 to +0.037)",
-   "n": 1529,
-   "days": 342,
-   "gain": 0.01148,
+   "why": "a refit was not clearly better on 1533 player checkpoints it never saw (the 2026-27 season, 344 players): average prediction error down 0.012 (95% interval -0.016 to +0.038)",
+   "n": 1533,
+   "days": 344,
+   "gain": 0.01188,
    "ci": [
-    -0.01491,
-    0.03673
+    -0.01563,
+    0.03836
    ]
   },
   {
-   "at": "2026-12-12T03:39+00:00",
+   "at": "2026-12-13T02:13+00:00",
    "model": "spread",
    "title": "Boom-or-bust spread per player (how much of a player's own spread is real)",
    "event": "kept current",
    "why": "a refit on 3458 player checkpoints came out at the current numbers"
   },
   {
-   "at": "2026-12-12T03:39+00:00",
+   "at": "2026-12-13T02:13+00:00",
    "model": "win_chance",
    "title": "Win chance calibration (are the projected ranges too wide or too narrow?)",
    "event": "skipped",
-   "why": "not enough graded data yet (78 rows to fit, 24 to test over 4 days)"
+   "why": "not enough graded data yet (84 rows to fit, 18 to test over 3 days)"
   },
   {
-   "at": "2026-12-12T03:39+00:00",
+   "at": "2026-12-13T02:13+00:00",
    "model": "upside",
    "title": "Upside when teammates are out (how much higher games run when minutes open up)",
    "event": "kept current",
-   "why": "the fitted numbers broke a safety limit: bucket 0 multiplier 0.435"
+   "why": "the fitted numbers broke a safety limit: bucket 0 multiplier 0.427"
   }
  ],
- "updated": "2026-12-12T03:39+00:00"
+ "updated": "2026-12-13T02:13+00:00"
 }
