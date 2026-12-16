@@ -284,28 +284,28 @@
    "n": 0
   },
   {
-   "at": "2026-12-15T07:53+00:00",
+   "at": "2026-12-16T04:50+00:00",
    "model": "play_first",
    "title": "Play chances for players listed Out, GTD/DTD, Probable or Doubtful",
    "event": "kept current",
-   "why": "a refit was not clearly better on 702 games it never saw (last 13 days): average prediction error up 0.005 (95% interval -0.002 to +0.013)",
-   "n": 702,
-   "days": 13,
-   "gain": -0.00475,
+   "why": "a refit was not clearly better on 621 games it never saw (last 12 days): average prediction error up 0.005 (95% interval -0.002 to +0.014)",
+   "n": 621,
+   "days": 12,
+   "gain": -0.00544,
    "ci": [
-    -0.01319,
-    0.0023
+    -0.01401,
+    0.00151
    ]
   },
   {
-   "at": "2026-12-15T07:53+00:00",
+   "at": "2026-12-16T04:50+00:00",
    "model": "return_rate",
    "title": "Return rates after missed games (how soon an injured player comes back)",
    "event": "kept current",
    "why": "the fitted numbers broke a safety limit: return rate after 13-20 missed = 0.012"
   },
   {
-   "at": "2026-12-15T07:53+00:00",
+   "at": "2026-12-16T04:50+00:00",
    "model": "baseline",
    "title": "Season-start projection (how fast this season's games outweigh last season's)",
    "event": "kept current",
@@ -319,14 +319,14 @@
    ]
   },
   {
-   "at": "2026-12-15T07:53+00:00",
+   "at": "2026-12-16T04:50+00:00",
    "model": "spread",
    "title": "Boom-or-bust spread per player (how much of a player's own spread is real)",
    "event": "kept current",
    "why": "a refit on 3458 player checkpoints came out at the current numbers"
   },
   {
-   "at": "2026-12-15T07:53+00:00",
+   "at": "2026-12-16T04:50+00:00",
    "model": "wins_per_point",
    "title": "Wins per point (how much a weekly point is worth in trades), from other leagues' final scores",
    "event": "kept current",
@@ -340,19 +340,19 @@
    ]
   },
   {
-   "at": "2026-12-15T07:53+00:00",
+   "at": "2026-12-16T04:50+00:00",
    "model": "win_chance",
    "title": "Win chance calibration (are the projected ranges too wide or too narrow?)",
    "event": "skipped",
    "why": "not enough graded data yet (90 rows to fit, 30 to test over 5 days)"
   },
   {
-   "at": "2026-12-15T07:53+00:00",
+   "at": "2026-12-16T04:50+00:00",
    "model": "upside",
    "title": "Upside when teammates are out (how much higher games run when minutes open up)",
    "event": "kept current",
-   "why": "the fitted numbers broke a safety limit: bucket 0 multiplier 0.416"
+   "why": "the fitted numbers broke a safety limit: bucket 0 multiplier 0.415"
   }
  ],
- "updated": "2026-12-15T07:53+00:00"
+ "updated": "2026-12-16T04:50+00:00"
 }
