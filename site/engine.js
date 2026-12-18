@@ -1251,7 +1251,14 @@ export function irMoves(wp, valuer, mine, rosterPositions, protect = new Set()) 
     // ties (players outside the best lineup change nothing): drop the one worth least on his own
     opts.sort((a, b) => (Math.abs(b.gain - a.gain) > 0.05 ? b.gain - a.gain : a.value - b.value));
     const free = opts.filter(o => !o.protected && !o.release && o.drop);
-    const least = free.every(o => o.value >= own);                      // nobody who could go is worth less than him
+    // nobody who could go is worth less than him - by rest-of-season value AND by market value (talent and history:
+    // baseline x spread, playerValue; it doesn't read the play-chance model). Dec 18 (Ryan, Duren: "Why is it telling me
+    // to drop Jalen Duren"): a returning starter's rest-of-season value was cut to 30.9 by a play-chance bug (his injury
+    // absence read as a benching, test_dec18_injury_return.py) while his market value was 43.5, above five players who
+    // could go. Releasing a player for nothing can't be undone, so one wrong input mustn't be enough to call for it.
+    const mkt = p => playerValue(wp.b, p), ownMkt = mkt(r);
+    for (const o of opts) o.market = r1(mkt(o.drop));
+    const least = free.every(o => o.value >= own && o.market >= r1(ownMkt));
     const edge = o => !o.drop || (o.weekGain >= 2 && o.rosGain >= 0) || o.rosGain >= o.noise;
     const self = opts.find(o => o.release);
     let best = opts.find(o => !o.protected && (o.release || o.gain > 0)) || self;

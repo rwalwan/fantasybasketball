@@ -125,7 +125,12 @@ Worker (every minute): Sleeper lineup ─> KV lineups_<season>_w<week>   Sleeper
   - Healthy: historical curve by games ahead. The next-game point is a stage-of-season default (0.955 / 0.944 / 0.930)
     until 300 of this season's games are graded, then this season's rate. Games tipping today use separate game-day
     rates (`healthy_gameday`, `designation_gameday`), because by then the designation is final.
-  - Healthy bench players (< 20 min/game) who sat recent team games get a participation factor on `q`.
+  - Healthy bench players (< 20 min/game) who sat recent team games get a participation factor on `q`, for every game
+    he has left (`availability.participation`: P(plays next) by games played of the team's last 5, over the 5-of-5 rate).
+    **Games he missed while listed injured don't count** (Dec 18, `availability.injury_absences` from the availability
+    log: a record's `missed` covers the whole streak before it): Jalen Duren, back from 22 games Out on a minutes limit
+    (28, 10, 17 min = 18.5 avg), read as a bench player who played 1 of the last 5, so all his games were at 0.39x and the
+    IR card said to release him. Test: `test_dec18_injury_return.py`.
   - Sleeper designation: calibrated rates for Probable / Questionable(GTD/DTD) / Doubtful, blending this season's
     graded results with a published table. "Out" was a fixed 0% (the doc said calibrated; the code never did that).
   - **Learned next-game rate** (Nov 27, `first_game` in the availability model): once the nightly trainer has promoted
@@ -248,7 +253,10 @@ plan or trade checks, because it costs about 85 ms per plan versus 6 ms.
   valuable of everyone who could go, activation must pass the same real-edge test as a waiver add, else the call is
   release. His games this week count in the activation options (`weekTotal(..., {reserve})`; before Nov 29 he was still
   treated as on IR, so each option's "this week" was only what the dropped player took away). Rest of season above the
-  lock line, like adds. Move an Out player to IR to free a spot. Tests: `test_ir.mjs`, `test_nov29_ir_release.mjs`.
+  lock line, like adds. **Release needs him to be the least valuable by market value too** (Dec 18, `playerValue`:
+  baseline and spread, no play-chance model; each option shows `market`), so one wrong input can't call for an
+  irreversible release (Duren: 30.9/week from the bug above, market 43.5, five droppable players below him). Move an
+  Out player to IR to free a spot. Tests: `test_ir.mjs`, `test_nov29_ir_release.mjs`, `test_dec18_ir_market.mjs`.
 
 ### 4.7 Phone alerts (`app/alerts.py`, ntfy)
 Sent once each (deduplicated in `data/state/alerts.json`):
@@ -403,6 +411,7 @@ Each of these can be re-checked. If new evidence overturns one, change it and up
 | Lineups sampled four times a minute from `matchup_legs_raw`, both teams, plus a one-tap "won't lock" answer | Nov 26: once-a-minute REST samples missed Spencer's bench trip, 15-minute samples missed Edey's; Sleeper publishes no eligibility field (section 1, rule 3) | `test_nov26_bench_trip.mjs`; Spencer/Edey in `plan_debug.json` |
 | Learned numbers go live only through the nightly gate (held-out days, 95% interval, limits, capped step, 7-day watch with automatic revert) | Nov 27: on Nov 13-25 first-sight records, the play-rate refit beat the live rates by 0.14 log loss per game (95% interval 0.05-0.23, 624 held-out games); Out a day ahead had been 0% while 42% played | `test_nov27_learning.py`; the Insights tab log; `learned.json` on the `learning` branch |
 | Waiver adds (and IR activations) valued above the roster's lock line, not by plain lock-in value | Nov 29: `tools/waiver_study.mjs` on Ryan's roster, 18 synthetic forwards (average 24/28/32 x spread 0.6/1/1.5 x 3 or 4 games), each added for the weakest player, 300 weeks the real engine plays x 3 seeds. Steady candidates were worth less than nothing to the engine (average 32, spread 0.6, 4 games: -2.0 pts/week, CI -3.5 to -0.5); boom ones the most (32, spread 1.5, 3 games: +3.7, CI 1.8 to 5.6). Rank correlation with those results 0.52 / 0.59 / 0.80 plain vs 0.61 / 0.71 / 0.85 above the line; clearly separated pairs ordered right 105 vs 113 of 118. Lines from 29 to 44 did about the same. **Real games** (Nov 29, `tools/waiver_backtest.mjs`): 2021-25 box scores, 85 season-weeks x 4 rosters of a league drafted after week 2, 30 free agents each, the engine playing the next 4 real weeks per add. Top pick's real gain (pts/week): live line +20.0, old plain value +19.1 (paired -0.87, CI -1.83 to -0.06), full simulation of the roster's weeks +20.2 (paired +0.17, CI -0.32 to 0.72; far slower), average only -1.27 (CI -3.44 to 0.72), last 10 games -2.47, average x games -2.09, share of games over the line -3.68 (CIs below 0); a random free agent +4.3, the best +25.1. Line at 0.9-1.2x: the same picks. **Caveat:** line and plain picked the same player in 92% of cases; the gap comes from 7 season-weeks (5 of them one stretch of 2022, a high-average player who missed half his games vs a lower-average one who always played; line right in 5, plain in 2). What drove real gains, per standard deviation within a week: average +4.5, games per week +1.7, shrunk spread +0.66 (CI 0.30-1.02), raw recent spread -0.50 once the shrunk one is in (noise), so spreads stay shrunk (`app/volatility.py`) | `node tools/waiver_study.mjs 300 <seed> plan_debug.json value_debug.json`; `python3 research/waiver_backtest_data.py <dir>`, `node tools/waiver_backtest.mjs <dir>/season_<y>.json > out_<y>.json`, `python3 tools/waiver_backtest_report.py out_*.json`; `plan_debug.json` `waiver_debug` |
+| Games missed while listed injured aren't benchings (participation factor) | Dec 18: on this season's graded healthy next-game predictions (availability log, Nov 19 - Dec 17), the 21 where the two rules differ: played 16 (76%); old rule predicted 53% on average, new 80%; log loss -0.16 per game (95% interval -0.41 to 0.15, small sample). No other prediction changes | `test_dec18_injury_return.py`; graded `availability_log.json` |
 | Only tested code runs in the 15-min job (not the Worker) | a broken commit once ran in the 15-min job (review 2, 7b) | `tools/tested_code.sh`, `test_r2_7_tested_code.py` |
 
 ## 9. Known limits and open questions

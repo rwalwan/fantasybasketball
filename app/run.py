@@ -381,24 +381,11 @@ def export_static(book, season, week, meta, lg):
                         m.get("fantasy_positions") or [], m.get("injury_status")]
     with open(os.path.join(os.path.dirname(__file__), "data", "game_ratio_quantiles.json")) as f:
         quantiles = experts.calibrated_quantiles(json.load(f))
-    # per-minute baseline inputs, and participation: a healthy bench player who sat out recent team games plays less
-    # (research: P(plays next) by games played of the team's last 5 - 93% / 75% / 61% / 47% / 37% / 13% for 5..0)
-    part = {}
+    # per-minute baseline inputs, and participation: a healthy bench player who sat out recent team games plays less;
+    # games he missed while listed injured don't count as benchings (Dec 18, Duren; availability.participation)
     tdates = team_game_dates(SCHED_CACHE.get("sched", [])) if SCHED_CACHE.get("sched") else {}
-    for pid, m in meta.items():
-        t, g = m.get("team"), book.done(pid)
-        if not t or m.get("injury_status") or not g:
-            continue
-        if sum(x[2] or 0 for x in g) / len(g) >= 20:
-            continue                                     # rotation player: missed games are injuries, not benchings
-        past = sorted(d for d in tdates.get(t, {}) if book.is_final and book.is_final(d, t))[-5:]
-        if len(past) < 3:
-            continue
-        played = {x[0] for x in g}
-        k = round(5 * sum(d in played for d in past) / len(past))
-        f = BASELINE["participation_last5"][k] / BASELINE["participation_last5"][5]
-        if f < 0.98:
-            part[pid] = round(f, 3)
+    injured = availability.injury_absences(availability._load("availability_log.json", {"open": {}, "graded": []}), tdates, meta)
+    part = availability.participation(meta, book, tdates, book.is_final, injured, BASELINE["participation_last5"])
     for name, obj in (("quantiles", quantiles),
                       ("priors_min", {p: [round(v[0], 1), v[1]] for p, v in book.prior_min.items()}),
                       ("participation", part),

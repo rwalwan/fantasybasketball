@@ -250,6 +250,55 @@ def healthy_next(meta, team_dates, today, is_final, pids, skip):
     return out
 
 
+def injury_absences(log, team_dates, meta):
+    """{pid: {date}}: team games each player missed while listed injured (any Sleeper status), from the availability
+    log. A record's `missed` is the team games he had missed in a row before that game, so one record covers the whole
+    streak, and the newest record (always kept when the log is trimmed) covers a long absence (Dec 18, Duren)."""
+    recs = list(log.get("graded", []))
+    recs += [dict(r, date=k.split("|")[0], pid=k.split("|")[1]) for k, r in log.get("open", {}).items() if "|" in k]
+    out = {}
+    for r in recs:
+        pid, d = r.get("pid"), r.get("date")
+        team = (meta.get(pid) or {}).get("team")
+        if r.get("status") is None or not team or not d:
+            continue
+        dates = sorted(team_dates.get(team, {}))
+        if d not in dates:
+            continue
+        i, k = dates.index(d), int(r.get("missed") or 0)
+        s = out.setdefault(pid, set())
+        s.update(dates[max(0, i - k):i])
+        if not r.get("played"):
+            s.add(d)
+    return out
+
+
+def participation(meta, book, team_dates, is_final, injured, table):
+    """{pid: factor} on the play chance of a healthy bench player who has been sitting (engine playProb): P(plays next)
+    by how many of his team's last 5 games he played (research: 93% / 75% / 61% / 47% / 37% / 13% for 5..0), over
+    the rate for 5 of 5. Rotation players (20+ min/game) are skipped: their missed games are injuries, not benchings.
+    Dec 18 (Duren): a player back from injury on a minutes limit can average under 20 (28, 10 when he got hurt, 17 on
+    return), and his 22 games out read as 1 of the last 5 played: every game he had left, all season, at 0.39x his
+    play chance, so the IR card said to release him. Games he missed while listed injured (`injured`, from
+    injury_absences) are not benchings, so the window is his team's last 5 final games he wasn't listed for."""
+    part = {}
+    for pid, m in meta.items():
+        t, g = m.get("team"), book.done(pid)
+        if not t or m.get("injury_status") or not g:
+            continue
+        if sum(x[2] or 0 for x in g) / len(g) >= 20:
+            continue                                     # rotation player: missed games are injuries, not benchings
+        played, hurt = {x[0] for x in g}, injured.get(pid, ())
+        past = sorted(d for d in team_dates.get(t, {}) if is_final and is_final(d, t) and (d in played or d not in hurt))[-5:]
+        if len(past) < 3:
+            continue
+        k = round(5 * sum(d in played for d in past) / len(past))
+        f = table[k] / table[5]
+        if f < 0.98:
+            part[pid] = round(f, 3)
+    return part
+
+
 # Next-game play rate of a player with no designation, by stage of the season (2021-24 panel, top-100 players, non-b2b
 # games after a game he played): Oct 1 - Nov 10 0.955 (n=2,120), mid-Nov - mid-Mar 0.944 (the whole-season figure,
 # n=16,475), Mar 15 on 0.930 (n=2,540). Review 2 (F2 refinement): use the stage's rate until this season's own log
