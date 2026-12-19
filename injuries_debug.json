@@ -1,0 +1,26 @@
+{
+ "listed": 116,
+ "worker_items": 0,
+ "current": 18,
+ "raised": [
+  {
+   "pid": "2604",
+   "name": "Tarik Biberovic",
+   "team": "DAL",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Biberovic (heel) is doubtful to play Saturday against the Bulls.",
+   "at": "2026-12-18T22:58Z"
+  },
+  {
+   "pid": "1777",
+   "name": "Luke Kennard",
+   "team": "PHX",
+   "from": "DTD",
+   "to": "Out",
+   "comment": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",
+   "at": "2026-12-19T18:01Z"
+  }
+ ],
+ "worker_changes": []
+}

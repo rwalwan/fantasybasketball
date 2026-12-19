@@ -1,0 +1,233 @@
+{
+ "player_games": 6313,
+ "this_week_top": [
+  {
+   "name": "Baba Miller",
+   "date": "2026-12-20",
+   "factor": 1.5,
+   "why": [
+    "Derrick Jones Jr. out: +4 min (+5 min when he sits, 2 games this season)",
+    "Rui Hachimura out: +4 min (+5 min when he sits, 4 games this season)",
+    "Kris Dunn out: +4 min (+4 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Asa Newell",
+   "date": "2026-12-19",
+   "factor": 1.345,
+   "why": [
+    "Aaron Wiggins out: +3 min (+3 min when he sits, 0 games this season)",
+    "CJ McCollum out: +2 min (+2 min when he sits, 0 games this season)",
+    "Jalen Wilson back: -2 min"
+   ]
+  },
+  {
+   "name": "Carter Bryant",
+   "date": "2026-12-20",
+   "factor": 1.336,
+   "why": [
+    "Keldon Johnson out: +4 min (+4 min when he sits, 5 games this season)",
+    "De'Aaron Fox out: +3 min (+4 min when he sits, 7 games this season)"
+   ]
+  },
+  {
+   "name": "Santi Aldama",
+   "date": "2026-12-19",
+   "factor": 1.324,
+   "why": [
+    "Kyrie Irving out: +3 min (+4 min when he sits, 3 games this season)",
+    "P.J. Washington out: +3 min (+4 min when he sits, 4 games this season)"
+   ]
+  },
+  {
+   "name": "Yanic Konan Niederh\u00e4user",
+   "date": "2026-12-20",
+   "factor": 1.312,
+   "why": [
+    "Rui Hachimura out: +2 min (+2 min when he sits, 1 game this season)",
+    "Derrick Jones Jr. out: +2 min (+2 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Asa Newell",
+   "date": "2026-12-20",
+   "factor": 1.287,
+   "why": [
+    "Aaron Wiggins may sit: +2 min (+3 min when he sits, 0 games this season)",
+    "CJ McCollum out: +2 min (+2 min when he sits, 0 games this season)"
+   ]
+  },
+  {
+   "name": "Ryan Dunn",
+   "date": "2026-12-20",
+   "factor": 1.278,
+   "why": [
+    "Jalen Green out: +2 min (+3 min when he sits, 7 games this season)",
+    "Luke Kennard out: +2 min (+2 min when he sits, 6 games this season)"
+   ]
+  },
+  {
+   "name": "Kobe Sanders",
+   "date": "2026-12-20",
+   "factor": 1.263,
+   "why": [
+    "Derrick Jones Jr. out: +3 min (+4 min when he sits, 2 games this season)",
+    "Rui Hachimura out: +3 min (+4 min when he sits, 4 games this season)",
+    "Kris Dunn out: +2 min (+2 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Corey Kispert",
+   "date": "2026-12-19",
+   "factor": 1.241,
+   "why": [
+    "Aaron Wiggins out: +3 min (+3 min when he sits, 0 games this season)",
+    "Jalen Johnson out: +2 min (+3 min when he sits, 5 games this season)"
+   ]
+  },
+  {
+   "name": "Kingston Flemings",
+   "date": "2026-12-19",
+   "factor": 1.239,
+   "why": [
+    "Jalen Johnson out: +3 min (+4 min when he sits, 4 games this season)",
+    "CJ McCollum out: +2 min (+3 min when he sits, 10 games this season)",
+    "Aaron Wiggins out: +2 min (+2 min when he sits, 0 games this season)"
+   ]
+  },
+  {
+   "name": "Gradey Dick",
+   "date": "2026-12-20",
+   "factor": 1.226,
+   "why": [
+    "Derrick Jones Jr. out: +3 min (+3 min when he sits, 2 games this season)",
+    "Rui Hachimura out: +2 min (+3 min when he sits, 4 games this season)",
+    "Aaron Gordon back: -2 min"
+   ]
+  },
+  {
+   "name": "Kingston Flemings",
+   "date": "2026-12-20",
+   "factor": 1.224,
+   "why": [
+    "Jalen Johnson out: +3 min (+4 min when he sits, 4 games this season)",
+    "CJ McCollum out: +2 min (+3 min when he sits, 10 games this season)"
+   ]
+  },
+  {
+   "name": "Corey Kispert",
+   "date": "2026-12-20",
+   "factor": 1.193,
+   "why": [
+    "Jalen Johnson out: +2 min (+3 min when he sits, 5 games this season)",
+    "Aaron Wiggins may sit: +2 min (+3 min when he sits, 0 games this season)"
+   ]
+  },
+  {
+   "name": "Jordan McLaughlin",
+   "date": "2026-12-20",
+   "factor": 1.187,
+   "why": [
+    "Keldon Johnson out: +2 min (+2 min when he sits, 5 games this season)",
+    "De'Aaron Fox out: +2 min (+2 min when he sits, 7 games this season)"
+   ]
+  },
+  {
+   "name": "Zuby Ejiofor",
+   "date": "2026-12-19",
+   "factor": 1.184,
+   "why": [
+    "Jalen Johnson out: +2 min (+2 min when he sits, 5 games this season)",
+    "Aaron Wiggins out: +2 min (+2 min when he sits, 0 games this season)"
+   ]
+  },
+  {
+   "name": "Jock Landale",
+   "date": "2026-12-19",
+   "factor": 1.176,
+   "why": [
+    "Aaron Wiggins out: +2 min (+2 min when he sits, 0 games this season)"
+   ]
+  },
+  {
+   "name": "Khaman Maluach",
+   "date": "2026-12-20",
+   "factor": 1.168,
+   "why": [
+    "Jalen Green out: +2 min (+3 min when he sits, 7 games this season)"
+   ]
+  },
+  {
+   "name": "Zuby Ejiofor",
+   "date": "2026-12-20",
+   "factor": 1.161,
+   "why": [
+    "Jalen Johnson out: +2 min (+2 min when he sits, 5 games this season)"
+   ]
+  },
+  {
+   "name": "Keaton Wagler",
+   "date": "2026-12-20",
+   "factor": 1.156,
+   "why": [
+    "Rui Hachimura out: +3 min (+3 min when he sits, 4 games this season)",
+    "Derrick Jones Jr. out: +3 min (+3 min when he sits, 2 games this season)",
+    "Aaron Gordon back: -2 min"
+   ]
+  },
+  {
+   "name": "Luguentz Dort",
+   "date": "2026-12-19",
+   "factor": 1.152,
+   "why": [
+    "Aaron Wiggins out: +3 min (+3 min when he sits, 0 games this season)",
+    "Jalen Johnson out: +2 min (+3 min when he sits, 5 games this season)"
+   ]
+  },
+  {
+   "name": "Max Strus",
+   "date": "2026-12-20",
+   "factor": 1.144,
+   "why": [
+    "Derrick Jones Jr. out: +2 min (+3 min when he sits, 2 games this season)",
+    "Rui Hachimura out: +2 min (+3 min when he sits, 3 games this season)",
+    "Aaron Gordon back: -2 min"
+   ]
+  },
+  {
+   "name": "Naji Marshall",
+   "date": "2026-12-19",
+   "factor": 1.139,
+   "why": [
+    "Kyrie Irving out: +2 min (+3 min when he sits, 6 games this season)",
+    "P.J. Washington out: +2 min (+2 min when he sits, 4 games this season)"
+   ]
+  },
+  {
+   "name": "Cam Spencer",
+   "date": "2026-12-20",
+   "factor": 1.138,
+   "why": [
+    "Ty Jerome out: +3 min (+4 min when he sits, 10 games this season)",
+    "Cameron Boozer out: +2 min (+4 min when he sits, 13 games this season)"
+   ]
+  },
+  {
+   "name": "Luke Kennard",
+   "date": "2026-12-20",
+   "factor": 1.135,
+   "why": [
+    "Jalen Green out: +2 min (+3 min when he sits, 2 games this season)",
+    "Dejounte Murray back: -2 min"
+   ]
+  },
+  {
+   "name": "Caleb Martin",
+   "date": "2026-12-19",
+   "factor": 1.13,
+   "why": [
+    "P.J. Washington out: +3 min (+4 min when he sits, 4 games this season)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2828 @@
+{
+ "at": "2026-12-19T18:31:52.172Z",
+ "today": "2026-12-19",
+ "week": 9,
+ "expectedTotal": 0,
+ "slots": [
+  {
+   "slot": "PG",
+   "pid": "1970",
+   "name": "Luka Dončić",
+   "status": null,
+   "today": null,
+   "later": null,
+   "st": "locked",
+   "game": {
+    "date": "2026-12-16",
+    "fp": 68,
+    "opp": "MIN"
+   },
+   "lockSource": "sleeper",
+   "kept": false,
+   "left": [],
+   "action": "locked",
+   "score": 68,
+   "inferred": false,
+   "detail": "Locked 68.0 (2026-12-16).",
+   "ev": 68,
+   "sd": 0
+  },
+  {
+   "slot": "SG",
+   "pid": "1830",
+   "name": "Derrick White",
+   "status": null,
+   "today": null,
+   "later": null,
+   "st": "locked",
+   "game": {
+    "date": "2026-12-14",
+    "fp": 53.5,
+    "opp": "WAS"
+   },
+   "lockSource": "sleeper",
+   "kept": false,
+   "left": [],
+   "action": "locked",
+   "score": 53.5,
+   "inferred": false,
+   "detail": "Locked 53.5 (2026-12-14).",
+   "ev": 53.5,
+   "sd": 0
+  },
+  {
+   "slot": "G",
+   "pid": "1747",
+   "name": "Jamal Murray",
+   "status": null,
+   "today": null,
+   "later": null,
+   "st": "locked",
+   "game": {
+    "date": "2026-12-17",
+    "fp": 73.5,
+    "opp": "ATL"
+   },
+   "lockSource": "sleeper",
+   "kept": false,
+   "left": [],
+   "action": "locked",
+   "score": 73.5,
+   "inferred": false,
+   "detail": "Locked 73.5 (2026-12-17).",
+   "ev": 73.5,
+   "sd": 0
+  },
+  {
+   "slot": "SF",
+   "pid": "1433",
+   "name": "Kevin Durant",
+   "status": null,
+   "today": null,
+   "later": null,
+   "st": "locked",
+   "game": {
+    "date": "2026-12-14",
+    "fp": 54.5,
+    "opp": "NYK"
+   },
+   "lockSource": "sleeper",
+   "kept": false,
+   "left": [],
+   "action": "locked",
+   "score": 54.5,
+   "inferred": false,
+   "detail": "Locked 54.5 (2026-12-14).",
+   "ev": 54.5,
+   "sd": 0
+  },
+  {
+   "slot": "PF",
+   "pid": "1975",
+   "name": "Mikal Bridges",
+   "status": null,
+   "today": null,
+   "later": null,
+   "st": "locked",
+   "game": {
+    "date": "2026-12-14",
+    "fp": 48,
+    "opp": "HOU"
+   },
+   "lockSource": "sleeper",
+   "kept": false,
+   "left": [],
+   "action": "locked",
+   "score": 48,
+   "inferred": false,
+   "detail": "Locked 48.0 (2026-12-14).",
+   "ev": 48,
+   "sd": 0
+  },
+  {
+   "slot": "F",
+   "pid": "2136",
+   "name": "Onyeka Okongwu",
+   "status": null,
+   "today": null,
+   "later": null,
+   "st": "locked",
+   "game": {
+    "date": "2026-12-17",
+    "fp": 47.5,
+    "opp": "DEN"
+   },
+   "lockSource": "sleeper",
+   "kept": false,
+   "left": [],
+   "action": "locked",
+   "score": 47.5,
+   "inferred": false,
+   "detail": "Locked 47.5 (2026-12-17).",
+   "ev": 47.5,
+   "sd": 0
+  },
+  {
+   "slot": "C",
+   "pid": "2302",
+   "name": "Neemias Queta",
+   "status": "DTD",
+   "today": null,
+   "later": null,
+   "st": "locked",
+   "game": {
+    "date": "2026-12-16",
+    "fp": 63,
+    "opp": "WAS"
+   },
+   "lockSource": "sleeper",
+   "kept": false,
+   "left": [],
+   "action": "locked",
+   "score": 63,
+   "inferred": false,
+   "detail": "Locked 63.0 (2026-12-16).",
+   "ev": 63,
+   "sd": 0
+  },
+  {
+   "slot": "C",
+   "pid": "1997",
+   "name": "Daniel Gafford",
+   "status": null,
+   "today": null,
+   "later": null,
+   "st": "locked",
+   "game": {
+    "date": "2026-12-14",
+    "fp": 49,
+    "opp": "MIL"
+   },
+   "lockSource": "sleeper",
+   "kept": false,
+   "left": [],
+   "action": "locked",
+   "score": 49,
+   "inferred": false,
+   "detail": "Locked 49.0 (2026-12-14).",
+   "ev": 49,
+   "sd": 0
+  },
+  {
+   "slot": "UTIL",
+   "pid": "2275",
+   "name": "Day'Ron Sharpe",
+   "status": null,
+   "today": null,
+   "later": null,
+   "st": "locked",
+   "game": {
+    "date": "2026-12-16",
+    "fp": 46,
+    "opp": "DAL"
+   },
+   "lockSource": "sleeper",
+   "kept": false,
+   "left": [],
+   "action": "locked",
+   "score": 46,
+   "inferred": false,
+   "detail": "Locked 46.0 (2026-12-16).",
+   "ev": 46,
+   "sd": 0
+  },
+  {
+   "slot": "UTIL",
+   "pid": "2752",
+   "name": "Cam Spencer",
+   "status": null,
+   "today": null,
+   "later": null,
+   "st": "locked",
+   "game": {
+    "date": "2026-12-18",
+    "fp": 46,
+    "opp": "HOU"
+   },
+   "lockSource": "sleeper",
+   "kept": false,
+   "left": [],
+   "action": "locked",
+   "score": 46,
+   "inferred": false,
+   "detail": "Locked 46.0 (2026-12-18).",
+   "ev": 46,
+   "sd": 0
+  }
+ ],
+ "actions": [],
+ "rotation": [],
+ "idle": [
+  {
+   "pid": "1883",
+   "name": "Wendell Carter Jr."
+  },
+  {
+   "pid": "1959",
+   "name": "Grayson Allen"
+  },
+  {
+   "pid": "2258",
+   "name": "Quentin Grimes"
+  }
+ ],
+ "outlook": {
+  "mean": 549,
+  "var": 0,
+  "sd": 0,
+  "winProb": 0.9862528538595691,
+  "opp": {
+   "mean": 456.6876163741297,
+   "var": 1758.0743019246797
+  }
+ },
+ "adds": [],
+ "trades": [
+  {
+   "partner": "OUTOUTOUT",
+   "roster_id": 5,
+   "give": [
+    "1747",
+    "1830",
+    "1883"
+   ],
+   "get": [
+    "4760"
+   ],
+   "giveNames": [
+    "Jamal Murray",
+    "Derrick White",
+    "Wendell Carter Jr."
+   ],
+   "getNames": [
+    "Cooper Flagg"
+   ],
+   "dm": 4.2,
+   "dt": 0.7,
+   "theirFit": [
+    {
+     "slot": "SG",
+     "in": "1747",
+     "out": "4760",
+     "gain": -7.4,
+     "inName": "Jamal Murray",
+     "outName": "Cooper Flagg"
+    },
+    {
+     "slot": "G",
+     "in": "1830",
+     "out": "2128",
+     "gain": 4.3,
+     "inName": "Derrick White",
+     "outName": "Paul Reed"
+    },
+    {
+     "slot": "C",
+     "in": "1883",
+     "out": "2146",
+     "gain": 3.6,
+     "inName": "Wendell Carter Jr.",
+     "outName": "Devin Vassell"
+    }
+   ],
+   "myFit": [
+    {
+     "slot": "SG",
+     "in": "4760",
+     "out": "1747",
+     "gain": 7.4,
+     "inName": "Cooper Flagg",
+     "outName": "Jamal Murray"
+    },
+    {
+     "slot": "UTIL",
+     "in": "1959",
+     "out": "1830",
+     "gain": -2.7,
+     "inName": "Grayson Allen",
+     "outName": "Derrick White"
+    }
+   ],
+   "myWeek": 0,
+   "theirWeek": 0,
+   "winsMe": 0.235,
+   "winsThem": 0.037,
+   "winsWeekMe": 0,
+   "winsWeekThem": 0,
+   "winsRosMe": 0.235,
+   "winsRosThem": 0.037,
+   "theirP": 0.58,
+   "myDrop": [],
+   "thDrop": [
+    "Caleb Wilson",
+    "Meleek Thomas"
+   ],
+   "marketGive": 176,
+   "marketGet": 194,
+   "uncertain": [],
+   "reason": "Their G spot gains +4.3 from White and C gains +3.6 from Carter, offsetting the -7.4 loss at SG from Flagg, for a net +0.7 per week."
+  },
+  {
+   "partner": "OUTOUTOUT",
+   "roster_id": 5,
+   "give": [
+    "1747",
+    "1830",
+    "1883"
+   ],
+   "get": [
+    "4760",
+    "1178"
+   ],
+   "giveNames": [
+    "Jamal Murray",
+    "Derrick White",
+    "Wendell Carter Jr."
+   ],
+   "getNames": [
+    "Cooper Flagg",
+    "Brook Lopez"
+   ],
+   "dm": 4.2,
+   "dt": 0.7,
+   "theirFit": [
+    {
+     "slot": "SG",
+     "in": "1747",
+     "out": "4760",
+     "gain": -7.4,
+     "inName": "Jamal Murray",
+     "outName": "Cooper Flagg"
+    },
+    {
+     "slot": "G",
+     "in": "1830",
+     "out": "2128",
+     "gain": 4.3,
+     "inName": "Derrick White",
+     "outName": "Paul Reed"
+    },
+    {
+     "slot": "C",
+     "in": "1883",
+     "out": "2146",
+     "gain": 3.6,
+     "inName": "Wendell Carter Jr.",
+     "outName": "Devin Vassell"
+    }
+   ],
+   "myFit": [
+    {
+     "slot": "SG",
+     "in": "4760",
+     "out": "1747",
+     "gain": 7.4,
+     "inName": "Cooper Flagg",
+     "outName": "Jamal Murray"
+    },
+    {
+     "slot": "UTIL",
+     "in": "1959",
+     "out": "1830",
+     "gain": -2.7,
+     "inName": "Grayson Allen",
+     "outName": "Derrick White"
+    }
+   ],
+   "myWeek": 0,
+   "theirWeek": 0,
+   "winsMe": 0.235,
+   "winsThem": 0.037,
+   "winsWeekMe": 0,
+   "winsWeekThem": 0,
+   "winsRosMe": 0.235,
+   "winsRosThem": 0.037,
+   "theirP": 0.58,
+   "myDrop": [],
+   "thDrop": [
+    "Caleb Wilson"
+   ],
+   "marketGive": 176,
+   "marketGet": 195,
+   "uncertain": [],
+   "reason": "Same +0.7 per week for them: White lifts G by +4.3 and Carter lifts C by +3.6 to cover the -7.4 at SG. Lopez's recent games (9.5/17/21.5) trend down."
+  },
+  {
+   "partner": "OUTOUTOUT",
+   "roster_id": 5,
+   "give": [
+    "2136",
+    "1883"
+   ],
+   "get": [
+    "4864"
+   ],
+   "giveNames": [
+    "Onyeka Okongwu",
+    "Wendell Carter Jr."
+   ],
+   "getNames": [
+    "Yaxel Lendeborg"
+   ],
+   "dm": 3,
+   "dt": 0.7,
+   "theirFit": [
+    {
+     "slot": "PF",
+     "in": "2136",
+     "out": "4864",
+     "gain": -3.3,
+     "inName": "Onyeka Okongwu",
+     "outName": "Yaxel Lendeborg"
+    },
+    {
+     "slot": "C",
+     "in": "1883",
+     "out": "2146",
+     "gain": 3.6,
+     "inName": "Wendell Carter Jr.",
+     "outName": "Devin Vassell"
+    }
+   ],
+   "myFit": [
+    {
+     "slot": "SF",
+     "in": "4864",
+     "out": "2136",
+     "gain": 3.3,
+     "inName": "Yaxel Lendeborg",
+     "outName": "Onyeka Okongwu"
+    }
+   ],
+   "myWeek": 0,
+   "theirWeek": 0,
+   "winsMe": 0.169,
+   "winsThem": 0.037,
+   "winsWeekMe": 0,
+   "winsWeekThem": 0,
+   "winsRosMe": 0.169,
+   "winsRosThem": 0.037,
+   "theirP": 0.58,
+   "myDrop": [],
+   "thDrop": [
+    "Caleb Wilson"
+   ],
+   "marketGive": 73,
+   "marketGet": 76,
+   "uncertain": [],
+   "reason": "Lendeborg's 45.7 projection upgrades our SF by +3.5/wk, netting +3.2/wk. Carter fixes their C (+3.3/wk), though losing Lendeborg costs them PF (-3.5/wk)."
+  },
+  {
+   "partner": "asurap",
+   "roster_id": 1,
+   "give": [
+    "2438",
+    "2136",
+    "2752"
+   ],
+   "get": [
+    "2458"
+   ],
+   "giveNames": [
+    "Jalen Duren",
+    "Onyeka Okongwu",
+    "Cam Spencer"
+   ],
+   "getNames": [
+    "Paolo Banchero"
+   ],
+   "dm": 2.8,
+   "dt": 0.1,
+   "theirFit": [
+    {
+     "slot": "PF",
+     "in": "2136",
+     "out": "2458",
+     "gain": -12.7,
+     "inName": "Onyeka Okongwu",
+     "outName": "Paolo Banchero"
+    },
+    {
+     "slot": "C",
+     "in": "2438",
+     "out": "2128",
+     "gain": 10.6,
+     "inName": "Jalen Duren",
+     "outName": "Paul Reed"
+    },
+    {
+     "slot": "UTIL",
+     "in": "2752",
+     "out": "2050",
+     "gain": 1.5,
+     "inName": "Cam Spencer",
+     "outName": "De'Andre Hunter"
+    }
+   ],
+   "myFit": [
+    {
+     "slot": "PF",
+     "in": "2458",
+     "out": "2136",
+     "gain": 12.7,
+     "inName": "Paolo Banchero",
+     "outName": "Onyeka Okongwu"
+    },
+    {
+     "slot": "F",
+     "in": "1883",
+     "out": "2752",
+     "gain": -0.4,
+     "inName": "Wendell Carter Jr.",
+     "outName": "Cam Spencer"
+    },
+    {
+     "slot": "UTIL",
+     "in": "1959",
+     "out": "2438",
+     "gain": -9,
+     "inName": "Grayson Allen",
+     "outName": "Jalen Duren"
+    }
+   ],
+   "myWeek": 0,
+   "theirWeek": 0,
+   "winsMe": 0.158,
+   "winsThem": 0.005,
+   "winsWeekMe": 0,
+   "winsWeekThem": 0,
+   "winsRosMe": 0.158,
+   "winsRosThem": 0.005,
+   "theirP": 1,
+   "myDrop": [],
+   "thDrop": [
+    "Allen Graves",
+    "Goga Bitadze",
+    "Bones Hyland"
+   ],
+   "marketGive": 131,
+   "marketGet": 143,
+   "uncertain": [],
+   "reason": "Duren at C adds +10.6 over Reed, offsetting the -12.7 from Banchero leaving PF; net +0.1 per week. They're already 100% to win this week, so little changes."
+  },
+  {
+   "partner": "asurap",
+   "roster_id": 1,
+   "give": [
+    "2438",
+    "2136",
+    "2752"
+   ],
+   "get": [
+    "2458",
+    "2718"
+   ],
+   "giveNames": [
+    "Jalen Duren",
+    "Onyeka Okongwu",
+    "Cam Spencer"
+   ],
+   "getNames": [
+    "Paolo Banchero",
+    "Zach Edey"
+   ],
+   "dm": 2.8,
+   "dt": 0.1,
+   "theirFit": [
+    {
+     "slot": "PF",
+     "in": "2136",
+     "out": "2458",
+     "gain": -12.7,
+     "inName": "Onyeka Okongwu",
+     "outName": "Paolo Banchero"
+    },
+    {
+     "slot": "C",
+     "in": "2438",
+     "out": "2128",
+     "gain": 10.6,
+     "inName": "Jalen Duren",
+     "outName": "Paul Reed"
+    },
+    {
+     "slot": "UTIL",
+     "in": "2752",
+     "out": "2050",
+     "gain": 1.5,
+     "inName": "Cam Spencer",
+     "outName": "De'Andre Hunter"
+    }
+   ],
+   "myFit": [
+    {
+     "slot": "PF",
+     "in": "2458",
+     "out": "2136",
+     "gain": 12.7,
+     "inName": "Paolo Banchero",
+     "outName": "Onyeka Okongwu"
+    },
+    {
+     "slot": "F",
+     "in": "1883",
+     "out": "2752",
+     "gain": -0.4,
+     "inName": "Wendell Carter Jr.",
+     "outName": "Cam Spencer"
+    },
+    {
+     "slot": "UTIL",
+     "in": "1959",
+     "out": "2438",
+     "gain": -9,
+     "inName": "Grayson Allen",
+     "outName": "Jalen Duren"
+    }
+   ],
+   "myWeek": 0,
+   "theirWeek": 0,
+   "winsMe": 0.158,
+   "winsThem": 0.005,
+   "winsWeekMe": 0,
+   "winsWeekThem": 0,
+   "winsRosMe": 0.158,
+   "winsRosThem": 0.005,
+   "theirP": 1,
+   "myDrop": [],
+   "thDrop": [
+    "Allen Graves",
+    "Goga Bitadze"
+   ],
+   "marketGive": 131,
+   "marketGet": 144,
+   "uncertain": [],
+   "reason": "Duren at C adds +10.6 over Reed to offset the -12.7 at PF from losing Banchero, for a net +0.1. Edey's recent games (27.5/19.5/25) are modest."
+  },
+  {
+   "partner": "asurap",
+   "roster_id": 1,
+   "give": [
+    "1747",
+    "1883"
+   ],
+   "get": [
+    "1957"
+   ],
+   "giveNames": [
+    "Jamal Murray",
+    "Wendell Carter Jr."
+   ],
+   "getNames": [
+    "Shai Gilgeous-Alexander"
+   ],
+   "dm": 1.9,
+   "dt": 0.2,
+   "theirFit": [
+    {
+     "slot": "PG",
+     "in": "1747",
+     "out": "1957",
+     "gain": -2.3,
+     "inName": "Jamal Murray",
+     "outName": "Shai Gilgeous-Alexander"
+    },
+    {
+     "slot": "C",
+     "in": "1883",
+     "out": "2128",
+     "gain": 2.7,
+     "inName": "Wendell Carter Jr.",
+     "outName": "Paul Reed"
+    }
+   ],
+   "myFit": [
+    {
+     "slot": "SG",
+     "in": "1957",
+     "out": "1747",
+     "gain": 2.3,
+     "inName": "Shai Gilgeous-Alexander",
+     "outName": "Jamal Murray"
+    }
+   ],
+   "myWeek": 0,
+   "theirWeek": 0,
+   "winsMe": 0.108,
+   "winsThem": 0.013,
+   "winsWeekMe": 0,
+   "winsWeekThem": 0,
+   "winsRosMe": 0.108,
+   "winsRosThem": 0.013,
+   "theirP": 1,
+   "myDrop": [],
+   "thDrop": [
+    "Allen Graves"
+   ],
+   "marketGive": 152,
+   "marketGet": 152,
+   "uncertain": [],
+   "reason": "SGA (55.4 projection) upgrades our SG by +1.9/wk, netting +1.6/wk. Carter fixes their C (+2.5/wk), but losing SGA costs their PG spot (-1.9/wk)."
+  },
+  {
+   "partner": "SreckTheBoss",
+   "roster_id": 4,
+   "give": [
+    "1747",
+    "2136",
+    "2275"
+   ],
+   "get": [
+    "2308",
+    "1913"
+   ],
+   "giveNames": [
+    "Jamal Murray",
+    "Onyeka Okongwu",
+    "Day'Ron Sharpe"
+   ],
+   "getNames": [
+    "Alperen Şengün",
+    "Miles Bridges"
+   ],
+   "dm": 2,
+   "dt": 0,
+   "theirFit": [
+    {
+     "slot": "PG",
+     "in": "1747",
+     "out": "1913",
+     "gain": 14.4,
+     "inName": "Jamal Murray",
+     "outName": "Miles Bridges"
+    },
+    {
+     "slot": "C",
+     "in": "2136",
+     "out": "2308",
+     "gain": -18.7,
+     "inName": "Onyeka Okongwu",
+     "outName": "Alperen Şengün"
+    },
+    {
+     "slot": "C",
+     "in": "2275",
+     "out": "2131",
+     "gain": 3.6,
+     "inName": "Day'Ron Sharpe",
+     "outName": "Saddiq Bey"
+    }
+   ],
+   "myFit": [
+    {
+     "slot": "PF",
+     "in": "2308",
+     "out": "1747",
+     "gain": 7,
+     "inName": "Alperen Şengün",
+     "outName": "Jamal Murray"
+    },
+    {
+     "slot": "F",
+     "in": "1913",
+     "out": "2136",
+     "gain": -2.7,
+     "inName": "Miles Bridges",
+     "outName": "Onyeka Okongwu"
+    },
+    {
+     "slot": "UTIL",
+     "in": "1883",
+     "out": "2275",
+     "gain": -2,
+     "inName": "Wendell Carter Jr.",
+     "outName": "Day'Ron Sharpe"
+    }
+   ],
+   "myWeek": 0,
+   "theirWeek": 0,
+   "winsMe": 0.112,
+   "winsThem": 0.001,
+   "winsWeekMe": 0,
+   "winsWeekThem": 0,
+   "winsRosMe": 0.112,
+   "winsRosThem": 0.001,
+   "theirP": 0.01,
+   "myDrop": [],
+   "thDrop": [
+    "Jalen Williams"
+   ],
+   "marketGive": 216,
+   "marketGet": 232,
+   "uncertain": [],
+   "reason": "Murray at PG adds +14.4 over Bridges, which largely offsets the -18.7 at C from losing Şengün; Sharpe adds +3.6 at C. Net is flat, and they're only a 1% matchup favorite this week."
+  },
+  {
+   "partner": "SreckTheBoss",
+   "roster_id": 4,
+   "give": [
+    "2275",
+    "1830"
+   ],
+   "get": [
+    "2040"
+   ],
+   "giveNames": [
+    "Day'Ron Sharpe",
+    "Derrick White"
+   ],
+   "getNames": [
+    "Ja Morant"
+   ],
+   "dm": 1.7,
+   "dt": 0.3,
+   "theirFit": [
+    {
+     "slot": "G",
+     "in": "1830",
+     "out": "2040",
+     "gain": -4.1,
+     "inName": "Derrick White",
+     "outName": "Ja Morant"
+    },
+    {
+     "slot": "C",
+     "in": "2275",
+     "out": "2131",
+     "gain": 3.6,
+     "inName": "Day'Ron Sharpe",
+     "outName": "Saddiq Bey"
+    }
+   ],
+   "myFit": [
+    {
+     "slot": "UTIL",
+     "in": "2040",
+     "out": "1830",
+     "gain": 4.1,
+     "inName": "Ja Morant",
+     "outName": "Derrick White"
+    },
+    {
+     "slot": "UTIL",
+     "in": "1883",
+     "out": "2275",
+     "gain": -2,
+     "inName": "Wendell Carter Jr.",
+     "outName": "Day'Ron Sharpe"
+    }
+   ],
+   "myWeek": 0,
+   "theirWeek": 0,
+   "winsMe": 0.095,
+   "winsThem": 0.014,
+   "winsWeekMe": 0,
+   "winsWeekThem": 0,
+   "winsRosMe": 0.095,
+   "winsRosThem": 0.014,
+   "theirP": 0.01,
+   "myDrop": [],
+   "thDrop": [
+    "Jalen Williams"
+   ],
+   "marketGive": 50,
+   "marketGet": 44,
+   "uncertain": [],
+   "reason": "Morant fills our UTIL (+4.1/wk), netting +1.7/wk after Carter's UTIL dip (-2.2/wk). Sharpe fixes their C (+3.6/wk), but Morant's loss costs G (-4.1/wk)."
+  },
+  {
+   "partner": "SreckTheBoss",
+   "roster_id": 4,
+   "give": [
+    "2275",
+    "1830"
+   ],
+   "get": [
+    "2040",
+    "2447"
+   ],
+   "giveNames": [
+    "Day'Ron Sharpe",
+    "Derrick White"
+   ],
+   "getNames": [
+    "Ja Morant",
+    "Tari Eason"
+   ],
+   "dm": 1.7,
+   "dt": 0.3,
+   "theirFit": [
+    {
+     "slot": "G",
+     "in": "1830",
+     "out": "2040",
+     "gain": -4.1,
+     "inName": "Derrick White",
+     "outName": "Ja Morant"
+    },
+    {
+     "slot": "C",
+     "in": "2275",
+     "out": "2131",
+     "gain": 3.6,
+     "inName": "Day'Ron Sharpe",
+     "outName": "Saddiq Bey"
+    }
+   ],
+   "myFit": [
+    {
+     "slot": "UTIL",
+     "in": "2040",
+     "out": "1830",
+     "gain": 4.1,
+     "inName": "Ja Morant",
+     "outName": "Derrick White"
+    },
+    {
+     "slot": "UTIL",
+     "in": "1883",
+     "out": "2275",
+     "gain": -2,
+     "inName": "Wendell Carter Jr.",
+     "outName": "Day'Ron Sharpe"
+    }
+   ],
+   "myWeek": 0,
+   "theirWeek": 0,
+   "winsMe": 0.095,
+   "winsThem": 0.014,
+   "winsWeekMe": 0,
+   "winsWeekThem": 0,
+   "winsRosMe": 0.095,
+   "winsRosThem": 0.014,
+   "theirP": 0.01,
+   "myDrop": [],
+   "thDrop": [],
+   "marketGive": 50,
+   "marketGet": 47,
+   "uncertain": [],
+   "reason": "Same Morant-for-Sharpe gain (+1.7/wk), plus Tari Eason (29.6 projection, 27 games) for depth. Sharpe fixes their C (+3.6/wk), but Morant's loss costs them G (-4.1/wk)."
+  },
+  {
+   "partner": "darksteel123",
+   "roster_id": 11,
+   "give": [
+    "1747",
+    "1433",
+    "1883"
+   ],
+   "get": [
+    "2304",
+    "1074"
+   ],
+   "giveNames": [
+    "Jamal Murray",
+    "Kevin Durant",
+    "Wendell Carter Jr."
+   ],
+   "getNames": [
+    "Franz Wagner",
+    "Paul George"
+   ],
+   "dm": 1.2,
+   "dt": 0,
+   "theirFit": [
+    {
+     "slot": "SG",
+     "in": "1747",
+     "out": "1074",
+     "gain": 10.3,
+     "inName": "Jamal Murray",
+     "outName": "Paul George"
+    },
+    {
+     "slot": "SF",
+     "in": "1433",
+     "out": "2304",
+     "gain": -11.8,
+     "inName": "Kevin Durant",
+     "outName": "Franz Wagner"
+    },
+    {
+     "slot": "UTIL",
+     "in": "1883",
+     "out": "2131",
+     "gain": 1.7,
+     "inName": "Wendell Carter Jr.",
+     "outName": "Saddiq Bey"
+    }
+   ],
+   "myFit": [
+    {
+     "slot": "SF",
+     "in": "2304",
+     "out": "1747",
+     "gain": 2.4,
+     "inName": "Franz Wagner",
+     "outName": "Jamal Murray"
+    },
+    {
+     "slot": "F",
+     "in": "1074",
+     "out": "1433",
+     "gain": -0.8,
+     "inName": "Paul George",
+     "outName": "Kevin Durant"
+    }
+   ],
+   "myWeek": 0,
+   "theirWeek": 0,
+   "winsMe": 0.068,
+   "winsThem": 0.002,
+   "winsWeekMe": 0,
+   "winsWeekThem": 0,
+   "winsRosMe": 0.068,
+   "winsRosThem": 0.002,
+   "theirP": 0.69,
+   "myDrop": [],
+   "thDrop": [
+    "Reed Sheppard",
+    "Klay Thompson"
+   ],
+   "marketGive": 220,
+   "marketGet": 216,
+   "uncertain": [],
+   "reason": "Murray at SG adds +10.3 over George, nearly covering the -11.8 at SF from losing Durant; Carter adds +1.7 at UTIL. Net flat, and they're a 67% favorite this week."
+  }
+ ],
+ "waiver_debug": [
+  {
+   "name": "Saddiq Bey",
+   "fpg": 32.9,
+   "drop": "Quentin Grimes",
+   "gain": 0.6,
+   "weekGain": 0,
+   "rosGain": 0,
+   "noise": 3,
+   "line": 32.8,
+   "plain": 37.9,
+   "above": 9.4
+  }
+ ],
+ "week_schedule": {},
+ "ir": {
+  "activate": [
+   {
+    "pid": "2438",
+    "name": "Jalen Duren",
+    "status": "DTD",
+    "perWeek": 47.4,
+    "call": "activate",
+    "best": {
+     "drop": "2258",
+     "dropName": "Quentin Grimes",
+     "gain": 100.4,
+     "weekGain": 0,
+     "rosGain": 7.6,
+     "noise": 4.9,
+     "protected": false,
+     "value": 35.8,
+     "market": 34.6
+    },
+    "options": [
+     {
+      "drop": "1975",
+      "dropName": "Mikal Bridges",
+      "gain": 100.4,
+      "weekGain": 0,
+      "rosGain": 7.6,
+      "noise": 4.7,
+      "protected": true,
+      "value": 34.6,
+      "market": 32.5
+     },
+     {
+      "drop": "2258",
+      "dropName": "Quentin Grimes",
+      "gain": 100.4,
+      "weekGain": 0,
+      "rosGain": 7.6,
+      "noise": 4.9,
+      "protected": false,
+      "value": 35.8,
+      "market": 34.6
+     },
+     {
+      "drop": "2302",
+      "dropName": "Neemias Queta",
+      "gain": 100.4,
+      "weekGain": 0,
+      "rosGain": 7.6,
+      "noise": 4.8,
+      "protected": true,
+      "value": 36.6,
+      "market": 34
+     },
+     {
+      "drop": "1997",
+      "dropName": "Daniel Gafford",
+      "gain": 100,
+      "weekGain": 0,
+      "rosGain": 7.6,
+      "noise": 4.9,
+      "protected": true,
+      "value": 37,
+      "market": 35.4
+     },
+     {
+      "drop": "2733",
+      "dropName": "Alex Sarr",
+      "gain": 96.9,
+      "weekGain": 0,
+      "rosGain": 7.3,
+      "noise": 4.9,
+      "protected": false,
+      "value": 38.4,
+      "market": 35.5
+     },
+     {
+      "drop": "1959",
+      "dropName": "Grayson Allen",
+      "gain": 96.1,
+      "weekGain": 0,
+      "rosGain": 7.3,
+      "noise": 4.9,
+      "protected": false,
+      "value": 38.5,
+      "market": 35.2
+     },
+     {
+      "drop": "1883",
+      "dropName": "Wendell Carter Jr.",
+      "gain": 95.5,
+      "weekGain": 0,
+      "rosGain": 7.2,
+      "noise": 4.7,
+      "protected": false,
+      "value": 39.6,
+      "market": 36
+     },
+     {
+      "drop": "2752",
+      "dropName": "Cam Spencer",
+      "gain": 92.1,
+      "weekGain": 0,
+      "rosGain": 7,
+      "noise": 4.8,
+      "protected": true,
+      "value": 40,
+      "market": 37.1
+     },
+     {
+      "drop": "1830",
+      "dropName": "Derrick White",
+      "gain": 78.8,
+      "weekGain": 0,
+      "rosGain": 6,
+      "noise": 4.8,
+      "protected": true,
+      "value": 41.1,
+      "market": 36.9
+     },
+     {
+      "drop": "2275",
+      "dropName": "Day'Ron Sharpe",
+      "gain": 72.9,
+      "weekGain": 0,
+      "rosGain": 5.5,
+      "noise": 4.8,
+      "protected": true,
+      "value": 41.6,
+      "market": 38.6
+     },
+     {
+      "drop": "1350",
+      "dropName": "Rudy Gobert",
+      "gain": 71.8,
+      "weekGain": 0,
+      "rosGain": 5.4,
+      "noise": 4.8,
+      "protected": false,
+      "value": 41.7,
+      "market": 38.9
+     },
+     {
+      "drop": "2136",
+      "dropName": "Onyeka Okongwu",
+      "gain": 4,
+      "weekGain": 0,
+      "rosGain": 0.3,
+      "noise": 5.1,
+      "protected": true,
+      "value": 47.3,
+      "market": 43.3
+     },
+     {
+      "drop": "2438",
+      "dropName": "Jalen Duren",
+      "release": true,
+      "gain": 0,
+      "weekGain": 0,
+      "rosGain": 0,
+      "noise": 0,
+      "protected": false,
+      "value": 47.4,
+      "market": 43.5
+     },
+     {
+      "drop": "1433",
+      "dropName": "Kevin Durant",
+      "gain": -18.6,
+      "weekGain": 0,
+      "rosGain": -1.4,
+      "noise": 4.9,
+      "protected": true,
+      "value": 49.5,
+      "market": 45.5
+     },
+     {
+      "drop": "1747",
+      "dropName": "Jamal Murray",
+      "gain": -145.6,
+      "weekGain": 0,
+      "rosGain": -11,
+      "noise": 5.3,
+      "protected": true,
+      "value": 59,
+      "market": 54.5
+     },
+     {
+      "drop": "1970",
+      "dropName": "Luka Dončić",
+      "gain": -469.5,
+      "weekGain": 0,
+      "rosGain": -35.6,
+      "noise": 6,
+      "protected": true,
+      "value": 84,
+      "market": 75.9
+     }
+    ]
+   }
+  ],
+  "toIR": []
+ },
+ "starters_debug": [
+  {
+   "pid": "1970",
+   "name": "Luka Dončić",
+   "sleeper": 915,
+   "slot": 915,
+   "copies": [
+    915,
+    915
+   ],
+   "manualLock": null,
+   "state": {
+    "st": "locked",
+    "g": {
+     "date": "2026-12-16",
+     "fp": 68,
+     "min": 34.53,
+     "gid": "1393723999510331392"
+    },
+    "source": "sleeper"
+   },
+   "played": [
+    [
+     "2026-12-16",
+     68
+    ],
+    [
+     "2026-12-18",
+     91.5
+    ]
+   ]
+  },
+  {
+   "pid": "1830",
+   "name": "Derrick White",
+   "sleeper": 535,
+   "slot": 535,
+   "copies": [
+    535,
+    535
+   ],
+   "manualLock": null,
+   "state": {
+    "st": "locked",
+    "g": {
+     "date": "2026-12-14",
+     "fp": 53.5,
+     "min": 31.43,
+     "gid": "1393723979797102592"
+    },
+    "source": "sleeper"
+   },
+   "played": [
+    [
+     "2026-12-14",
+     53.5
+    ],
+    [
+     "2026-12-18",
+     42
+    ]
+   ]
+  },
+  {
+   "pid": "1747",
+   "name": "Jamal Murray",
+   "sleeper": 735,
+   "slot": 735,
+   "copies": [
+    735,
+    735
+   ],
+   "manualLock": null,
+   "state": {
+    "st": "locked",
+    "g": {
+     "date": "2026-12-17",
+     "fp": 73.5,
+     "min": 39.12,
+     "gid": "1393724000852508672"
+    },
+    "source": "sleeper"
+   },
+   "played": [
+    [
+     "2026-12-15",
+     33
+    ],
+    [
+     "2026-12-17",
+     73.5
+    ]
+   ]
+  },
+  {
+   "pid": "1433",
+   "name": "Kevin Durant",
+   "sleeper": 270,
+   "slot": 270,
+   "copies": [
+    270,
+    270
+   ],
+   "manualLock": null,
+   "state": {
+    "st": "locked",
+    "g": {
+     "date": "2026-12-14",
+     "fp": 54.5,
+     "min": 37.13,
+     "gid": "1393723982967996416"
+    },
+    "source": "sleeper"
+   },
+   "played": [
+    [
+     "2026-12-14",
+     54.5
+    ],
+    [
+     "2026-12-16",
+     30.5
+    ],
+    [
+     "2026-12-18",
+     27
+    ]
+   ]
+  },
+  {
+   "pid": "1975",
+   "name": "Mikal Bridges",
+   "sleeper": 430,
+   "slot": 430,
+   "copies": [
+    430,
+    430
+   ],
+   "manualLock": null,
+   "state": {
+    "st": "locked",
+    "g": {
+     "date": "2026-12-14",
+     "fp": 48,
+     "min": 41.05,
+     "gid": "1393723982967996416"
+    },
+    "source": "sleeper"
+   },
+   "played": [
+    [
+     "2026-12-14",
+     48
+    ],
+    [
+     "2026-12-16",
+     15.5
+    ],
+    [
+     "2026-12-18",
+     43
+    ]
+   ]
+  },
+  {
+   "pid": "2136",
+   "name": "Onyeka Okongwu",
+   "sleeper": 475,
+   "slot": 475,
+   "copies": [
+    475,
+    475
+   ],
+   "manualLock": null,
+   "state": {
+    "st": "locked",
+    "g": {
+     "date": "2026-12-17",
+     "fp": 47.5,
+     "min": 29.03,
+     "gid": "1393724000852508672"
+    },
+    "source": "sleeper"
+   },
+   "played": [
+    [
+     "2026-12-14",
+     40.5
+    ],
+    [
+     "2026-12-17",
+     47.5
+    ]
+   ]
+  },
+  {
+   "pid": "2302",
+   "name": "Neemias Queta",
+   "sleeper": 195,
+   "slot": 195,
+   "copies": [
+    195,
+    195
+   ],
+   "manualLock": null,
+   "state": {
+    "st": "locked",
+    "g": {
+     "date": "2026-12-16",
+     "fp": 63,
+     "min": 28.42,
+     "gid": "1393723992417763328"
+    },
+    "source": "sleeper"
+   },
+   "played": [
+    [
+     "2026-12-14",
+     40
+    ],
+    [
+     "2026-12-16",
+     63
+    ],
+    [
+     "2026-12-18",
+     19.5
+    ]
+   ]
+  },
+  {
+   "pid": "1997",
+   "name": "Daniel Gafford",
+   "sleeper": 490,
+   "slot": 490,
+   "copies": [
+    490,
+    490
+   ],
+   "manualLock": null,
+   "state": {
+    "st": "locked",
+    "g": {
+     "date": "2026-12-14",
+     "fp": 49,
+     "min": 28.83,
+     "gid": "1393723979851628544"
+    },
+    "source": "sleeper"
+   },
+   "played": [
+    [
+     "2026-12-14",
+     49
+    ],
+    [
+     "2026-12-16",
+     32
+    ],
+    [
+     "2026-12-17",
+     34
+    ]
+   ]
+  },
+  {
+   "pid": "2275",
+   "name": "Day'Ron Sharpe",
+   "sleeper": 460,
+   "slot": 460,
+   "copies": [
+    460,
+    460
+   ],
+   "manualLock": null,
+   "state": {
+    "st": "locked",
+    "g": {
+     "date": "2026-12-16",
+     "fp": 46,
+     "min": 34.27,
+     "gid": "1393723992866553856"
+    },
+    "source": "sleeper"
+   },
+   "played": [
+    [
+     "2026-12-14",
+     33.5
+    ],
+    [
+     "2026-12-16",
+     46
+    ],
+    [
+     "2026-12-18",
+     47.5
+    ]
+   ]
+  },
+  {
+   "pid": "2752",
+   "name": "Cam Spencer",
+   "sleeper": 335,
+   "slot": 335,
+   "copies": [
+    335,
+    595
+   ],
+   "manualLock": null,
+   "state": {
+    "st": "locked",
+    "g": {
+     "date": "2026-12-18",
+     "fp": 46,
+     "min": 27,
+     "gid": "1393724010944004096"
+    },
+    "source": "sleeper"
+   },
+   "played": [
+    [
+     "2026-12-14",
+     33.5
+    ],
+    [
+     "2026-12-16",
+     59.5
+    ],
+    [
+     "2026-12-18",
+     46
+    ]
+   ]
+  }
+ ],
+ "values": {
+  "Rudy Gobert": 41.7,
+  "Kevin Durant": 49.5,
+  "Jamal Murray": 59,
+  "Derrick White": 41.1,
+  "Wendell Carter Jr.": 39.6,
+  "Grayson Allen": 38.5,
+  "Luka Dončić": 84,
+  "Mikal Bridges": 34.6,
+  "Daniel Gafford": 37,
+  "Ty Jerome": 37.5,
+  "Onyeka Okongwu": 47.3,
+  "Quentin Grimes": 35.8,
+  "Day'Ron Sharpe": 41.6,
+  "Neemias Queta": 36.6,
+  "Jalen Duren": 47.4,
+  "Alex Sarr": 38.4,
+  "Cam Spencer": 40
+ },
+ "points": {
+  "me": [
+   4840,
+   5100
+  ],
+  "opp": [
+   4020,
+   4110
+  ]
+ },
+ "worker_records": {
+  "mine": {
+   "n": 40,
+   "today": 7,
+   "benched": 6,
+   "latest": "2026-12-19T05:00Z"
+  },
+  "opp": {
+   "n": 30,
+   "today": 2,
+   "benched": 0,
+   "latest": "2026-12-19T05:00Z"
+  }
+ },
+ "raw_rosters": {
+  "me": {
+   "co_owners": null,
+   "keepers": null,
+   "league_id": "1400915575915491328",
+   "metadata": {
+    "record": "LWWLLLWW",
+    "streak": "2W"
+   },
+   "owner_id": "1388708038000533504",
+   "player_map": null,
+   "players": [
+    "1350",
+    "1433",
+    "1747",
+    "1830",
+    "1883",
+    "1959",
+    "1970",
+    "1975",
+    "1997",
+    "2090",
+    "2136",
+    "2258",
+    "2275",
+    "2302",
+    "2438",
+    "2733",
+    "2752"
+   ],
+   "reserve": [
+    "2090",
+    "2438"
+   ],
+   "roster_id": 3,
+   "settings": {
+    "fpts": 40335,
+    "fpts_against": 40720,
+    "fpts_against_decimal": 0,
+    "fpts_decimal": 0,
+    "losses": 4,
+    "ppts": 43625,
+    "ppts_decimal": 0,
+    "ties": 0,
+    "total_moves": 0,
+    "waiver_budget_used": 0,
+    "waiver_position": 10,
+    "wins": 4
+   },
+   "starters": [
+    "1970",
+    "1830",
+    "1747",
+    "1433",
+    "1975",
+    "2136",
+    "2302",
+    "1997",
+    "2275",
+    "2752"
+   ],
+   "taxi": null
+  },
+  "opp": {
+   "co_owners": null,
+   "keepers": null,
+   "league_id": "1400915575915491328",
+   "metadata": {
+    "record": "LLLLLLLL",
+    "streak": "8L"
+   },
+   "owner_id": "1028043295819206656",
+   "player_map": null,
+   "players": [
+    "1590",
+    "1637",
+    "1913",
+    "1974",
+    "1983",
+    "2040",
+    "2054",
+    "2126",
+    "2144",
+    "2308",
+    "2447",
+    "2453",
+    "2566",
+    "2574",
+    "2586"
+   ],
+   "reserve": null,
+   "roster_id": 4,
+   "settings": {
+    "fpts": 22860,
+    "fpts_against": 37605,
+    "fpts_against_decimal": 0,
+    "fpts_decimal": 0,
+    "losses": 8,
+    "ppts": 30780,
+    "ppts_decimal": 0,
+    "ties": 0,
+    "total_moves": 0,
+    "waiver_budget_used": 0,
+    "waiver_position": 1,
+    "wins": 0
+   },
+   "starters": [
+    "2126",
+    "2574",
+    "2453",
+    "2054",
+    "2308",
+    "1913",
+    "1590",
+    "1974",
+    "2040",
+    "2566"
+   ],
+   "taxi": null
+  }
+ },
+ "raw_matchups": {
+  "me": {
+   "points": 4840,
+   "players": [
+    "1350",
+    "1433",
+    "1747",
+    "1830",
+    "1883",
+    "1959",
+    "1970",
+    "1975",
+    "1997",
+    "2090",
+    "2136",
+    "2258",
+    "2275",
+    "2302",
+    "2438",
+    "2733",
+    "2752"
+   ],
+   "roster_id": 3,
+   "custom_points": null,
+   "matchup_id": 6,
+   "starters": [
+    "1970",
+    "1830",
+    "1747",
+    "1433",
+    "1975",
+    "2136",
+    "2302",
+    "1997",
+    "2275",
+    "2752"
+   ],
+   "starters_points": [
+    915,
+    535,
+    735,
+    270,
+    430,
+    475,
+    195,
+    490,
+    460,
+    335
+   ],
+   "disagree": true
+  },
+  "opp": {
+   "points": 4020,
+   "players": [
+    "1590",
+    "1637",
+    "1913",
+    "1974",
+    "1983",
+    "2040",
+    "2054",
+    "2126",
+    "2144",
+    "2308",
+    "2447",
+    "2453",
+    "2566",
+    "2574",
+    "2586"
+   ],
+   "roster_id": 4,
+   "custom_points": null,
+   "matchup_id": 6,
+   "starters": [
+    "2126",
+    "2574",
+    "2453",
+    "2054",
+    "2308",
+    "1913",
+    "1590",
+    "1974",
+    "2040",
+    "2566"
+   ],
+   "starters_points": [
+    480,
+    775,
+    0,
+    380,
+    515,
+    445,
+    0,
+    330,
+    630,
+    465
+   ],
+   "disagree": true
+  }
+ },
+ "opp_debug": {
+  "outlook": {
+   "mean": 456.6876163741297,
+   "var": 1758.0743019246797,
+   "sd": 41.9293966320132,
+   "winProb": null,
+   "opp": null
+  },
+  "slots": [
+   {
+    "slot": "PG",
+    "name": "Tyrese Maxey",
+    "action": "keep",
+    "score": 48,
+    "detail": "48.0 counts automatically: he has no games left and nothing else beats it."
+   },
+   {
+    "slot": "SG",
+    "name": "Amen Thompson",
+    "action": "pass",
+    "score": 36.5,
+    "detail": "Don't lock: 36.5 is under 38.7, what this slot is expected to get by waiting."
+   },
+   {
+    "slot": "G",
+    "name": "Jalen Williams",
+    "action": "start",
+    "score": null,
+    "detail": "Put Aaron Nesmith here Sun vs LAC."
+   },
+   {
+    "slot": "SF",
+    "name": "Zion Williamson",
+    "action": "pass",
+    "score": 38,
+    "detail": "Don't lock: 38.0 is under 49.7, what this slot is expected to get by waiting. Today: start Norman Powell here (DAL, 33.4 proj)."
+   },
+   {
+    "slot": "PF",
+    "name": "Alperen Şengün",
+    "action": "pass",
+    "score": 51.5,
+    "detail": "Don't lock: 51.5 is under 75.7, what this slot is expected to get by waiting. Next: Zion Williamson covers this slot (Sun)."
+   },
+   {
+    "slot": "F",
+    "name": "Miles Bridges",
+    "action": "lock",
+    "score": 44.5,
+    "detail": "44.5 beats the best alternative for this slot (35.3 expected). Lock before Sun's tip."
+   },
+   {
+    "slot": "C",
+    "name": "Kristaps Porziņģis",
+    "action": "start",
+    "score": null,
+    "detail": "Put Alperen Şengün here Sun vs TOR."
+   },
+   {
+    "slot": "C",
+    "name": "Deandre Ayton",
+    "action": "lock",
+    "score": 33,
+    "detail": "33.0 beats the best alternative for this slot (6.0 expected). Lock before Sun's tip."
+   },
+   {
+    "slot": "UTIL",
+    "name": "Ja Morant",
+    "action": "lock",
+    "score": 63,
+    "detail": "63.0 beats the best alternative for this slot (39.4 expected). Lock before Sat's tip."
+   },
+   {
+    "slot": "UTIL",
+    "name": "Ausar Thompson",
+    "action": "lock",
+    "score": 55.5,
+    "detail": "55.5 beats the best alternative for this slot (39.5 expected). Lock before Sun's tip."
+   }
+  ],
+  "starters": [
+   {
+    "i": 0,
+    "pid": "2126",
+    "name": "Tyrese Maxey",
+    "slot": 480,
+    "copies": [
+     480,
+     480
+    ],
+    "state": {
+     "st": "open",
+     "g": {
+      "date": "2026-12-17",
+      "fp": 48,
+      "min": 33.38,
+      "gid": "1393724000810565632"
+     }
+    },
+    "rec": {
+     "slot": "PG",
+     "i": 0,
+     "benched": false
+    },
+    "played": [
+     [
+      "2026-12-14",
+      27.5
+     ],
+     [
+      "2026-12-17",
+      48
+     ]
+    ],
+    "left": 0
+   },
+   {
+    "i": 1,
+    "pid": "2574",
+    "name": "Amen Thompson",
+    "slot": 775,
+    "copies": [
+     775,
+     775
+    ],
+    "state": {
+     "st": "open",
+     "g": {
+      "date": "2026-12-18",
+      "fp": 36.5,
+      "min": 32.32,
+      "gid": "1393724010944004096"
+     }
+    },
+    "rec": {
+     "slot": "SG",
+     "i": 1,
+     "benched": false
+    },
+    "played": [
+     [
+      "2026-12-14",
+      77.5
+     ],
+     [
+      "2026-12-16",
+      30.5
+     ],
+     [
+      "2026-12-18",
+      36.5
+     ]
+    ],
+    "left": 1
+   },
+   {
+    "i": 2,
+    "pid": "2453",
+    "name": "Jalen Williams",
+    "slot": 0,
+    "copies": [
+     0,
+     0
+    ],
+    "state": {
+     "st": "none",
+     "g": null
+    },
+    "rec": null,
+    "played": [],
+    "left": 1
+   },
+   {
+    "i": 3,
+    "pid": "2054",
+    "name": "Zion Williamson",
+    "slot": 380,
+    "copies": [
+     380,
+     380
+    ],
+    "state": {
+     "st": "open",
+     "g": {
+      "date": "2026-12-18",
+      "fp": 38,
+      "min": 35.63,
+      "gid": "1393724008863629312"
+     }
+    },
+    "rec": {
+     "slot": "SF",
+     "i": 3,
+     "benched": false
+    },
+    "played": [
+     [
+      "2026-12-14",
+      45
+     ],
+     [
+      "2026-12-16",
+      43.5
+     ],
+     [
+      "2026-12-18",
+      38
+     ]
+    ],
+    "left": 1
+   },
+   {
+    "i": 4,
+    "pid": "2308",
+    "name": "Alperen Şengün",
+    "slot": 515,
+    "copies": [
+     515,
+     515
+    ],
+    "state": {
+     "st": "open",
+     "g": {
+      "date": "2026-12-18",
+      "fp": 51.5,
+      "min": 33.83,
+      "gid": "1393724010944004096"
+     }
+    },
+    "rec": {
+     "slot": "PF",
+     "i": 4,
+     "benched": false
+    },
+    "played": [
+     [
+      "2026-12-16",
+      43
+     ],
+     [
+      "2026-12-18",
+      51.5
+     ]
+    ],
+    "left": 1
+   },
+   {
+    "i": 5,
+    "pid": "1913",
+    "name": "Miles Bridges",
+    "slot": 445,
+    "copies": [
+     445,
+     445
+    ],
+    "state": {
+     "st": "open",
+     "g": {
+      "date": "2026-12-18",
+      "fp": 44.5,
+      "min": 34.42,
+      "gid": "1393724012265209856"
+     }
+    },
+    "rec": {
+     "slot": "F",
+     "i": 5,
+     "benched": false
+    },
+    "played": [
+     [
+      "2026-12-14",
+      42.5
+     ],
+     [
+      "2026-12-16",
+      31
+     ],
+     [
+      "2026-12-18",
+      44.5
+     ]
+    ],
+    "left": 1
+   },
+   {
+    "i": 6,
+    "pid": "1590",
+    "name": "Kristaps Porziņģis",
+    "slot": 0,
+    "copies": [
+     0,
+     0
+    ],
+    "state": {
+     "st": "none",
+     "g": null
+    },
+    "rec": null,
+    "played": [],
+    "left": 1
+   },
+   {
+    "i": 7,
+    "pid": "1974",
+    "name": "Deandre Ayton",
+    "slot": 330,
+    "copies": [
+     330,
+     330
+    ],
+    "state": {
+     "st": "open",
+     "g": {
+      "date": "2026-12-18",
+      "fp": 33,
+      "min": 19.5,
+      "gid": "1393724002291154944"
+     }
+    },
+    "rec": {
+     "slot": "C",
+     "i": 7,
+     "benched": false
+    },
+    "played": [
+     [
+      "2026-12-18",
+      33
+     ]
+    ],
+    "left": 1
+   },
+   {
+    "i": 8,
+    "pid": "2040",
+    "name": "Ja Morant",
+    "slot": 630,
+    "copies": [
+     630,
+     630
+    ],
+    "state": {
+     "st": "open",
+     "g": {
+      "date": "2026-12-17",
+      "fp": 63,
+      "min": 36.32,
+      "gid": "1393723999531302912"
+     }
+    },
+    "rec": {
+     "slot": "UTIL",
+     "i": 8,
+     "benched": false
+    },
+    "played": [
+     [
+      "2026-12-15",
+      47
+     ],
+     [
+      "2026-12-17",
+      63
+     ]
+    ],
+    "left": 1
+   },
+   {
+    "i": 9,
+    "pid": "2566",
+    "name": "Ausar Thompson",
+    "slot": 465,
+    "copies": [
+     465,
+     555
+    ],
+    "state": {
+     "st": "open",
+     "g": {
+      "date": "2026-12-18",
+      "fp": 55.5,
+      "min": 30.68,
+      "gid": "1393724008846852096"
+     }
+    },
+    "rec": {
+     "slot": "UTIL",
+     "i": 9,
+     "benched": false
+    },
+    "played": [
+     [
+      "2026-12-14",
+      46.5
+     ],
+     [
+      "2026-12-16",
+      49
+     ],
+     [
+      "2026-12-18",
+      55.5
+     ]
+    ],
+    "left": 1
+   }
+  ]
+ },
+ "grid": [
+  {
+   "name": "Luka Dončić",
+   "pos": "PG",
+   "starter": true,
+   "locked": true,
+   "status": null,
+   "cells": [
+    {
+     "kind": "live",
+     "opp": "NOP",
+     "fp": null
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 68,
+     "opp": "MIN",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 91.5,
+     "opp": "MIN",
+     "started": true
+    },
+    {
+     "kind": "upcoming",
+     "mu": 71.6,
+     "opp": "DEN",
+     "tip": "2026-12-20T02:00Z"
+    },
+    null
+   ]
+  },
+  {
+   "name": "Jamal Murray",
+   "pos": "PG/SG",
+   "starter": true,
+   "locked": true,
+   "status": null,
+   "cells": [
+    null,
+    {
+     "kind": "played",
+     "fp": 33,
+     "opp": "POR",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 73.5,
+     "opp": "ATL",
+     "started": true
+    },
+    null,
+    {
+     "kind": "upcoming",
+     "mu": 45.5,
+     "opp": "LAL",
+     "tip": "2026-12-20T02:00Z"
+    },
+    null
+   ]
+  },
+  {
+   "name": "Kevin Durant",
+   "pos": "PF/SF",
+   "starter": true,
+   "locked": true,
+   "status": null,
+   "cells": [
+    {
+     "kind": "played",
+     "fp": 54.5,
+     "opp": "NYK",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 30.5,
+     "opp": "MIL",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 27,
+     "opp": "MEM",
+     "started": true
+    },
+    null,
+    {
+     "kind": "upcoming",
+     "mu": 42.3,
+     "opp": "TOR",
+     "tip": "2026-12-20T20:30Z"
+    }
+   ]
+  },
+  {
+   "name": "Onyeka Okongwu",
+   "pos": "C/PF",
+   "starter": true,
+   "locked": true,
+   "status": null,
+   "cells": [
+    {
+     "kind": "played",
+     "fp": 40.5,
+     "opp": "PHX",
+     "started": true
+    },
+    null,
+    null,
+    {
+     "kind": "played",
+     "fp": 47.5,
+     "opp": "DEN",
+     "started": true
+    },
+    null,
+    {
+     "kind": "upcoming",
+     "mu": 40.4,
+     "opp": "ORL",
+     "tip": "2026-12-20T00:00Z"
+    },
+    {
+     "kind": "upcoming",
+     "mu": 40.4,
+     "opp": "OKC",
+     "tip": "2026-12-21T00:00Z"
+    }
+   ]
+  },
+  {
+   "name": "Rudy Gobert",
+   "pos": "C",
+   "starter": false,
+   "locked": false,
+   "status": null,
+   "cells": [
+    {
+     "kind": "played",
+     "fp": 41.5,
+     "opp": "UTA",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 22.5,
+     "opp": "LAL",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 38.5,
+     "opp": "LAL",
+     "started": false
+    },
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Day'Ron Sharpe",
+   "pos": "C",
+   "starter": true,
+   "locked": true,
+   "status": null,
+   "cells": [
+    {
+     "kind": "played",
+     "fp": 33.5,
+     "opp": "DET",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 46,
+     "opp": "DAL",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 47.5,
+     "opp": "ORL",
+     "started": true
+    },
+    null,
+    {
+     "kind": "upcoming",
+     "mu": 36,
+     "opp": "WAS",
+     "tip": "2026-12-20T20:00Z"
+    }
+   ]
+  },
+  {
+   "name": "Derrick White",
+   "pos": "PG/SG",
+   "starter": true,
+   "locked": true,
+   "status": null,
+   "cells": [
+    {
+     "kind": "played",
+     "fp": 53.5,
+     "opp": "WAS",
+     "started": true
+    },
+    null,
+    {
+     "kind": "live",
+     "opp": "WAS",
+     "fp": null
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 42,
+     "opp": "UTA",
+     "started": true
+    },
+    null,
+    {
+     "kind": "upcoming",
+     "mu": 35.1,
+     "opp": "DET",
+     "tip": "2026-12-21T01:00Z"
+    }
+   ]
+  },
+  {
+   "name": "Wendell Carter Jr.",
+   "pos": "C/PF",
+   "starter": false,
+   "locked": false,
+   "status": "GTD",
+   "cells": [
+    {
+     "kind": "played",
+     "fp": 23.5,
+     "opp": "PHI",
+     "started": false
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 30,
+     "opp": "CLE",
+     "started": true
+    },
+    null,
+    {
+     "kind": "live",
+     "opp": "BKN",
+     "fp": null
+    },
+    {
+     "kind": "upcoming",
+     "mu": 31.3,
+     "opp": "ATL",
+     "tip": "2026-12-20T00:00Z"
+    },
+    null
+   ]
+  },
+  {
+   "name": "Cam Spencer",
+   "pos": "PG/SF/SG",
+   "starter": true,
+   "locked": true,
+   "status": null,
+   "cells": [
+    {
+     "kind": "played",
+     "fp": 33.5,
+     "opp": "GSW",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 59.5,
+     "opp": "MIA",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 46,
+     "opp": "HOU",
+     "started": true
+    },
+    null,
+    {
+     "kind": "upcoming",
+     "mu": 43.7,
+     "opp": "PHX",
+     "tip": "2026-12-20T21:00Z"
+    }
+   ]
+  },
+  {
+   "name": "Grayson Allen",
+   "pos": "SF/SG",
+   "starter": false,
+   "locked": false,
+   "status": null,
+   "cells": [
+    {
+     "kind": "played",
+     "fp": 24,
+     "opp": "TOR",
+     "started": false
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 27,
+     "opp": "LAC",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 44.5,
+     "opp": "OKC",
+     "started": false
+    },
+    {
+     "kind": "upcoming",
+     "mu": 27,
+     "opp": "POR",
+     "tip": "2026-12-19T23:00Z"
+    },
+    null
+   ]
+  },
+  {
+   "name": "Alex Sarr",
+   "pos": "C/PF",
+   "starter": false,
+   "locked": false,
+   "status": null,
+   "cells": [
+    {
+     "kind": "played",
+     "fp": 35,
+     "opp": "BOS",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 24.5,
+     "opp": "BOS",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 39.5,
+     "opp": "NYK",
+     "started": false
+    },
+    null,
+    {
+     "kind": "upcoming",
+     "mu": 32.4,
+     "opp": "BKN",
+     "tip": "2026-12-20T20:00Z"
+    }
+   ]
+  },
+  {
+   "name": "Neemias Queta",
+   "pos": "C",
+   "starter": true,
+   "locked": true,
+   "status": "DTD",
+   "cells": [
+    {
+     "kind": "played",
+     "fp": 40,
+     "opp": "WAS",
+     "started": false
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 63,
+     "opp": "WAS",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 19.5,
+     "opp": "UTA",
+     "started": true
+    },
+    null,
+    {
+     "kind": "upcoming",
+     "mu": 28.6,
+     "opp": "DET",
+     "tip": "2026-12-21T01:00Z"
+    }
+   ]
+  },
+  {
+   "name": "Daniel Gafford",
+   "pos": "C",
+   "starter": true,
+   "locked": true,
+   "status": null,
+   "cells": [
+    {
+     "kind": "played",
+     "fp": 49,
+     "opp": "MIL",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 32,
+     "opp": "BKN",
+     "started": true
+    },
+    {
+     "kind": "played",
+     "fp": 34,
+     "opp": "PHI",
+     "started": true
+    },
+    null,
+    {
+     "kind": "upcoming",
+     "mu": 35.5,
+     "opp": "CHI",
+     "tip": "2026-12-20T01:00Z"
+    },
+    null
+   ]
+  },
+  {
+   "name": "Quentin Grimes",
+   "pos": "SF/SG",
+   "starter": false,
+   "locked": false,
+   "status": null,
+   "cells": [
+    {
+     "kind": "played",
+     "fp": 53,
+     "opp": "NOP",
+     "started": false
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 30,
+     "opp": "MIN",
+     "started": false
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 22,
+     "opp": "MIN",
+     "started": false
+    },
+    {
+     "kind": "upcoming",
+     "mu": 29.1,
+     "opp": "DEN",
+     "tip": "2026-12-20T02:00Z"
+    },
+    null
+   ]
+  },
+  {
+   "name": "Mikal Bridges",
+   "pos": "PF/SF/SG",
+   "starter": true,
+   "locked": true,
+   "status": null,
+   "cells": [
+    {
+     "kind": "played",
+     "fp": 48,
+     "opp": "HOU",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 15.5,
+     "opp": "NOP",
+     "started": true
+    },
+    null,
+    {
+     "kind": "played",
+     "fp": 43,
+     "opp": "WAS",
+     "started": true
+    },
+    null,
+    null
+   ]
+  }
+ ]
+}
