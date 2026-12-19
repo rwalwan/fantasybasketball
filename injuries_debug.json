@@ -1,0 +1,286 @@
+{
+ "listed": 109,
+ "worker_items": 86,
+ "current": 67,
+ "raised": [
+  {
+   "pid": "2721",
+   "name": "Baylor Scheierman",
+   "team": "BOS",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Scheierman (rest) won't play in Friday's game against the Jazz, Zack Cox of the Boston Herald reports.",
+   "at": "2026-12-18T23:29Z"
+  },
+  {
+   "pid": "4744",
+   "name": "Egor Demin",
+   "team": "BKN",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Demin won't play in Friday's game against the Magic due to an illness, Erik Slater of ClutchPoints.com reports.",
+   "at": "2026-12-18T22:43Z"
+  },
+  {
+   "pid": "4736",
+   "name": "Noa Essengue",
+   "team": "CHI",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Essengue (neck) is out for Friday's game against the Spurs.",
+   "at": "2026-12-18T23:48Z"
+  },
+  {
+   "pid": "2591",
+   "name": "Jett Howard",
+   "team": "DAL",
+   "from": "DTD",
+   "to": "Out",
+   "comment": "Howard (knee) has been ruled out for Saturday's game against the Bulls.",
+   "at": "2026-12-18T23:18Z"
+  },
+  {
+   "pid": "1054",
+   "name": "Kyrie Irving",
+   "team": "DAL",
+   "from": "DTD",
+   "to": "Out",
+   "comment": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
+   "at": "2026-12-18T22:56Z"
+  },
+  {
+   "pid": "1972",
+   "name": "De'Anthony Melton",
+   "team": "GSW",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Melton (knee) has been ruled out for Friday's game at Toronto.",
+   "at": "2026-12-18T22:19Z"
+  },
+  {
+   "pid": "1432",
+   "name": "Steven Adams",
+   "team": "HOU",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Adams (back) has been ruled out for Friday's game at Memphis.",
+   "at": "2026-12-18T23:47Z"
+  },
+  {
+   "pid": "2301",
+   "name": "Davion Mitchell",
+   "team": "MIA",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
+   "at": "2026-12-18T23:20Z"
+  },
+  {
+   "pid": "1899",
+   "name": "Landry Shamet",
+   "team": "NYK",
+   "from": null,
+   "to": "Out",
+   "comment": "Shamet won't play Friday against the Wizards due to a right calf injury.",
+   "at": "2026-12-18T22:49Z"
+  },
+  {
+   "pid": "1883",
+   "name": "Wendell Carter Jr.",
+   "team": "ORL",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.",
+   "at": "2026-12-18T23:07Z"
+  },
+  {
+   "pid": "1777",
+   "name": "Luke Kennard",
+   "team": "PHX",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",
+   "at": "2026-12-18T23:41Z"
+  },
+  {
+   "pid": "2831",
+   "name": "Jamison Battle",
+   "team": "TOR",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports.",
+   "at": "2026-12-18T22:25Z"
+  },
+  {
+   "pid": "1272",
+   "name": "Anthony Davis",
+   "team": "WAS",
+   "from": null,
+   "to": "Out",
+   "comment": "Davis (back) has been ruled out for Friday's game against the Knicks.",
+   "at": "2026-12-18T23:07Z"
+  }
+ ],
+ "worker_changes": [
+  {
+   "k": "CHI|noa essengue",
+   "name": "Noa Essengue",
+   "team": "CHI",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2026-12-18T23:58Z"
+  },
+  {
+   "k": "HOU|steven adams",
+   "name": "Steven Adams",
+   "team": "HOU",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2026-12-18T23:58Z"
+  },
+  {
+   "k": "PHX|luke kennard",
+   "name": "Luke Kennard",
+   "team": "PHX",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-18T23:58Z"
+  },
+  {
+   "k": "PHX|luke kennard",
+   "name": "Luke Kennard",
+   "team": "PHX",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-18T23:54Z"
+  },
+  {
+   "k": "PHX|luke kennard",
+   "name": "Luke Kennard",
+   "team": "PHX",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-18T23:52Z"
+  },
+  {
+   "k": "PHX|luke kennard",
+   "name": "Luke Kennard",
+   "team": "PHX",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-18T23:51Z"
+  },
+  {
+   "k": "GSW|stephen curry",
+   "name": "Stephen Curry",
+   "team": "GSW",
+   "from": "Day-To-Day",
+   "to": "Available",
+   "at": "2026-12-18T23:41Z"
+  },
+  {
+   "k": "BOS|baylor scheierman",
+   "name": "Baylor Scheierman",
+   "team": "BOS",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2026-12-18T23:39Z"
+  },
+  {
+   "k": "BOS|payton pritchard",
+   "name": "Payton Pritchard",
+   "team": "BOS",
+   "from": "Out",
+   "to": "Available",
+   "at": "2026-12-18T23:39Z"
+  },
+  {
+   "k": "PHX|luke kennard",
+   "name": "Luke Kennard",
+   "team": "PHX",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-18T23:35Z"
+  },
+  {
+   "k": "MIA|davion mitchell",
+   "name": "Davion Mitchell",
+   "team": "MIA",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2026-12-18T23:25Z"
+  },
+  {
+   "k": "PHX|luke kennard",
+   "name": "Luke Kennard",
+   "team": "PHX",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-18T23:25Z"
+  },
+  {
+   "k": "WAS|anthony davis",
+   "name": "Anthony Davis",
+   "team": "WAS",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-18T23:25Z"
+  },
+  {
+   "k": "ORL|wendell carter",
+   "name": "Wendell Carter Jr.",
+   "team": "ORL",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-18T23:24Z"
+  },
+  {
+   "k": "PHX|luke kennard",
+   "name": "Luke Kennard",
+   "team": "PHX",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-18T23:24Z"
+  },
+  {
+   "k": "WAS|anthony davis",
+   "name": "Anthony Davis",
+   "team": "WAS",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-18T23:24Z"
+  },
+  {
+   "k": "PHX|luke kennard",
+   "name": "Luke Kennard",
+   "team": "PHX",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-18T23:21Z"
+  },
+  {
+   "k": "ORL|wendell carter",
+   "name": "Wendell Carter Jr.",
+   "team": "ORL",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-18T23:19Z"
+  },
+  {
+   "k": "PHX|luke kennard",
+   "name": "Luke Kennard",
+   "team": "PHX",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-18T23:19Z"
+  },
+  {
+   "k": "WAS|anthony davis",
+   "name": "Anthony Davis",
+   "team": "WAS",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-18T23:19Z"
+  }
+ ]
+}
