@@ -1,0 +1,238 @@
+{
+ "player_games": 6593,
+ "this_week_top": [
+  {
+   "name": "Baba Miller",
+   "date": "2026-12-27",
+   "factor": 1.5,
+   "why": [
+    "Derrick Jones Jr. out: +4 min (+5 min when he sits, 5 games this season)",
+    "Rui Hachimura out: +4 min (+6 min when he sits, 7 games this season)",
+    "Kris Dunn out: +4 min (+4 min when he sits, 4 games this season)"
+   ]
+  },
+  {
+   "name": "Baba Miller",
+   "date": "2026-12-26",
+   "factor": 1.5,
+   "why": [
+    "Derrick Jones Jr. out: +4 min (+5 min when he sits, 5 games this season)",
+    "Rui Hachimura out: +4 min (+6 min when he sits, 7 games this season)",
+    "Kris Dunn out: +4 min (+4 min when he sits, 4 games this season)"
+   ]
+  },
+  {
+   "name": "Jamaree Bouyea",
+   "date": "2026-12-26",
+   "factor": 1.442,
+   "why": [
+    "Dillon Brooks out: +3 min (+3 min when he sits, 3 games this season)",
+    "Collin Gillespie may sit: +2 min (+4 min when he sits, 5 games this season)"
+   ]
+  },
+  {
+   "name": "Jordan Clarkson",
+   "date": "2026-12-27",
+   "factor": 1.421,
+   "why": [
+    "Landry Shamet may sit: +2 min (+3 min when he sits, 0 games this season)",
+    "Miles McBride out: +2 min (+2 min when he sits, 0 games this season)"
+   ]
+  },
+  {
+   "name": "Jaylen Clark",
+   "date": "2026-12-25",
+   "factor": 1.382,
+   "why": [
+    "Jonathan Kuminga out: +3 min (+3 min when he sits, 0 games this season)",
+    "Terrence Shannon Jr. out: +2 min (+3 min when he sits, 6 games this season)"
+   ]
+  },
+  {
+   "name": "Jericho Sims",
+   "date": "2026-12-27",
+   "factor": 1.374,
+   "why": [
+    "Jaime Jaquez Jr. out: +2 min (+3 min when he sits, 4 games this season)",
+    "Tyler Herro out: +2 min (+3 min when he sits, 3 games this season)",
+    "Myles Turner out: +2 min (+3 min when he sits, 8 games this season)"
+   ]
+  },
+  {
+   "name": "Jalen Pickett",
+   "date": "2026-12-26",
+   "factor": 1.37,
+   "why": [
+    "Kris Dunn out: +2 min (+3 min when he sits, 3 games this season)",
+    "Derrick Jones Jr. out: +2 min (+2 min when he sits, 3 games this season)",
+    "Brandon Ingram back: -2 min"
+   ]
+  },
+  {
+   "name": "Asa Newell",
+   "date": "2026-12-26",
+   "factor": 1.341,
+   "why": [
+    "Aaron Wiggins out: +3 min (+3 min when he sits, 0 games this season)"
+   ]
+  },
+  {
+   "name": "Jalen Pickett",
+   "date": "2026-12-27",
+   "factor": 1.337,
+   "why": [
+    "Kris Dunn out: +2 min (+3 min when he sits, 3 games this season)",
+    "Derrick Jones Jr. out: +2 min (+2 min when he sits, 3 games this season)"
+   ]
+  },
+  {
+   "name": "Carter Bryant",
+   "date": "2026-12-27",
+   "factor": 1.319,
+   "why": [
+    "Keldon Johnson out: +3 min (+4 min when he sits, 8 games this season)",
+    "De'Aaron Fox out: +3 min (+4 min when he sits, 10 games this season)"
+   ]
+  },
+  {
+   "name": "AJ Green",
+   "date": "2026-12-27",
+   "factor": 1.319,
+   "why": [
+    "Jaime Jaquez Jr. out: +3 min (+4 min when he sits, 8 games this season)",
+    "Tyler Herro out: +3 min (+4 min when he sits, 6 games this season)",
+    "Myles Turner out: +2 min (+3 min when he sits, 12 games this season)"
+   ]
+  },
+  {
+   "name": "Ryan Dunn",
+   "date": "2026-12-26",
+   "factor": 1.308,
+   "why": [
+    "Dillon Brooks out: +3 min (+3 min when he sits, 3 games this season)",
+    "Jalen Green out: +2 min (+3 min when he sits, 10 games this season)"
+   ]
+  },
+  {
+   "name": "Asa Newell",
+   "date": "2026-12-27",
+   "factor": 1.274,
+   "why": [
+    "Aaron Wiggins out: +3 min (+3 min when he sits, 0 games this season)"
+   ]
+  },
+  {
+   "name": "Corey Kispert",
+   "date": "2026-12-26",
+   "factor": 1.271,
+   "why": [
+    "Aaron Wiggins out: +4 min (+4 min when he sits, 3 games this season)"
+   ]
+  },
+  {
+   "name": "Kobe Sanders",
+   "date": "2026-12-26",
+   "factor": 1.255,
+   "why": [
+    "Derrick Jones Jr. out: +3 min (+4 min when he sits, 5 games this season)",
+    "Rui Hachimura out: +3 min (+4 min when he sits, 7 games this season)",
+    "Aaron Gordon back: -2 min"
+   ]
+  },
+  {
+   "name": "Gary Trent Jr.",
+   "date": "2026-12-27",
+   "factor": 1.245,
+   "why": [
+    "Jaime Jaquez Jr. out: +2 min (+3 min when he sits, 5 games this season)",
+    "Myles Turner out: +2 min (+3 min when he sits, 6 games this season)",
+    "Tyler Herro out: +2 min (+3 min when he sits, 5 games this season)"
+   ]
+  },
+  {
+   "name": "Kobe Sanders",
+   "date": "2026-12-27",
+   "factor": 1.241,
+   "why": [
+    "Derrick Jones Jr. out: +3 min (+4 min when he sits, 5 games this season)",
+    "Rui Hachimura out: +3 min (+4 min when he sits, 7 games this season)",
+    "Aaron Gordon back: -2 min"
+   ]
+  },
+  {
+   "name": "Caris LeVert",
+   "date": "2026-12-27",
+   "factor": 1.241,
+   "why": [
+    "Jaime Jaquez Jr. out: +2 min (+4 min when he sits, 3 games this season)",
+    "Tyler Herro out: +2 min (+2 min when he sits, 0 games this season)",
+    "Nate Ament may sit: +2 min (+3 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Kel'el Ware",
+   "date": "2026-12-27",
+   "factor": 1.237,
+   "why": [
+    "Tyler Herro out: +3 min (+4 min when he sits, 6 games this season)",
+    "Jaime Jaquez Jr. out: +2 min (+4 min when he sits, 8 games this season)",
+    "Myles Turner out: +2 min (+3 min when he sits, 13 games this season)"
+   ]
+  },
+  {
+   "name": "Jaylen Clark",
+   "date": "2026-12-27",
+   "factor": 1.226,
+   "why": [
+    "Jonathan Kuminga may sit: +2 min (+3 min when he sits, 0 games this season)"
+   ]
+  },
+  {
+   "name": "Keaton Wagler",
+   "date": "2026-12-26",
+   "factor": 1.221,
+   "why": [
+    "Derrick Jones Jr. out: +3 min (+3 min when he sits, 4 games this season)",
+    "Rui Hachimura out: +3 min (+4 min when he sits, 6 games this season)",
+    "Aaron Gordon back: -2 min"
+   ]
+  },
+  {
+   "name": "Brayden Burries",
+   "date": "2026-12-27",
+   "factor": 1.221,
+   "why": [
+    "Tyler Herro out: +3 min (+4 min when he sits, 6 games this season)",
+    "Jaime Jaquez Jr. out: +3 min (+4 min when he sits, 8 games this season)",
+    "Myles Turner out: +2 min (+3 min when he sits, 13 games this season)"
+   ]
+  },
+  {
+   "name": "Keaton Wagler",
+   "date": "2026-12-27",
+   "factor": 1.216,
+   "why": [
+    "Derrick Jones Jr. out: +3 min (+3 min when he sits, 4 games this season)",
+    "Rui Hachimura out: +3 min (+4 min when he sits, 6 games this season)",
+    "Aaron Gordon back: -2 min"
+   ]
+  },
+  {
+   "name": "Tobe Awaka",
+   "date": "2026-12-26",
+   "factor": 1.207,
+   "why": [
+    "Jalen Smith out: +2 min (+2 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Jaylin Sellers",
+   "date": "2026-12-26",
+   "factor": 1.205,
+   "why": [
+    "Caleb Wilson out: +2 min (+3 min when he sits, 3 games this season)",
+    "Jalen Smith out: +2 min (+2 min when he sits, 1 game this season)"
+   ]
+  }
+ ]
+}

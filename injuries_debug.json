@@ -1,0 +1,66 @@
+{
+ "listed": 111,
+ "worker_items": 26,
+ "current": 30,
+ "raised": [
+  {
+   "pid": "1054",
+   "name": "Kyrie Irving",
+   "team": "DAL",
+   "from": "DTD",
+   "to": "Out",
+   "comment": "Irving (knee) has been ruled out for Saturday's game against the Suns.",
+   "at": "2026-12-25T23:27Z"
+  }
+ ],
+ "worker_changes": [
+  {
+   "k": "MIN|donte divincenzo",
+   "name": "Donte DiVincenzo",
+   "team": "MIN",
+   "from": "Out",
+   "to": "Available",
+   "at": "2026-12-25T23:42Z"
+  },
+  {
+   "k": "PHI|lebron james",
+   "name": "LeBron James",
+   "team": "PHI",
+   "from": "Day-To-Day",
+   "to": "Available",
+   "at": "2026-12-25T21:25Z"
+  },
+  {
+   "k": "PHI|lebron james",
+   "name": "LeBron James",
+   "team": "PHI",
+   "from": "Available",
+   "to": "Day-To-Day",
+   "at": "2026-12-25T21:20Z"
+  },
+  {
+   "k": "PHI|lebron james",
+   "name": "LeBron James",
+   "team": "PHI",
+   "from": "Day-To-Day",
+   "to": "Available",
+   "at": "2026-12-25T21:19Z"
+  },
+  {
+   "k": "PHI|adem bona",
+   "name": "Adem Bona",
+   "team": "PHI",
+   "from": "Day-To-Day",
+   "to": "Available",
+   "at": "2026-12-25T20:25Z"
+  },
+  {
+   "k": "NYK|jordan clarkson",
+   "name": "Jordan Clarkson",
+   "team": "NYK",
+   "from": "Out",
+   "to": "Available",
+   "at": "2026-12-25T15:06Z"
+  }
+ ]
+}
