@@ -1,0 +1,157 @@
+{
+ "listed": 108,
+ "worker_items": 19,
+ "current": 22,
+ "raised": [
+  {
+   "pid": "2118",
+   "name": "Patrick Williams",
+   "team": "CHI",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
+   "at": "2026-12-26T17:46Z"
+  },
+  {
+   "pid": "4765",
+   "name": "Jase Richardson",
+   "team": "ORL",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Richardson (concussion) has been ruled out for Saturday's game against Toronto.",
+   "at": "2026-12-26T16:51Z"
+  },
+  {
+   "pid": "2714",
+   "name": "Kyshawn George",
+   "team": "WAS",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "George (groin) has been ruled out for Saturday's game against Portland.",
+   "at": "2026-12-26T17:07Z"
+  },
+  {
+   "pid": "1272",
+   "name": "Anthony Davis",
+   "team": "WAS",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers.",
+   "at": "2026-12-26T17:07Z"
+  }
+ ],
+ "worker_changes": [
+  {
+   "k": "CHA|grayson allen",
+   "name": "Grayson Allen",
+   "team": "CHA",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2026-12-26T19:04Z"
+  },
+  {
+   "k": "WAS|deandre ayton",
+   "name": "Deandre Ayton",
+   "team": "WAS",
+   "from": "Out",
+   "to": "Available",
+   "at": "2026-12-26T17:54Z"
+  },
+  {
+   "k": "WAS|deandre ayton",
+   "name": "Deandre Ayton",
+   "team": "WAS",
+   "from": "Available",
+   "to": "Out",
+   "at": "2026-12-26T17:46Z"
+  },
+  {
+   "k": "WAS|deandre ayton",
+   "name": "Deandre Ayton",
+   "team": "WAS",
+   "from": "Out",
+   "to": "Available",
+   "at": "2026-12-26T17:45Z"
+  },
+  {
+   "k": "WAS|deandre ayton",
+   "name": "Deandre Ayton",
+   "team": "WAS",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-26T17:25Z"
+  },
+  {
+   "k": "WAS|kyshawn george",
+   "name": "Kyshawn George",
+   "team": "WAS",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-26T17:25Z"
+  },
+  {
+   "k": "WAS|anthony davis",
+   "name": "Anthony Davis",
+   "team": "WAS",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-26T17:25Z"
+  },
+  {
+   "k": "WAS|kyshawn george",
+   "name": "Kyshawn George",
+   "team": "WAS",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-26T17:19Z"
+  },
+  {
+   "k": "WAS|anthony davis",
+   "name": "Anthony Davis",
+   "team": "WAS",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-26T17:19Z"
+  },
+  {
+   "k": "WAS|kyshawn george",
+   "name": "Kyshawn George",
+   "team": "WAS",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-26T17:17Z"
+  },
+  {
+   "k": "WAS|anthony davis",
+   "name": "Anthony Davis",
+   "team": "WAS",
+   "from": "Out",
+   "to": "Out",
+   "at": "2026-12-26T17:17Z"
+  },
+  {
+   "k": "WAS|kyshawn george",
+   "name": "Kyshawn George",
+   "team": "WAS",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2026-12-26T17:10Z"
+  },
+  {
+   "k": "WAS|deandre ayton",
+   "name": "Deandre Ayton",
+   "team": "WAS",
+   "from": null,
+   "to": "Out",
+   "at": "2026-12-26T17:10Z"
+  },
+  {
+   "k": "WAS|anthony davis",
+   "name": "Anthony Davis",
+   "team": "WAS",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2026-12-26T17:10Z"
+  }
+ ]
+}
