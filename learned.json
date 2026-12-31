@@ -4,6 +4,60 @@
    "params": {
     "ahead": {
      "Out": {
+      "0": 0.433,
+      "1": 0.338,
+      "2-3": 0.247,
+      "4+": 0.072
+     },
+     "Questionable": {
+      "0": 0.621,
+      "1": 0.541,
+      "2-3": 0.599,
+      "4+": 0.227
+     },
+     "Probable": {
+      "0": 0.866,
+      "1": 0.866,
+      "2-3": 0.866,
+      "4+": 0.866
+     },
+     "Doubtful": {
+      "0": 0.042,
+      "1": 0.042,
+      "2-3": 0.042,
+      "4+": 0.042
+     }
+    },
+    "gameday": {
+     "Out": {
+      "0": 0.035,
+      "1": 0.021,
+      "2-3": 0.014,
+      "4+": 0.006
+     },
+     "Questionable": {
+      "0": 0.883,
+      "1": 0.82,
+      "2-3": 0.783,
+      "4+": 0.463
+     },
+     "Probable": {
+      "0": 0.866,
+      "1": 0.866,
+      "2-3": 0.866,
+      "4+": 0.866
+     },
+     "Doubtful": {
+      "0": 0.042,
+      "1": 0.042,
+      "2-3": 0.042,
+      "4+": 0.042
+     }
+    }
+   },
+   "previous": {
+    "ahead": {
+     "Out": {
       "0": 0.391,
       "1": 0.303,
       "2-3": 0.272,
@@ -55,64 +109,10 @@
      }
     }
    },
-   "previous": {
-    "ahead": {
-     "Out": {
-      "0": 0.25,
-      "1": 0.25,
-      "2-3": 0.211,
-      "4+": 0.083
-     },
-     "Questionable": {
-      "0": 0.642,
-      "1": 0.602,
-      "2-3": 0.587,
-      "4+": 0.356
-     },
-     "Probable": {
-      "0": 0.866,
-      "1": 0.866,
-      "2-3": 0.866,
-      "4+": 0.866
-     },
-     "Doubtful": {
-      "0": 0.042,
-      "1": 0.042,
-      "2-3": 0.042,
-      "4+": 0.042
-     }
-    },
-    "gameday": {
-     "Out": {
-      "0": 0.041,
-      "1": 0.016,
-      "2-3": 0.018,
-      "4+": 0.007
-     },
-     "Questionable": {
-      "0": 0.843,
-      "1": 0.796,
-      "2-3": 0.804,
-      "4+": 0.587
-     },
-     "Probable": {
-      "0": 0.866,
-      "1": 0.866,
-      "2-3": 0.866,
-      "4+": 0.866
-     },
-     "Doubtful": {
-      "0": 0.042,
-      "1": 0.042,
-      "2-3": 0.042,
-      "4+": 0.042
-     }
-    }
-   },
-   "since": "2026-12-06",
-   "status": "kept",
+   "since": "2026-12-31",
+   "status": "watching",
    "title": "Play chances for players listed Out, GTD/DTD, Probable or Doubtful",
-   "watch_until": null
+   "watch_until": "2027-01-07"
   },
   "return_rate": {
    "params": {
@@ -298,35 +298,49 @@
    ]
   },
   {
-   "at": "2026-12-30T17:55+00:00",
+   "at": "2026-12-31T18:03+00:00",
+   "model": "play_first",
+   "title": "Play chances for players listed Out, GTD/DTD, Probable or Doubtful",
+   "event": "promoted",
+   "why": "better on 1059 games it never saw (last 13 days): average prediction error down 0.003 (95% interval 0.001 to 0.005). Changed: GTD/DTD after 1 missed games a day or more ahead: 63% to 54%; GTD/DTD after 2-3 missed games a day or more ahead: 70% to 60%; GTD/DTD after 4+ missed games a day or more ahead: 30% to 23%; GTD/DTD after 4+ missed games on game day: 54% to 46%.",
+   "n": 1059,
+   "days": 13,
+   "gain": 0.00284,
+   "ci": [
+    0.00099,
+    0.00457
+   ]
+  },
+  {
+   "at": "2026-12-31T18:03+00:00",
    "model": "return_rate",
    "title": "Return rates after missed games (how soon an injured player comes back)",
    "event": "kept current",
    "why": "the fitted numbers broke a safety limit: return rate after 13-20 missed = 0.015"
   },
   {
-   "at": "2026-12-30T17:55+00:00",
+   "at": "2026-12-31T18:03+00:00",
    "model": "baseline",
    "title": "Season-start projection (how fast this season's games outweigh last season's)",
    "event": "kept current",
-   "why": "a refit was not clearly better on 1743 player checkpoints it never saw (the 2026-27 season, 370 players): average prediction error down 0.001 (95% interval -0.024 to +0.025)",
-   "n": 1743,
-   "days": 370,
-   "gain": 0.00078,
+   "why": "a refit was not clearly better on 1749 player checkpoints it never saw (the 2026-27 season, 371 players): average prediction error down 0.001 (95% interval -0.025 to +0.027)",
+   "n": 1749,
+   "days": 371,
+   "gain": 0.00081,
    "ci": [
-    -0.02434,
-    0.02498
+    -0.0254,
+    0.02744
    ]
   },
   {
-   "at": "2026-12-30T17:55+00:00",
+   "at": "2026-12-31T18:03+00:00",
    "model": "spread",
    "title": "Boom-or-bust spread per player (how much of a player's own spread is real)",
    "event": "kept current",
    "why": "a refit on 3458 player checkpoints came out at the current numbers"
   },
   {
-   "at": "2026-12-30T17:55+00:00",
+   "at": "2026-12-31T18:03+00:00",
    "model": "wins_per_point",
    "title": "Wins per point (how much a weekly point is worth in trades), from other leagues' final scores",
    "event": "kept current",
@@ -340,19 +354,19 @@
    ]
   },
   {
-   "at": "2026-12-30T17:55+00:00",
+   "at": "2026-12-31T18:03+00:00",
    "model": "win_chance",
    "title": "Win chance calibration (are the projected ranges too wide or too narrow?)",
    "event": "skipped",
-   "why": "not enough graded data yet (126 rows to fit, 30 to test over 5 days)"
+   "why": "not enough graded data yet (132 rows to fit, 24 to test over 4 days)"
   },
   {
-   "at": "2026-12-30T17:55+00:00",
+   "at": "2026-12-31T18:03+00:00",
    "model": "upside",
    "title": "Upside when teammates are out (how much higher games run when minutes open up)",
    "event": "kept current",
-   "why": "the fitted numbers broke a safety limit: bucket 0 multiplier 0.338"
+   "why": "the fitted numbers broke a safety limit: bucket 0 multiplier 0.309"
   }
  ],
- "updated": "2026-12-30T17:55+00:00"
+ "updated": "2026-12-31T18:03+00:00"
 }
