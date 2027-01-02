@@ -1,0 +1,279 @@
+{
+ "listed": 131,
+ "worker_items": 52,
+ "current": 53,
+ "raised": [
+  {
+   "pid": "2317",
+   "name": "Jock Landale",
+   "team": "ATL",
+   "from": "DTD",
+   "to": "Out",
+   "comment": "Landale (knee) is listed as out ahead of Saturday's game against Dallas.",
+   "at": "2027-01-01T22:17Z"
+  },
+  {
+   "pid": "2729",
+   "name": "Devin Carter",
+   "team": "BOS",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
+   "at": "2027-01-01T19:15Z"
+  },
+  {
+   "pid": "1887",
+   "name": "Mitchell Robinson",
+   "team": "BOS",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+   "at": "2027-01-01T19:13Z"
+  },
+  {
+   "pid": "1822",
+   "name": "Jayson Tatum",
+   "team": "BOS",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+   "at": "2027-01-01T19:11Z"
+  },
+  {
+   "pid": "4760",
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets.",
+   "at": "2027-01-01T23:55Z"
+  },
+  {
+   "pid": "1736",
+   "name": "Derrick Jones Jr.",
+   "team": "DEN",
+   "from": "DTD",
+   "to": "Out",
+   "comment": "Jones (adductor) is listed as out for Saturday's game versus the Knicks.",
+   "at": "2027-01-01T22:57Z"
+  },
+  {
+   "pid": "2020",
+   "name": "Rui Hachimura",
+   "team": "DEN",
+   "from": "DTD",
+   "to": "Out",
+   "comment": "Hachimura (illness) is listed as out for Saturday's game versus New York.",
+   "at": "2027-01-01T22:52Z"
+  },
+  {
+   "pid": "2463",
+   "name": "Ryan Rollins",
+   "team": "MIL",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Rollins (lumbar spine spasm) is out for Friday's game against Philadelphia.",
+   "at": "2027-01-01T23:06Z"
+  },
+  {
+   "pid": "1799",
+   "name": "Kyle Kuzma",
+   "team": "MIL",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Kuzma (right external oblique muscle strain) is out for Friday's game against the 76ers.",
+   "at": "2027-01-01T19:05Z"
+  },
+  {
+   "pid": "2303",
+   "name": "Bones Hyland",
+   "team": "MIN",
+   "from": "DTD",
+   "to": "Out",
+   "comment": "Hyland (ankle) is out for Saturday's game against the Pacers.",
+   "at": "2027-01-01T22:08Z"
+  },
+  {
+   "pid": "1141",
+   "name": "Kentavious Caldwell-Pope",
+   "team": "PHI",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
+   "at": "2027-01-01T23:37Z"
+  },
+  {
+   "pid": "4737",
+   "name": "VJ Edgecombe",
+   "team": "PHI",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Edgecombe (back) is listed as out for Friday's game in Milwaukee.",
+   "at": "2027-01-01T23:36Z"
+  },
+  {
+   "pid": "1718",
+   "name": "Jakob Poeltl",
+   "team": "TOR",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
+   "at": "2027-01-01T22:54Z"
+  },
+  {
+   "pid": "4739",
+   "name": "Will Riley",
+   "team": "WAS",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Riley (head) is listed as out for Friday's game against the Spurs.",
+   "at": "2027-01-01T21:10Z"
+  }
+ ],
+ "worker_changes": [
+  {
+   "k": "DAL|cooper flagg",
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "from": "Out",
+   "to": "Day-To-Day",
+   "at": "2027-01-02T00:00Z"
+  },
+  {
+   "k": "DAL|cooper flagg",
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2027-01-01T23:59Z"
+  },
+  {
+   "k": "PHI|kentavious caldwellpope",
+   "name": "Kentavious Caldwell-Pope",
+   "team": "PHI",
+   "from": "Out",
+   "to": "Out",
+   "at": "2027-01-01T23:56Z"
+  },
+  {
+   "k": "PHI|vj edgecombe",
+   "name": "VJ Edgecombe",
+   "team": "PHI",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2027-01-01T23:40Z"
+  },
+  {
+   "k": "PHI|kentavious caldwellpope",
+   "name": "Kentavious Caldwell-Pope",
+   "team": "PHI",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2027-01-01T23:40Z"
+  },
+  {
+   "k": "MIL|ryan rollins",
+   "name": "Ryan Rollins",
+   "team": "MIL",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2027-01-01T23:14Z"
+  },
+  {
+   "k": "TOR|jakob poeltl",
+   "name": "Jakob Poeltl",
+   "team": "TOR",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2027-01-01T23:04Z"
+  },
+  {
+   "k": "TOR|immanuel quickley",
+   "name": "Immanuel Quickley",
+   "team": "TOR",
+   "from": "Day-To-Day",
+   "to": "Available",
+   "at": "2027-01-01T23:04Z"
+  },
+  {
+   "k": "TOR|jakob poeltl",
+   "name": "Jakob Poeltl",
+   "team": "TOR",
+   "from": "Out",
+   "to": "Day-To-Day",
+   "at": "2027-01-01T23:01Z"
+  },
+  {
+   "k": "TOR|immanuel quickley",
+   "name": "Immanuel Quickley",
+   "team": "TOR",
+   "from": "Available",
+   "to": "Day-To-Day",
+   "at": "2027-01-01T23:01Z"
+  },
+  {
+   "k": "TOR|jakob poeltl",
+   "name": "Jakob Poeltl",
+   "team": "TOR",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2027-01-01T23:00Z"
+  },
+  {
+   "k": "TOR|immanuel quickley",
+   "name": "Immanuel Quickley",
+   "team": "TOR",
+   "from": "Day-To-Day",
+   "to": "Available",
+   "at": "2027-01-01T23:00Z"
+  },
+  {
+   "k": "WAS|will riley",
+   "name": "Will Riley",
+   "team": "WAS",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2027-01-01T21:21Z"
+  },
+  {
+   "k": "WAS|will riley",
+   "name": "Will Riley",
+   "team": "WAS",
+   "from": "Out",
+   "to": "Day-To-Day",
+   "at": "2027-01-01T21:17Z"
+  },
+  {
+   "k": "WAS|will riley",
+   "name": "Will Riley",
+   "team": "WAS",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2027-01-01T21:16Z"
+  },
+  {
+   "k": "WAS|alex sarr",
+   "name": "Alex Sarr",
+   "team": "WAS",
+   "from": "Day-To-Day",
+   "to": "Available",
+   "at": "2027-01-01T21:09Z"
+  },
+  {
+   "k": "WAS|alex sarr",
+   "name": "Alex Sarr",
+   "team": "WAS",
+   "from": "Available",
+   "to": "Day-To-Day",
+   "at": "2027-01-01T21:08Z"
+  },
+  {
+   "k": "WAS|alex sarr",
+   "name": "Alex Sarr",
+   "team": "WAS",
+   "from": "Day-To-Day",
+   "to": "Available",
+   "at": "2027-01-01T21:05Z"
+  }
+ ]
+}

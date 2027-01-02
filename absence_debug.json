@@ -1,0 +1,242 @@
+{
+ "player_games": 6650,
+ "this_week_top": [
+  {
+   "name": "Cody Williams",
+   "date": "2027-01-03",
+   "factor": 1.5,
+   "why": [
+    "Jonathan Kuminga out: +4 min (+5 min when he sits, 3 games this season)",
+    "Bones Hyland may sit: +2 min (+3 min when he sits, 3 games this season)",
+    "Terrence Shannon Jr. may sit: +2 min (+4 min when he sits, 5 games this season)"
+   ]
+  },
+  {
+   "name": "Cody Williams",
+   "date": "2027-01-02",
+   "factor": 1.5,
+   "why": [
+    "Jonathan Kuminga out: +4 min (+5 min when he sits, 3 games this season)",
+    "Bones Hyland out: +3 min (+3 min when he sits, 3 games this season)",
+    "Terrence Shannon Jr. out: +2 min (+4 min when he sits, 5 games this season)"
+   ]
+  },
+  {
+   "name": "Cam Christie",
+   "date": "2027-01-03",
+   "factor": 1.5,
+   "why": [
+    "Derrick Jones Jr. out: +2 min (+3 min when he sits, 6 games this season)",
+    "Rui Hachimura out: +2 min (+4 min when he sits, 7 games this season)"
+   ]
+  },
+  {
+   "name": "Cam Christie",
+   "date": "2027-01-01",
+   "factor": 1.5,
+   "why": [
+    "Baba Miller out: +2 min (+3 min when he sits, 2 games this season)",
+    "Derrick Jones Jr. out: +2 min (+3 min when he sits, 6 games this season)",
+    "Rui Hachimura out: +2 min (+4 min when he sits, 7 games this season)"
+   ]
+  },
+  {
+   "name": "Baba Miller",
+   "date": "2027-01-03",
+   "factor": 1.5,
+   "why": [
+    "Derrick Jones Jr. out: +4 min (+5 min when he sits, 7 games this season)",
+    "Rui Hachimura out: +4 min (+6 min when he sits, 9 games this season)",
+    "Kris Dunn out: +3 min (+4 min when he sits, 6 games this season)"
+   ]
+  },
+  {
+   "name": "Baba Miller",
+   "date": "2027-01-01",
+   "factor": 1.5,
+   "why": [
+    "Derrick Jones Jr. out: +4 min (+5 min when he sits, 7 games this season)",
+    "Rui Hachimura out: +4 min (+6 min when he sits, 9 games this season)",
+    "Kris Dunn out: +3 min (+4 min when he sits, 6 games this season)"
+   ]
+  },
+  {
+   "name": "AJ Green",
+   "date": "2027-01-01",
+   "factor": 1.5,
+   "why": [
+    "Kyle Kuzma out: +4 min (+5 min when he sits, 8 games this season)",
+    "Jaime Jaquez Jr. out: +3 min (+5 min when he sits, 11 games this season)",
+    "Ryan Rollins out: +3 min (+3 min when he sits, 4 games this season)"
+   ]
+  },
+  {
+   "name": "Malevy Leons",
+   "date": "2027-01-02",
+   "factor": 1.485,
+   "why": [
+    "Brandin Podziemski out: +3 min (+3 min when he sits, 2 games this season)",
+    "Anthony Davis back: -2 min",
+    "Draymond Green out: +2 min (+3 min when he sits, 6 games this season)"
+   ]
+  },
+  {
+   "name": "Caris LeVert",
+   "date": "2027-01-01",
+   "factor": 1.483,
+   "why": [
+    "Jaime Jaquez Jr. out: +3 min (+4 min when he sits, 3 games this season)",
+    "Kyle Kuzma out: +2 min (+3 min when he sits, 4 games this season)"
+   ]
+  },
+  {
+   "name": "Jordan McLaughlin",
+   "date": "2027-01-01",
+   "factor": 1.473,
+   "why": [
+    "Stephon Castle out: +3 min (+3 min when he sits, 1 game this season)",
+    "Julian Champagnie out: +2 min (+2 min when he sits, 0 games this season)",
+    "De'Aaron Fox out: +2 min (+3 min when he sits, 11 games this season)"
+   ]
+  },
+  {
+   "name": "Carter Bryant",
+   "date": "2027-01-01",
+   "factor": 1.473,
+   "why": [
+    "Julian Champagnie out: +3 min (+3 min when he sits, 0 games this season)",
+    "Keldon Johnson may sit: +2 min (+4 min when he sits, 12 games this season)",
+    "De'Aaron Fox out: +2 min (+4 min when he sits, 14 games this season)"
+   ]
+  },
+  {
+   "name": "AJ Green",
+   "date": "2027-01-03",
+   "factor": 1.461,
+   "why": [
+    "Kyle Kuzma out: +4 min (+5 min when he sits, 8 games this season)",
+    "Jaime Jaquez Jr. may sit: +3 min (+5 min when he sits, 11 games this season)",
+    "Ryan Rollins may sit: +2 min (+3 min when he sits, 4 games this season)"
+   ]
+  },
+  {
+   "name": "Caris LeVert",
+   "date": "2027-01-03",
+   "factor": 1.441,
+   "why": [
+    "Jaime Jaquez Jr. may sit: +2 min (+4 min when he sits, 3 games this season)",
+    "Kyle Kuzma out: +2 min (+3 min when he sits, 4 games this season)"
+   ]
+  },
+  {
+   "name": "Ja'Kobi Gillespie",
+   "date": "2027-01-01",
+   "factor": 1.418,
+   "why": [
+    "Julian Champagnie out: +3 min (+3 min when he sits, 0 games this season)",
+    "Stephon Castle out: +2 min (+2 min when he sits, 0 games this season)"
+   ]
+  },
+  {
+   "name": "Will Riley",
+   "date": "2027-01-01",
+   "factor": 1.392,
+   "why": [
+    "Kyshawn George out: +5 min (+5 min when he sits, 2 games this season)",
+    "Anthony Davis out: +2 min (+3 min when he sits, 6 games this season)"
+   ]
+  },
+  {
+   "name": "Tarris Reed Jr.",
+   "date": "2027-01-01",
+   "factor": 1.391,
+   "why": [
+    "Stephon Castle out: +2 min (+2 min when he sits, 0 games this season)",
+    "Julian Champagnie out: +2 min (+2 min when he sits, 0 games this season)"
+   ]
+  },
+  {
+   "name": "Jalen Pickett",
+   "date": "2027-01-01",
+   "factor": 1.39,
+   "why": [
+    "Darius Garland out: +2 min (+4 min when he sits, 4 games this season)"
+   ]
+  },
+  {
+   "name": "Bub Carrington",
+   "date": "2027-01-01",
+   "factor": 1.387,
+   "why": [
+    "Kyshawn George out: +3 min (+4 min when he sits, 3 games this season)",
+    "Anthony Davis out: +2 min (+3 min when he sits, 7 games this season)",
+    "Will Riley out: +2 min (+2 min when he sits, 4 games this season)"
+   ]
+  },
+  {
+   "name": "Trayce Jackson-Davis",
+   "date": "2027-01-01",
+   "factor": 1.373,
+   "why": [
+    "Jakob Poeltl out: +2 min (+2 min when he sits, 2 games this season)"
+   ]
+  },
+  {
+   "name": "Jericho Sims",
+   "date": "2027-01-01",
+   "factor": 1.339,
+   "why": [
+    "Jaime Jaquez Jr. out: +2 min (+3 min when he sits, 7 games this season)",
+    "Kyle Kuzma out: +2 min (+3 min when he sits, 8 games this season)"
+   ]
+  },
+  {
+   "name": "Nate Ament",
+   "date": "2027-01-01",
+   "factor": 1.334,
+   "why": [
+    "Kyle Kuzma out: +3 min (+4 min when he sits, 8 games this season)",
+    "Jaime Jaquez Jr. out: +2 min (+3 min when he sits, 7 games this season)",
+    "Ryan Rollins out: +2 min (+2 min when he sits, 4 games this season)"
+   ]
+  },
+  {
+   "name": "Kel'el Ware",
+   "date": "2027-01-01",
+   "factor": 1.333,
+   "why": [
+    "Ryan Rollins out: +3 min (+3 min when he sits, 4 games this season)",
+    "Kyle Kuzma out: +3 min (+4 min when he sits, 9 games this season)",
+    "Jaime Jaquez Jr. out: +3 min (+4 min when he sits, 11 games this season)"
+   ]
+  },
+  {
+   "name": "Gradey Dick",
+   "date": "2027-01-01",
+   "factor": 1.329,
+   "why": [
+    "Derrick Jones Jr. out: +2 min (+3 min when he sits, 9 games this season)",
+    "Rui Hachimura out: +2 min (+3 min when he sits, 11 games this season)",
+    "Baba Miller out: +2 min (+2 min when he sits, 4 games this season)"
+   ]
+  },
+  {
+   "name": "Kobe Sanders",
+   "date": "2027-01-01",
+   "factor": 1.326,
+   "why": [
+    "Rui Hachimura out: +3 min (+4 min when he sits, 11 games this season)",
+    "Derrick Jones Jr. out: +3 min (+4 min when he sits, 9 games this season)",
+    "Kris Dunn out: +2 min (+3 min when he sits, 8 games this season)"
+   ]
+  },
+  {
+   "name": "John Ukomadu",
+   "date": "2027-01-01",
+   "factor": 1.326,
+   "why": [
+    "Anthony Davis out: +2 min (+4 min when he sits, 2 games this season)"
+   ]
+  }
+ ]
+}
