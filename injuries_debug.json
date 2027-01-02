@@ -1,0 +1,155 @@
+{
+ "listed": 129,
+ "worker_items": 18,
+ "current": 39,
+ "raised": [
+  {
+   "pid": "2729",
+   "name": "Devin Carter",
+   "team": "BOS",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Carter (wrist) has been ruled out for Saturday's game against the Trail Blazers.",
+   "at": "2027-01-02T21:14Z"
+  },
+  {
+   "pid": "1830",
+   "name": "Derrick White",
+   "team": "BOS",
+   "from": null,
+   "to": "Out",
+   "comment": "White (rest) has been ruled out for Saturday's game against the Trail Blazers, John Karalis of BostonSportsJournal.com reports.",
+   "at": "2027-01-02T21:13Z"
+  },
+  {
+   "pid": "1074",
+   "name": "Paul George",
+   "team": "BOS",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "George (arm) has been ruled out for Saturday's game against the Trail Blazers, John Karalis of BostonSportsJournal.com reports.",
+   "at": "2027-01-02T21:07Z"
+  },
+  {
+   "pid": "1054",
+   "name": "Kyrie Irving",
+   "team": "DAL",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Irving (knee) is listed as doubtful for Saturday's game against the Hawks.",
+   "at": "2027-01-02T18:07Z"
+  },
+  {
+   "pid": "1716",
+   "name": "Pascal Siakam",
+   "team": "IND",
+   "from": null,
+   "to": "Out",
+   "comment": "Siakam (personal) has been ruled out for Saturday's game against Minnesota.",
+   "at": "2027-01-02T19:35Z"
+  },
+  {
+   "pid": "1899",
+   "name": "Landry Shamet",
+   "team": "NYK",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Shamet (shoulder) has been ruled out for Saturday's game against the Nuggets, James L. Edwards III of The Athletic reports.",
+   "at": "2027-01-02T20:26Z"
+  },
+  {
+   "pid": "2304",
+   "name": "Franz Wagner",
+   "team": "ORL",
+   "from": "DTD",
+   "to": "Out",
+   "comment": "Wagner (ankle) has been ruled out for Sunday's game against Memphis.",
+   "at": "2027-01-02T21:12Z"
+  },
+  {
+   "pid": "2050",
+   "name": "De'Andre Hunter",
+   "team": "SAC",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Hunter (hip) has been ruled out for Saturday's game against Phoenix.",
+   "at": "2027-01-02T20:20Z"
+  },
+  {
+   "pid": "1583",
+   "name": "Jusuf Nurkic",
+   "team": "UTA",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Nurkic (foot) has been ruled out for Saturday's game at Oklahoma City.",
+   "at": "2027-01-02T19:08Z"
+  },
+  {
+   "pid": "4758",
+   "name": "Ace Bailey",
+   "team": "UTA",
+   "from": "GTD",
+   "to": "Out",
+   "comment": "Bailey (hip) has been ruled out for Saturday's game at Oklahoma City.",
+   "at": "2027-01-02T19:05Z"
+  }
+ ],
+ "worker_changes": [
+  {
+   "k": "NYK|landry shamet",
+   "name": "Landry Shamet",
+   "team": "NYK",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2027-01-02T20:34Z"
+  },
+  {
+   "k": "NYK|og anunoby",
+   "name": "OG Anunoby",
+   "team": "NYK",
+   "from": "Day-To-Day",
+   "to": "Available",
+   "at": "2027-01-02T20:34Z"
+  },
+  {
+   "k": "CLE|jarrett allen",
+   "name": "Jarrett Allen",
+   "team": "CLE",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2027-01-02T17:30Z"
+  },
+  {
+   "k": "CLE|craig porter",
+   "name": "Craig Porter Jr.",
+   "team": "CLE",
+   "from": "Day-To-Day",
+   "to": "Out",
+   "at": "2027-01-02T17:30Z"
+  },
+  {
+   "k": "CLE|jaylon tyson",
+   "name": "Jaylon Tyson",
+   "team": "CLE",
+   "from": "Out",
+   "to": "Available",
+   "at": "2027-01-02T17:30Z"
+  },
+  {
+   "k": "CHA|ryan kalkbrenner",
+   "name": "Ryan Kalkbrenner",
+   "team": "CHA",
+   "from": "Out",
+   "to": "Out",
+   "at": "2027-01-02T17:14Z"
+  },
+  {
+   "k": "CHA|ryan kalkbrenner",
+   "name": "Ryan Kalkbrenner",
+   "team": "CHA",
+   "from": null,
+   "to": "Out",
+   "at": "2027-01-02T16:59Z"
+  }
+ ]
+}

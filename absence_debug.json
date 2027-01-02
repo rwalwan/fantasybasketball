@@ -1,0 +1,226 @@
+{
+ "player_games": 6741,
+ "this_week_top": [
+  {
+   "name": "Malevy Leons",
+   "date": "2027-01-02",
+   "factor": 1.5,
+   "why": [
+    "Brandin Podziemski out: +3 min (+3 min when he sits, 2 games this season)",
+    "Gary Payton II out: +2 min (+3 min when he sits, 3 games this season)",
+    "Anthony Davis back: -2 min"
+   ]
+  },
+  {
+   "name": "Cody Williams",
+   "date": "2027-01-03",
+   "factor": 1.5,
+   "why": [
+    "Jonathan Kuminga out: +4 min (+5 min when he sits, 3 games this season)",
+    "Bones Hyland may sit: +2 min (+3 min when he sits, 3 games this season)"
+   ]
+  },
+  {
+   "name": "Cody Williams",
+   "date": "2027-01-02",
+   "factor": 1.5,
+   "why": [
+    "Jonathan Kuminga out: +4 min (+5 min when he sits, 3 games this season)",
+    "Bones Hyland out: +3 min (+3 min when he sits, 3 games this season)"
+   ]
+  },
+  {
+   "name": "Baba Miller",
+   "date": "2027-01-03",
+   "factor": 1.5,
+   "why": [
+    "Derrick Jones Jr. out: +4 min (+5 min when he sits, 7 games this season)",
+    "Rui Hachimura out: +4 min (+6 min when he sits, 9 games this season)",
+    "Kris Dunn out: +3 min (+4 min when he sits, 6 games this season)"
+   ]
+  },
+  {
+   "name": "Ron Harper Jr.",
+   "date": "2027-01-02",
+   "factor": 1.487,
+   "why": [
+    "Paul George out: +2 min (+3 min when he sits, 5 games this season)",
+    "Derrick White out: +2 min (+2 min when he sits, 2 games this season)"
+   ]
+  },
+  {
+   "name": "Asa Newell",
+   "date": "2027-01-02",
+   "factor": 1.428,
+   "why": [
+    "Aaron Wiggins out: +3 min (+3 min when he sits, 0 games this season)",
+    "Corey Kispert out: +2 min (+2 min when he sits, 0 games this season)"
+   ]
+  },
+  {
+   "name": "Cam Christie",
+   "date": "2027-01-03",
+   "factor": 1.407,
+   "why": [
+    "Derrick Jones Jr. out: +2 min (+3 min when he sits, 7 games this season)",
+    "Rui Hachimura out: +2 min (+4 min when he sits, 8 games this season)"
+   ]
+  },
+  {
+   "name": "AJ Green",
+   "date": "2027-01-03",
+   "factor": 1.382,
+   "why": [
+    "Jaime Jaquez Jr. out: +3 min (+5 min when he sits, 12 games this season)",
+    "Kyle Kuzma may sit: +3 min (+5 min when he sits, 9 games this season)",
+    "Myles Turner out: +2 min (+4 min when he sits, 16 games this season)"
+   ]
+  },
+  {
+   "name": "Jordan Clarkson",
+   "date": "2027-01-02",
+   "factor": 1.375,
+   "why": [
+    "Landry Shamet out: +2 min (+3 min when he sits, 2 games this season)"
+   ]
+  },
+  {
+   "name": "Carter Bryant",
+   "date": "2027-01-03",
+   "factor": 1.373,
+   "why": [
+    "Keldon Johnson out: +3 min (+4 min when he sits, 13 games this season)",
+    "De'Aaron Fox out: +2 min (+4 min when he sits, 15 games this season)"
+   ]
+  },
+  {
+   "name": "Pac\u00f4me Dadiet",
+   "date": "2027-01-02",
+   "factor": 1.368,
+   "why": [
+    "Landry Shamet out: +3 min (+4 min when he sits, 5 games this season)"
+   ]
+  },
+  {
+   "name": "Luka Garza",
+   "date": "2027-01-02",
+   "factor": 1.356,
+   "why": [
+    "Paul George out: +2 min (+3 min when he sits, 5 games this season)",
+    "Derrick White out: +2 min (+2 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Graham Ike",
+   "date": "2027-01-02",
+   "factor": 1.346,
+   "why": [
+    "De'Anthony Melton out: +2 min (+3 min when he sits, 3 games this season)",
+    "Draymond Green out: +2 min (+3 min when he sits, 6 games this season)",
+    "Brandin Podziemski out: +2 min (+2 min when he sits, 2 games this season)"
+   ]
+  },
+  {
+   "name": "Hugo Gonz\u00e1lez",
+   "date": "2027-01-02",
+   "factor": 1.338,
+   "why": [
+    "Paul George out: +3 min (+3 min when he sits, 6 games this season)",
+    "Derrick White out: +2 min (+2 min when he sits, 2 games this season)"
+   ]
+  },
+  {
+   "name": "Chris Cenac Jr.",
+   "date": "2027-01-02",
+   "factor": 1.327,
+   "why": [
+    "Derrick White out: +2 min (+2 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Mike Conley",
+   "date": "2027-01-02",
+   "factor": 1.316,
+   "why": [
+    "Derrick White out: +3 min (+3 min when he sits, 2 games this season)"
+   ]
+  },
+  {
+   "name": "Ja'Kobi Gillespie",
+   "date": "2027-01-03",
+   "factor": 1.312,
+   "why": [
+    "Julian Champagnie may sit: +2 min (+5 min when he sits, 1 game this season)",
+    "Stephon Castle may sit: +2 min (+4 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Jordan McLaughlin",
+   "date": "2027-01-03",
+   "factor": 1.294,
+   "why": [
+    "De'Aaron Fox out: +2 min (+3 min when he sits, 12 games this season)"
+   ]
+  },
+  {
+   "name": "Dalton Knecht",
+   "date": "2027-01-02",
+   "factor": 1.282,
+   "why": [
+    "Landry Shamet out: +2 min (+2 min when he sits, 3 games this season)"
+   ]
+  },
+  {
+   "name": "Al Horford",
+   "date": "2027-01-02",
+   "factor": 1.273,
+   "why": [
+    "Brandin Podziemski out: +3 min (+3 min when he sits, 1 game this season)",
+    "Anthony Davis back: -2 min"
+   ]
+  },
+  {
+   "name": "Jordan Walsh",
+   "date": "2027-01-02",
+   "factor": 1.263,
+   "why": [
+    "Paul George out: +2 min (+3 min when he sits, 6 games this season)",
+    "Derrick White out: +2 min (+2 min when he sits, 2 games this season)"
+   ]
+  },
+  {
+   "name": "Jaylen Clark",
+   "date": "2027-01-02",
+   "factor": 1.259,
+   "why": [
+    "Jonathan Kuminga out: +3 min (+3 min when he sits, 1 game this season)"
+   ]
+  },
+  {
+   "name": "Mohamed Diawara",
+   "date": "2027-01-02",
+   "factor": 1.253,
+   "why": [
+    "Landry Shamet out: +3 min (+3 min when he sits, 0 games this season)"
+   ]
+  },
+  {
+   "name": "Marvin Bagley III",
+   "date": "2027-01-02",
+   "factor": 1.252,
+   "why": [
+    "Aaron Gordon out: +2 min (+2 min when he sits, 9 games this season)"
+   ]
+  },
+  {
+   "name": "Kobe Sanders",
+   "date": "2027-01-03",
+   "factor": 1.252,
+   "why": [
+    "Derrick Jones Jr. out: +3 min (+4 min when he sits, 10 games this season)",
+    "Rui Hachimura out: +3 min (+4 min when he sits, 12 games this season)",
+    "Kris Dunn out: +2 min (+3 min when he sits, 9 games this season)"
+   ]
+  }
+ ]
+}
